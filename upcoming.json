@@ -1,17 +1,7 @@
 {
-  "updated": "2026-11-30T13:21:30.281372+09:00",
-  "count": 59,
+  "updated": "2026-12-01T08:47:21.979983+09:00",
+  "count": 47,
   "books": [
-    {
-      "id": "d90340986559453e",
-      "title": "찌니주의보",
-      "author": "정지아",
-      "cover": "https://image.millie.co.kr/service/cover/180185385/c65b5b3b91594c349c435c284cbbc582.jpg",
-      "open_date": "2026-12-01",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
     {
       "id": "5683472c80b14ea1",
       "title": "방을 치웠을 뿐인데 운이 트이기 시작했다",
@@ -243,26 +233,6 @@
       "is_comic": false
     },
     {
-      "id": "3061969d1c4b4c09",
-      "title": "빵, 공원, 농구하는 소녀",
-      "author": "천선란 지음 / 이주향 그림",
-      "cover": "https://image.millie.co.kr/service/cover/180193694/15c53f266d6d40b0a213af22bc24732a.jpg",
-      "open_date": "2026-12-01",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "ae72ede6df24462c",
-      "title": "매경이코노미 2387호",
-      "author": "매경이코노미 편집부",
-      "cover": "https://image.millie.co.kr/service/cover/180193809/5119290f13b94c94807d0306f82cd5ee.jpg",
-      "open_date": "2026-12-01",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
       "id": "2d13c56c0b9140b5",
       "title": "오늘부터 나를 사랑하는 엄마가 되기로 했다",
       "author": "케다맘",
@@ -283,31 +253,11 @@
       "is_comic": false
     },
     {
-      "id": "cbaf51a881cb4d1d",
-      "title": "머니 Money 2026.12",
-      "author": "한경머니 편집부",
-      "cover": "https://image.millie.co.kr/service/cover/180192747/9bcf513df9c648a1a76acf43e6fbb43c.jpg",
-      "open_date": "2026-12-01",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
       "id": "3f966ef7b0f8412c",
       "title": "후루룩 후루룩 짜장면",
       "author": "조재은 지음 / 조은희 그림",
       "cover": "https://image.millie.co.kr/service/cover/180187495/df0f9dfd4a4749498e3ac2805628bf0e.jpg",
       "open_date": "2026-12-07",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "f157562c8ff746f7",
-      "title": "트래비 Travie 2026.12",
-      "author": "(주)여행신문",
-      "cover": "https://image.millie.co.kr/service/cover/180192351/afbdd772dc7f465c84ca0d2b147f9657.jpg",
-      "open_date": "2026-12-01",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -323,22 +273,12 @@
       "is_comic": false
     },
     {
-      "id": "3f63167e47174114",
-      "title": "월간산 2026년 12월호",
-      "author": "월간산 편집부",
-      "cover": "https://image.millie.co.kr/service/cover/180193222/38d8238dd3694ea8b46eb7eed6c9f2fd.jpg",
-      "open_date": "2026-12-01",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "de5ec9ab05114633",
-      "title": "모터트렌드(2026년 12월호)",
-      "author": "시퀀스엔 편집부",
-      "cover": "https://image.millie.co.kr/service/cover/180191319/81ca6d66c4f44cd99fb47354c3d340bb.jpg",
-      "open_date": "2026-12-01",
-      "is_audiobook": false,
+      "id": "cccc98abbebe409d",
+      "title": "따끈따끈 붕어빵 대결",
+      "author": "김원훈",
+      "cover": "https://image.millie.co.kr/service/cover/180192612/b8760b28c1a244519afe022380fe9599.jpg",
+      "open_date": "2026-12-07",
+      "is_audiobook": true,
       "is_series": false,
       "is_comic": false
     },
@@ -363,32 +303,12 @@
       "is_comic": false
     },
     {
-      "id": "cccc98abbebe409d",
-      "title": "따끈따끈 붕어빵 대결",
-      "author": "김원훈",
-      "cover": "https://image.millie.co.kr/service/cover/180192612/b8760b28c1a244519afe022380fe9599.jpg",
+      "id": "39053c7406ff4dee",
+      "title": "후루룩 후루룩 짜장면",
+      "author": "조재은 지음 / 조은희 그림",
+      "cover": "https://image.millie.co.kr/service/cover/180187501/1d5107fa65a1440c94b9a7689577e7f6.jpg",
       "open_date": "2026-12-07",
       "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "c471e637931b48f0",
-      "title": "건전지 할머니",
-      "author": "강인숙, 전승배",
-      "cover": "https://image.millie.co.kr/service/cover/180192607/a94ea5fe28f94daca67c3645a73bd4d0.jpg",
-      "open_date": "2026-12-07",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "f2532b5bf20b42b7",
-      "title": "치프 이그제큐티브 CHIEF EXECUTIVE 2026.12",
-      "author": "KMAC(한국능률협회컨설팅)",
-      "cover": "https://image.millie.co.kr/service/cover/180192742/de9624a83b414b55b832c56b1fedf87d.jpg",
-      "open_date": "2026-12-01",
-      "is_audiobook": false,
       "is_series": false,
       "is_comic": false
     },
@@ -413,62 +333,22 @@
       "is_comic": false
     },
     {
-      "id": "07f6d099a1364f73",
-      "title": "까사리빙 CASA LIVING 2026년 12월호",
-      "author": "까사리빙 편집부",
-      "cover": "https://image.millie.co.kr/service/cover/180193335/bcd48ead06404cc8a6f0f1c6b35da510.jpg",
-      "open_date": "2026-12-01",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "39053c7406ff4dee",
-      "title": "후루룩 후루룩 짜장면",
-      "author": "조재은 지음 / 조은희 그림",
-      "cover": "https://image.millie.co.kr/service/cover/180187501/1d5107fa65a1440c94b9a7689577e7f6.jpg",
+      "id": "c471e637931b48f0",
+      "title": "건전지 할머니",
+      "author": "강인숙, 전승배",
+      "cover": "https://image.millie.co.kr/service/cover/180192607/a94ea5fe28f94daca67c3645a73bd4d0.jpg",
       "open_date": "2026-12-07",
       "is_audiobook": true,
       "is_series": false,
       "is_comic": false
     },
     {
-      "id": "7a9c6c45114941b8",
-      "title": "월간 CEO& 2026년 12월호",
-      "author": "월간 CEO& 편집국",
-      "cover": "https://image.millie.co.kr/service/cover/180193214/1c24d98d9f38490b8ef4ecd848bb22c8.jpg",
-      "open_date": "2026-12-01",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "c5d90b62bfad4d8c",
-      "title": "백제를 우뚝 세운 근초고왕",
-      "author": "김부식 지음 / 서보현 엮음 / 김태현 그림",
-      "cover": "https://image.millie.co.kr/service/cover/180187491/2fe8c5a32cb04d869ea1c61ca6e4002c.jpg",
+      "id": "a1cbd589fd3a410a",
+      "title": "뽕, 뽑혔네!",
+      "author": "이민진 지음 / 이경국 그림 / 노규식 감수",
+      "cover": "https://image.millie.co.kr/service/cover/180187499/02371146a6c34574ae5fdbca6bc29f7e.jpg",
       "open_date": "2026-12-07",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "a60d1bca4a864b85",
-      "title": "여성조선 2026년 12월호",
-      "author": "여성조선 편집부",
-      "cover": "https://image.millie.co.kr/service/cover/180193213/2f06534eac0046ddba7d1fcff4e42eeb.jpg",
-      "open_date": "2026-12-01",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "8053243099d24436",
-      "title": "우먼센스 2026년 12월호",
-      "author": "우먼센스 편집부",
-      "cover": "https://image.millie.co.kr/service/cover/180193081/2d7862abc969450b80c778d54fab2995.jpg",
-      "open_date": "2026-12-01",
-      "is_audiobook": false,
+      "is_audiobook": true,
       "is_series": false,
       "is_comic": false
     },
@@ -493,61 +373,11 @@
       "is_comic": false
     },
     {
-      "id": "a1cbd589fd3a410a",
-      "title": "뽕, 뽑혔네!",
-      "author": "이민진 지음 / 이경국 그림 / 노규식 감수",
-      "cover": "https://image.millie.co.kr/service/cover/180187499/02371146a6c34574ae5fdbca6bc29f7e.jpg",
+      "id": "c5d90b62bfad4d8c",
+      "title": "백제를 우뚝 세운 근초고왕",
+      "author": "김부식 지음 / 서보현 엮음 / 김태현 그림",
+      "cover": "https://image.millie.co.kr/service/cover/180187491/2fe8c5a32cb04d869ea1c61ca6e4002c.jpg",
       "open_date": "2026-12-07",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "642ac0686abc49e0",
-      "title": "6호 빚을 갚기 어려운 사람을 돕는 이유는? [하루 10분, 경제로 세상 듣기 시즌2]",
-      "author": "재정경제부",
-      "cover": "https://image.millie.co.kr/service/cover/180191084/d423e5fa1ef840b0bc94c3e69bf94982.jpg",
-      "open_date": "2026-12-01",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "002230c83b1f44d9",
-      "title": "청정하남 2026년 12월호",
-      "author": "하남시",
-      "cover": "https://image.millie.co.kr/service/cover/180193235/74cb73b76b2140c28dc4dc6524e666fa.jpg",
-      "open_date": "2026-12-01",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "c654ee9528c4461b",
-      "title": "뽕, 뽑혔네!",
-      "author": "이민진 지음 / 이경국 그림 / 노규식 감수",
-      "cover": "https://image.millie.co.kr/service/cover/180187492/ecaea1a8d7664398a6ed7818830576f2.jpg",
-      "open_date": "2026-12-07",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "9f90182e921c4d13",
-      "title": "무사가 되고 싶은 겐지",
-      "author": "이규희 지음 / 오은하 그림 / 김은숙 감수",
-      "cover": "https://image.millie.co.kr/service/cover/180187494/238e4cac147746ab85d7477b7332a3be.jpg",
-      "open_date": "2026-12-07",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "2e86e7a0b83947c9",
-      "title": "내맘愛우리안양 2026.12",
-      "author": "안양시 홍보기획관",
-      "cover": "https://image.millie.co.kr/service/cover/180193004/7ccefa3d3c404b9f877160e4a54cf96d.jpg",
-      "open_date": "2026-12-01",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -573,6 +403,26 @@
       "is_comic": false
     },
     {
+      "id": "9f90182e921c4d13",
+      "title": "무사가 되고 싶은 겐지",
+      "author": "이규희 지음 / 오은하 그림 / 김은숙 감수",
+      "cover": "https://image.millie.co.kr/service/cover/180187494/238e4cac147746ab85d7477b7332a3be.jpg",
+      "open_date": "2026-12-07",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "c654ee9528c4461b",
+      "title": "뽕, 뽑혔네!",
+      "author": "이민진 지음 / 이경국 그림 / 노규식 감수",
+      "cover": "https://image.millie.co.kr/service/cover/180187492/ecaea1a8d7664398a6ed7818830576f2.jpg",
+      "open_date": "2026-12-07",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
       "id": "80968133d61c495e",
       "title": "침팬지의 친구 제인 구달",
       "author": "김유리 지음 / 이갑규 그림",
@@ -583,11 +433,41 @@
       "is_comic": false
     },
     {
-      "id": "764873394c234ad7",
-      "title": "빛과소금 2026.12",
-      "author": "두란노 편집부",
-      "cover": "https://image.millie.co.kr/service/cover/180193428/34ac39b9b0e6439eb7f2b84c1f2d0695.jpg",
-      "open_date": "2026-12-01",
+      "id": "ab44e310f4fc4ec5",
+      "title": "투자 고수들의 매매일지, 적자생존 2027",
+      "author": "박세익, 조재완",
+      "cover": "https://image.millie.co.kr/service/cover/180193649/522a3638bd7746cd9e5b24fac8022769.jpg",
+      "open_date": "2026-12-14",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "a3a2d024cbc74279",
+      "title": "고수의 메모법",
+      "author": "사노 마사요 지음 / 송현정 옮김",
+      "cover": "https://image.millie.co.kr/service/cover/180193711/7b312cd4d7d842e9846010a427b04347.jpg",
+      "open_date": "2026-12-14",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "9559f0eba6004565",
+      "title": "AI 시대, 인간은 무엇을 배워야 하는가?",
+      "author": "이민석",
+      "cover": "https://image.millie.co.kr/service/cover/180188357/5c7a10d344ac4bedb8068b7eb75b5630.jpg",
+      "open_date": "2026-12-15",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "74f0a868934048c7",
+      "title": "바이브",
+      "author": "애덤 그랜트 지음 / 홍지수 옮김",
+      "cover": "https://image.millie.co.kr/service/cover/180193793/0ac889227b5748a39d2c9204acdfb9b6.jpg",
+      "open_date": "2026-12-15",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
