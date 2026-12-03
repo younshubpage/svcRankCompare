@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T03:20:40.027386+09:00",
-  "count": 63,
+  "updated": "2026-12-04T07:20:48.556678+09:00",
+  "count": 71,
   "books": [
     {
       "id": "5683472c80b14ea1",
@@ -19,6 +19,16 @@
       "cover": "https://image.millie.co.kr/service/cover/180185050/1b3a304beaff498683ab8f578aa103af.jpg",
       "open_date": "2026-12-07",
       "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "11e4dbfd1e6149e0",
+      "title": "살",
+      "author": "데이비드 솔로이 지음 / 송예슬 옮김",
+      "cover": "https://image.millie.co.kr/service/cover/180192356/71408a4ec635410896ffbb96d2c6438a.jpg",
+      "open_date": "2026-12-09",
+      "is_audiobook": false,
       "is_series": false,
       "is_comic": false
     },
@@ -63,31 +73,11 @@
       "is_comic": false
     },
     {
-      "id": "f9bd4e9ffae5446b",
-      "title": "박태웅의 AI 사회",
-      "author": "박태웅",
-      "cover": "https://image.millie.co.kr/service/cover/180191921/f01c44b17f00453f942b2f315f65dcd5.jpg",
-      "open_date": "2026-12-04",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
       "id": "e3cffbb1bf9b439b",
       "title": "뉴 잭 스윙",
       "author": "박서련",
       "cover": "https://image.millie.co.kr/service/cover/180192322/37aa50384eb9416b815a231502418f69.jpg",
       "open_date": "2026-12-16",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "11e4dbfd1e6149e0",
-      "title": "살",
-      "author": "데이비드 솔로이 지음 / 송예슬 옮김",
-      "cover": "https://image.millie.co.kr/service/cover/180192356/71408a4ec635410896ffbb96d2c6438a.jpg",
-      "open_date": "2026-12-09",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -118,16 +108,6 @@
       "author": "류한석",
       "cover": "https://image.millie.co.kr/service/cover/180193220/bf62cc6dfc0b4606aa7270376b47ba19.jpg",
       "open_date": "2026-12-13",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "d2a049f7d3c94b19",
-      "title": "왜 저 사람은 잘 팔릴까",
-      "author": "정성희",
-      "cover": "https://image.millie.co.kr/service/cover/180192043/7b8b8e331b444c2abac6f947b4767c5a.jpg",
-      "open_date": "2026-12-04",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -173,6 +153,16 @@
       "is_comic": false
     },
     {
+      "id": "66724e88db124f45",
+      "title": "전지적 루이&후이 시점 3",
+      "author": "에버랜드 동물원, 송영관(에버랜드 동물원) 지음 / 류정훈(에버랜드 커뮤니케이션 그룹) 사진",
+      "cover": "https://image.millie.co.kr/service/cover/180192529/a686c903bf7841d292809ea37a57fd22.jpg",
+      "open_date": "2026-12-11",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
       "id": "aa08084351504c63",
       "title": "믿을 수 있을 만큼의 진실",
       "author": "김유나",
@@ -189,16 +179,6 @@
       "cover": "https://image.millie.co.kr/service/cover/180192398/4b452e49df6c4886ab93ad0cf6ac432a.jpg",
       "open_date": "2026-12-07",
       "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "8c14101ee7394911",
-      "title": "4×4의 세계",
-      "author": "조우리 지음 / 노인경 그림",
-      "cover": "https://image.millie.co.kr/service/cover/180185480/a3728fc3396c46a4a5a1c9fde5c972d8.jpg",
-      "open_date": "2026-12-07",
-      "is_audiobook": true,
       "is_series": false,
       "is_comic": false
     },
@@ -233,41 +213,11 @@
       "is_comic": false
     },
     {
-      "id": "2d13c56c0b9140b5",
-      "title": "오늘부터 나를 사랑하는 엄마가 되기로 했다",
-      "author": "케다맘",
-      "cover": "https://image.millie.co.kr/service/cover/180186921/841c57b5cc664e079829efc54ddf57ef.jpg",
-      "open_date": "2026-12-07",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
       "id": "9559f0eba6004565",
       "title": "AI 시대, 인간은 무엇을 배워야 하는가?",
       "author": "이민석",
       "cover": "https://image.millie.co.kr/service/cover/180188357/5c7a10d344ac4bedb8068b7eb75b5630.jpg",
       "open_date": "2026-12-15",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "19490c240c7a4686",
-      "title": "불가능을 예측하라",
-      "author": "정두희",
-      "cover": "https://image.millie.co.kr/service/cover/180186872/c4bee5fd08b14ac3a9fb253acbe655cb.jpg",
-      "open_date": "2026-12-07",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "66724e88db124f45",
-      "title": "전지적 루이&후이 시점 3",
-      "author": "에버랜드 동물원, 송영관(에버랜드 동물원) 지음 / 류정훈(에버랜드 커뮤니케이션 그룹) 사진",
-      "cover": "https://image.millie.co.kr/service/cover/180192529/a686c903bf7841d292809ea37a57fd22.jpg",
-      "open_date": "2026-12-11",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -283,11 +233,61 @@
       "is_comic": false
     },
     {
+      "id": "8c14101ee7394911",
+      "title": "4×4의 세계",
+      "author": "조우리 지음 / 노인경 그림",
+      "cover": "https://image.millie.co.kr/service/cover/180185480/a3728fc3396c46a4a5a1c9fde5c972d8.jpg",
+      "open_date": "2026-12-07",
+      "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "2d13c56c0b9140b5",
+      "title": "오늘부터 나를 사랑하는 엄마가 되기로 했다",
+      "author": "케다맘",
+      "cover": "https://image.millie.co.kr/service/cover/180186921/841c57b5cc664e079829efc54ddf57ef.jpg",
+      "open_date": "2026-12-07",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "19490c240c7a4686",
+      "title": "불가능을 예측하라",
+      "author": "정두희",
+      "cover": "https://image.millie.co.kr/service/cover/180186872/c4bee5fd08b14ac3a9fb253acbe655cb.jpg",
+      "open_date": "2026-12-07",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
       "id": "fa4d29f852c74ce8",
       "title": "전지적 루이&후이 시점 2",
       "author": "에버랜드 동물원, 송영관 (에버랜드 동물원) 지음 / 류정훈 (에버랜드 커뮤니케이션 그룹) 사진",
       "cover": "https://image.millie.co.kr/service/cover/180192528/4242312e60754355823c618ca4fcb59b.jpg",
       "open_date": "2026-12-11",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "dd2e37fc6c72410b",
+      "title": "나중엔 다들 반대했었다고 말할 것이다",
+      "author": "오마르 엘 아카드 지음 / 송섬별 옮김",
+      "cover": "https://image.millie.co.kr/service/cover/180194207/aabc3ee947194d5dbed51d546ab07c9b.jpg",
+      "open_date": "2026-12-18",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "c2e46a8f20a24b5f",
+      "title": "어떻게 나이 들지 배웁니다",
+      "author": "김광일",
+      "cover": "https://image.millie.co.kr/service/cover/180186960/87ccb4bb48554dbc8b3603c6198e0062.jpg",
+      "open_date": "2026-12-14",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -313,32 +313,52 @@
       "is_comic": false
     },
     {
-      "id": "c2e46a8f20a24b5f",
-      "title": "어떻게 나이 들지 배웁니다",
-      "author": "김광일",
-      "cover": "https://image.millie.co.kr/service/cover/180186960/87ccb4bb48554dbc8b3603c6198e0062.jpg",
-      "open_date": "2026-12-14",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "dd2e37fc6c72410b",
-      "title": "나중엔 다들 반대했었다고 말할 것이다",
-      "author": "오마르 엘 아카드 지음 / 송섬별 옮김",
-      "cover": "https://image.millie.co.kr/service/cover/180194207/aabc3ee947194d5dbed51d546ab07c9b.jpg",
-      "open_date": "2026-12-18",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
       "id": "34fee8cc6d7747da",
       "title": "고양이 루의 멋진 크리스마스",
       "author": "셀린 리",
       "cover": "https://image.millie.co.kr/service/cover/180192609/8717ad612eb4444789a5b6ae18fdb39e.jpg",
       "open_date": "2026-12-07",
       "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "b3162a730a264b87",
+      "title": "쓰다 보니, 내 얘기",
+      "author": "이기주",
+      "cover": "https://image.millie.co.kr/service/cover/180194906/2a1ea6c0728e4288a8f15c51055f7d4c.jpg",
+      "open_date": "2026-12-21",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "44f4bec1328543a8",
+      "title": "어서 오시게, 민화는 처음이지?",
+      "author": "태지원",
+      "cover": "https://image.millie.co.kr/service/cover/180193373/86f084ed698c4a4f9f5ea22e86b0803d.jpg",
+      "open_date": "2026-12-07",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "3127795153d94fe9",
+      "title": "지리학자의 지도력",
+      "author": "김이재",
+      "cover": "https://image.millie.co.kr/service/cover/180195023/acebdfe81a1d47e491a0d3d6d285dc34.jpg",
+      "open_date": "2026-12-07",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "751bf2e400c04f56",
+      "title": "침팬지의 친구 제인 구달",
+      "author": "김유리 지음 / 이갑규 그림",
+      "cover": "https://image.millie.co.kr/service/cover/180187496/e55651b9a9d54637b555e5e308e5da45.jpg",
+      "open_date": "2026-12-07",
+      "is_audiobook": false,
       "is_series": false,
       "is_comic": false
     },
@@ -353,20 +373,10 @@
       "is_comic": false
     },
     {
-      "id": "cfe7e0766b74425f",
-      "title": "백제를 우뚝 세운 근초고왕",
-      "author": "김부식 지음 / 서보현 엮음 / 김태현 그림",
-      "cover": "https://image.millie.co.kr/service/cover/180187498/3d3bb2d709f5483f973d9ca90fa34026.jpg",
-      "open_date": "2026-12-07",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "751bf2e400c04f56",
-      "title": "침팬지의 친구 제인 구달",
-      "author": "김유리 지음 / 이갑규 그림",
-      "cover": "https://image.millie.co.kr/service/cover/180187496/e55651b9a9d54637b555e5e308e5da45.jpg",
+      "id": "de66f181b2ee4f9b",
+      "title": "아이의 뇌를 알면 문해력이 달라진다",
+      "author": "가토 토시노리 지음 / 이황희 그림 / 김윤희 옮김",
+      "cover": "https://image.millie.co.kr/service/cover/180193355/2b353ece05d84409b7bfa4c025570846.jpg",
       "open_date": "2026-12-07",
       "is_audiobook": false,
       "is_series": false,
@@ -383,20 +393,20 @@
       "is_comic": false
     },
     {
-      "id": "a1cbd589fd3a410a",
-      "title": "뽕, 뽑혔네!",
-      "author": "이민진 지음 / 이경국 그림 / 노규식 감수",
-      "cover": "https://image.millie.co.kr/service/cover/180187499/02371146a6c34574ae5fdbca6bc29f7e.jpg",
+      "id": "cfe7e0766b74425f",
+      "title": "백제를 우뚝 세운 근초고왕",
+      "author": "김부식 지음 / 서보현 엮음 / 김태현 그림",
+      "cover": "https://image.millie.co.kr/service/cover/180187498/3d3bb2d709f5483f973d9ca90fa34026.jpg",
       "open_date": "2026-12-07",
       "is_audiobook": true,
       "is_series": false,
       "is_comic": false
     },
     {
-      "id": "44f4bec1328543a8",
-      "title": "어서 오시게, 민화는 처음이지?",
-      "author": "태지원",
-      "cover": "https://image.millie.co.kr/service/cover/180193373/86f084ed698c4a4f9f5ea22e86b0803d.jpg",
+      "id": "aa530ed1cc5b4ac6",
+      "title": "이 정도는 알아야 지구를 떠날 수 있지",
+      "author": "김동석",
+      "cover": "https://image.millie.co.kr/service/cover/180193369/60ce33f150574c3f889ca352d395f38b.jpg",
       "open_date": "2026-12-07",
       "is_audiobook": false,
       "is_series": false,
@@ -413,30 +423,10 @@
       "is_comic": false
     },
     {
-      "id": "b3162a730a264b87",
-      "title": "쓰다 보니, 내 얘기",
-      "author": "이기주",
-      "cover": "https://image.millie.co.kr/service/cover/180194906/2a1ea6c0728e4288a8f15c51055f7d4c.jpg",
-      "open_date": "2026-12-21",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "c5d90b62bfad4d8c",
-      "title": "백제를 우뚝 세운 근초고왕",
-      "author": "김부식 지음 / 서보현 엮음 / 김태현 그림",
-      "cover": "https://image.millie.co.kr/service/cover/180187491/2fe8c5a32cb04d869ea1c61ca6e4002c.jpg",
-      "open_date": "2026-12-07",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "9f90182e921c4d13",
-      "title": "무사가 되고 싶은 겐지",
-      "author": "이규희 지음 / 오은하 그림 / 김은숙 감수",
-      "cover": "https://image.millie.co.kr/service/cover/180187494/238e4cac147746ab85d7477b7332a3be.jpg",
+      "id": "fe31f3589f7c4c7e",
+      "title": "처음부터 다시 배우는 브랜딩 수업",
+      "author": "정성연",
+      "cover": "https://image.millie.co.kr/service/cover/180194690/aee98f483ce446f3a42bfb5bdf8c9197.jpg",
       "open_date": "2026-12-07",
       "is_audiobook": false,
       "is_series": false,
@@ -453,10 +443,20 @@
       "is_comic": false
     },
     {
-      "id": "9bebe3d3edf3435c",
-      "title": "무사가 되고 싶은 겐지",
-      "author": "이규희 지음 / 오은하 그림 / 김은숙 감수",
-      "cover": "https://image.millie.co.kr/service/cover/180187500/6006a637142441f4a8a8b421c5bc52da.jpg",
+      "id": "667599390fe1496d",
+      "title": "빅 홈",
+      "author": "진저",
+      "cover": "https://image.millie.co.kr/service/cover/180193368/1cc103c2882841188553973790939683.jpg",
+      "open_date": "2026-12-07",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "a1cbd589fd3a410a",
+      "title": "뽕, 뽑혔네!",
+      "author": "이민진 지음 / 이경국 그림 / 노규식 감수",
+      "cover": "https://image.millie.co.kr/service/cover/180187499/02371146a6c34574ae5fdbca6bc29f7e.jpg",
       "open_date": "2026-12-07",
       "is_audiobook": true,
       "is_series": false,
@@ -473,56 +473,6 @@
       "is_comic": false
     },
     {
-      "id": "85ed44faab3542cc",
-      "title": "토끼전 대 호랑전",
-      "author": "정현진",
-      "cover": "https://image.millie.co.kr/service/cover/180192616/1dc08dae5d0f4510bfbe1e28ef8c96ef.jpg",
-      "open_date": "2026-12-07",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "cf9380fd5da948bc",
-      "title": "코드 탐정단과 수상한 박물관 1: 대영 박물관에 남겨진 수수께끼",
-      "author": "지샤오미 지음 / 이지수 옮김",
-      "cover": "https://image.millie.co.kr/service/cover/180193350/4bba1695583b4de681eaf49cee5b7168.jpg",
-      "open_date": "2026-12-07",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "c654ee9528c4461b",
-      "title": "뽕, 뽑혔네!",
-      "author": "이민진 지음 / 이경국 그림 / 노규식 감수",
-      "cover": "https://image.millie.co.kr/service/cover/180187492/ecaea1a8d7664398a6ed7818830576f2.jpg",
-      "open_date": "2026-12-07",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "80968133d61c495e",
-      "title": "침팬지의 친구 제인 구달",
-      "author": "김유리 지음 / 이갑규 그림",
-      "cover": "https://image.millie.co.kr/service/cover/180187502/811b3020888443ae813f93d92b9028ab.jpg",
-      "open_date": "2026-12-07",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "b71e5a6c08a54c2f",
-      "title": "세상",
-      "author": "강경수",
-      "cover": "https://image.millie.co.kr/service/cover/180192614/c48c2d27c807413893b6f8107f72a849.jpg",
-      "open_date": "2026-12-07",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
       "id": "f2271f34aa2d4b87",
       "title": "어서 와! 귀신 캠프",
       "author": "효주, 이향지, 김온 지음 / 금금 그림",
@@ -533,10 +483,70 @@
       "is_comic": false
     },
     {
-      "id": "654dcbcfc6ef4188",
-      "title": "문 좀 열어 주세요",
-      "author": "조경희, 윤정, 강효미, 이여주, 홍종의 지음 / 박지윤 그림",
-      "cover": "https://image.millie.co.kr/service/cover/180193347/7eaaf13fa3f042138ba0cafcdb639cfe.jpg",
+      "id": "9f90182e921c4d13",
+      "title": "무사가 되고 싶은 겐지",
+      "author": "이규희 지음 / 오은하 그림 / 김은숙 감수",
+      "cover": "https://image.millie.co.kr/service/cover/180187494/238e4cac147746ab85d7477b7332a3be.jpg",
+      "open_date": "2026-12-07",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "9bebe3d3edf3435c",
+      "title": "무사가 되고 싶은 겐지",
+      "author": "이규희 지음 / 오은하 그림 / 김은숙 감수",
+      "cover": "https://image.millie.co.kr/service/cover/180187500/6006a637142441f4a8a8b421c5bc52da.jpg",
+      "open_date": "2026-12-07",
+      "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "c5d90b62bfad4d8c",
+      "title": "백제를 우뚝 세운 근초고왕",
+      "author": "김부식 지음 / 서보현 엮음 / 김태현 그림",
+      "cover": "https://image.millie.co.kr/service/cover/180187491/2fe8c5a32cb04d869ea1c61ca6e4002c.jpg",
+      "open_date": "2026-12-07",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "85ed44faab3542cc",
+      "title": "토끼전 대 호랑전",
+      "author": "정현진",
+      "cover": "https://image.millie.co.kr/service/cover/180192616/1dc08dae5d0f4510bfbe1e28ef8c96ef.jpg",
+      "open_date": "2026-12-07",
+      "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "3d3b5ec23dd84662",
+      "title": "기묘한 사무소",
+      "author": "리줘잉 지음 / 정세경 옮김",
+      "cover": "https://image.millie.co.kr/service/cover/180193361/16ecc8e7d1de4022988b01cee261a272.jpg",
+      "open_date": "2026-12-07",
+      "is_audiobook": false,
+      "is_series": true,
+      "is_comic": false
+    },
+    {
+      "id": "2b7a3e5c6c824b1b",
+      "title": "코드 탐정단과 수상한 박물관 2: 바티칸 박물관의 검은 그림자",
+      "author": "지샤오미 지음 / 이지수 옮김",
+      "cover": "https://image.millie.co.kr/service/cover/180193354/ccc131dfe5c348149173172fa91dfbce.jpg",
+      "open_date": "2026-12-07",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "cf9380fd5da948bc",
+      "title": "코드 탐정단과 수상한 박물관 1: 대영 박물관에 남겨진 수수께끼",
+      "author": "지샤오미 지음 / 이지수 옮김",
+      "cover": "https://image.millie.co.kr/service/cover/180193350/4bba1695583b4de681eaf49cee5b7168.jpg",
       "open_date": "2026-12-07",
       "is_audiobook": false,
       "is_series": false,
@@ -553,43 +563,33 @@
       "is_comic": false
     },
     {
-      "id": "aa530ed1cc5b4ac6",
-      "title": "이 정도는 알아야 지구를 떠날 수 있지",
-      "author": "김동석",
-      "cover": "https://image.millie.co.kr/service/cover/180193369/60ce33f150574c3f889ca352d395f38b.jpg",
+      "id": "654dcbcfc6ef4188",
+      "title": "문 좀 열어 주세요",
+      "author": "조경희, 윤정, 강효미, 이여주, 홍종의 지음 / 박지윤 그림",
+      "cover": "https://image.millie.co.kr/service/cover/180193347/7eaaf13fa3f042138ba0cafcdb639cfe.jpg",
       "open_date": "2026-12-07",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
     },
     {
-      "id": "2b7a3e5c6c824b1b",
-      "title": "코드 탐정단과 수상한 박물관 2: 바티칸 박물관의 검은 그림자",
-      "author": "지샤오미 지음 / 이지수 옮김",
-      "cover": "https://image.millie.co.kr/service/cover/180193354/ccc131dfe5c348149173172fa91dfbce.jpg",
+      "id": "b71e5a6c08a54c2f",
+      "title": "세상",
+      "author": "강경수",
+      "cover": "https://image.millie.co.kr/service/cover/180192614/c48c2d27c807413893b6f8107f72a849.jpg",
       "open_date": "2026-12-07",
-      "is_audiobook": false,
+      "is_audiobook": true,
       "is_series": false,
       "is_comic": false
     },
     {
-      "id": "de66f181b2ee4f9b",
-      "title": "아이의 뇌를 알면 문해력이 달라진다",
-      "author": "가토 토시노리 지음 / 이황희 그림 / 김윤희 옮김",
-      "cover": "https://image.millie.co.kr/service/cover/180193355/2b353ece05d84409b7bfa4c025570846.jpg",
+      "id": "80968133d61c495e",
+      "title": "침팬지의 친구 제인 구달",
+      "author": "김유리 지음 / 이갑규 그림",
+      "cover": "https://image.millie.co.kr/service/cover/180187502/811b3020888443ae813f93d92b9028ab.jpg",
       "open_date": "2026-12-07",
-      "is_audiobook": false,
+      "is_audiobook": true,
       "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "3d3b5ec23dd84662",
-      "title": "기묘한 사무소",
-      "author": "리줘잉 지음 / 정세경 옮김",
-      "cover": "https://image.millie.co.kr/service/cover/180193361/16ecc8e7d1de4022988b01cee261a272.jpg",
-      "open_date": "2026-12-07",
-      "is_audiobook": false,
-      "is_series": true,
       "is_comic": false
     },
     {
