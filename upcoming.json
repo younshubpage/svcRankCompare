@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T09:01:06.916291+09:00",
-  "count": 71,
+  "updated": "2026-12-04T20:35:37.013851+09:00",
+  "count": 77,
   "books": [
     {
       "id": "5683472c80b14ea1",
@@ -213,21 +213,21 @@
       "is_comic": false
     },
     {
-      "id": "9559f0eba6004565",
-      "title": "AI 시대, 인간은 무엇을 배워야 하는가?",
-      "author": "이민석",
-      "cover": "https://image.millie.co.kr/service/cover/180188357/5c7a10d344ac4bedb8068b7eb75b5630.jpg",
-      "open_date": "2026-12-15",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
       "id": "322d0d2de1b44215",
       "title": "아더스",
       "author": "테드 창, 아닐 세스, 도미니크 첸, 수전 스테프니, 나카무라 게이코, 시모니시 가제토, 이케가미 다카시, 군지 페기오유키오 지음 / 송태욱 옮김",
       "cover": "https://image.millie.co.kr/service/cover/180193987/0eb5d91cb79b49efaf0b16a2e96ee8a9.jpg",
       "open_date": "2026-12-17",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "9559f0eba6004565",
+      "title": "AI 시대, 인간은 무엇을 배워야 하는가?",
+      "author": "이민석",
+      "cover": "https://image.millie.co.kr/service/cover/180188357/5c7a10d344ac4bedb8068b7eb75b5630.jpg",
+      "open_date": "2026-12-15",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -383,20 +383,20 @@
       "is_comic": false
     },
     {
-      "id": "c471e637931b48f0",
-      "title": "건전지 할머니",
-      "author": "강인숙, 전승배",
-      "cover": "https://image.millie.co.kr/service/cover/180192607/a94ea5fe28f94daca67c3645a73bd4d0.jpg",
+      "id": "34fee8cc6d7747da",
+      "title": "고양이 루의 멋진 크리스마스",
+      "author": "셀린 리",
+      "cover": "https://image.millie.co.kr/service/cover/180192609/8717ad612eb4444789a5b6ae18fdb39e.jpg",
       "open_date": "2026-12-07",
       "is_audiobook": true,
       "is_series": false,
       "is_comic": false
     },
     {
-      "id": "34fee8cc6d7747da",
-      "title": "고양이 루의 멋진 크리스마스",
-      "author": "셀린 리",
-      "cover": "https://image.millie.co.kr/service/cover/180192609/8717ad612eb4444789a5b6ae18fdb39e.jpg",
+      "id": "c471e637931b48f0",
+      "title": "건전지 할머니",
+      "author": "강인숙, 전승배",
+      "cover": "https://image.millie.co.kr/service/cover/180192607/a94ea5fe28f94daca67c3645a73bd4d0.jpg",
       "open_date": "2026-12-07",
       "is_audiobook": true,
       "is_series": false,
@@ -423,16 +423,6 @@
       "is_comic": false
     },
     {
-      "id": "cfe7e0766b74425f",
-      "title": "백제를 우뚝 세운 근초고왕",
-      "author": "김부식 지음 / 서보현 엮음 / 김태현 그림",
-      "cover": "https://image.millie.co.kr/service/cover/180187498/3d3bb2d709f5483f973d9ca90fa34026.jpg",
-      "open_date": "2026-12-07",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
       "id": "2049ddfc00ae4e6e",
       "title": "매운맛 쫌 본 세계사",
       "author": "이영숙",
@@ -453,16 +443,6 @@
       "is_comic": false
     },
     {
-      "id": "39053c7406ff4dee",
-      "title": "후루룩 후루룩 짜장면",
-      "author": "조재은 지음 / 조은희 그림",
-      "cover": "https://image.millie.co.kr/service/cover/180187501/1d5107fa65a1440c94b9a7689577e7f6.jpg",
-      "open_date": "2026-12-07",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
       "id": "de66f181b2ee4f9b",
       "title": "아이의 뇌를 알면 문해력이 달라진다",
       "author": "가토 토시노리 지음 / 이황희 그림 / 김윤희 옮김",
@@ -473,10 +453,20 @@
       "is_comic": false
     },
     {
-      "id": "a1cbd589fd3a410a",
-      "title": "뽕, 뽑혔네!",
-      "author": "이민진 지음 / 이경국 그림 / 노규식 감수",
-      "cover": "https://image.millie.co.kr/service/cover/180187499/02371146a6c34574ae5fdbca6bc29f7e.jpg",
+      "id": "39053c7406ff4dee",
+      "title": "후루룩 후루룩 짜장면",
+      "author": "조재은 지음 / 조은희 그림",
+      "cover": "https://image.millie.co.kr/service/cover/180187501/1d5107fa65a1440c94b9a7689577e7f6.jpg",
+      "open_date": "2026-12-07",
+      "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "cfe7e0766b74425f",
+      "title": "백제를 우뚝 세운 근초고왕",
+      "author": "김부식 지음 / 서보현 엮음 / 김태현 그림",
+      "cover": "https://image.millie.co.kr/service/cover/180187498/3d3bb2d709f5483f973d9ca90fa34026.jpg",
       "open_date": "2026-12-07",
       "is_audiobook": true,
       "is_series": false,
@@ -503,22 +493,12 @@
       "is_comic": false
     },
     {
-      "id": "f1c994e7104043d1",
-      "title": "나는 나를 방치하지 않기로 했다",
-      "author": "김현정",
-      "cover": "https://image.millie.co.kr/service/cover/180194050/a2e92a1b9d0e4a568f815a7fcf3d781e.jpg",
-      "open_date": "2026-12-17",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "2e6cdc62a9f64269",
-      "title": "달다다 케이크 가게",
-      "author": "차율이 지음 / 샤토 그림",
-      "cover": "https://image.millie.co.kr/service/cover/180193363/1d2d742adbb44469965ef0d71f267196.jpg",
+      "id": "a1cbd589fd3a410a",
+      "title": "뽕, 뽑혔네!",
+      "author": "이민진 지음 / 이경국 그림 / 노규식 감수",
+      "cover": "https://image.millie.co.kr/service/cover/180187499/02371146a6c34574ae5fdbca6bc29f7e.jpg",
       "open_date": "2026-12-07",
-      "is_audiobook": false,
+      "is_audiobook": true,
       "is_series": false,
       "is_comic": false
     },
@@ -530,16 +510,6 @@
       "open_date": "2026-12-07",
       "is_audiobook": false,
       "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "3d3b5ec23dd84662",
-      "title": "기묘한 사무소",
-      "author": "리줘잉 지음 / 정세경 옮김",
-      "cover": "https://image.millie.co.kr/service/cover/180193361/16ecc8e7d1de4022988b01cee261a272.jpg",
-      "open_date": "2026-12-07",
-      "is_audiobook": false,
-      "is_series": true,
       "is_comic": false
     },
     {
@@ -573,12 +543,22 @@
       "is_comic": false
     },
     {
-      "id": "f2271f34aa2d4b87",
-      "title": "어서 와! 귀신 캠프",
-      "author": "효주, 이향지, 김온 지음 / 금금 그림",
-      "cover": "https://image.millie.co.kr/service/cover/180193345/cb196ab5c57845eca4d011835e214e0d.jpg",
-      "open_date": "2026-12-07",
+      "id": "f1c994e7104043d1",
+      "title": "나는 나를 방치하지 않기로 했다",
+      "author": "김현정",
+      "cover": "https://image.millie.co.kr/service/cover/180194050/a2e92a1b9d0e4a568f815a7fcf3d781e.jpg",
+      "open_date": "2026-12-17",
       "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "580e4548d844475e",
+      "title": "아 맞다, 나 뭐 하려고 했더라?",
+      "author": "노현재",
+      "cover": "https://image.millie.co.kr/service/cover/180192380/08d21deea5d444b89075922613d4a026.jpg",
+      "open_date": "2026-12-07",
+      "is_audiobook": true,
       "is_series": false,
       "is_comic": false
     },
@@ -593,13 +573,33 @@
       "is_comic": false
     },
     {
-      "id": "580e4548d844475e",
-      "title": "아 맞다, 나 뭐 하려고 했더라?",
-      "author": "노현재",
-      "cover": "https://image.millie.co.kr/service/cover/180192380/08d21deea5d444b89075922613d4a026.jpg",
+      "id": "f2271f34aa2d4b87",
+      "title": "어서 와! 귀신 캠프",
+      "author": "효주, 이향지, 김온 지음 / 금금 그림",
+      "cover": "https://image.millie.co.kr/service/cover/180193345/cb196ab5c57845eca4d011835e214e0d.jpg",
       "open_date": "2026-12-07",
-      "is_audiobook": true,
+      "is_audiobook": false,
       "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "2e6cdc62a9f64269",
+      "title": "달다다 케이크 가게",
+      "author": "차율이 지음 / 샤토 그림",
+      "cover": "https://image.millie.co.kr/service/cover/180193363/1d2d742adbb44469965ef0d71f267196.jpg",
+      "open_date": "2026-12-07",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "3d3b5ec23dd84662",
+      "title": "기묘한 사무소",
+      "author": "리줘잉 지음 / 정세경 옮김",
+      "cover": "https://image.millie.co.kr/service/cover/180193361/16ecc8e7d1de4022988b01cee261a272.jpg",
+      "open_date": "2026-12-07",
+      "is_audiobook": false,
+      "is_series": true,
       "is_comic": false
     }
   ]
