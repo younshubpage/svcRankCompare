@@ -1820,5 +1820,8 @@
       ]
     }
   },
-  "stale_stores": {}
+  "stale_stores": {
+    "kyobo_unlimited": "2026-12-04",
+    "kyobo_premium": "2026-12-04"
+  }
 }
