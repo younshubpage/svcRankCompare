@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T08:54:10.981356+09:00",
-  "count": 31,
+  "updated": "2026-12-07T13:22:32.165969+09:00",
+  "count": 34,
   "books": [
     {
       "id": "11e4dbfd1e6149e0",
@@ -273,6 +273,26 @@
       "is_comic": false
     },
     {
+      "id": "81adb112432a4d1f",
+      "title": "7호 당근 시장에서 레몬을 피하는 방법 [하루 10분, 경제로 세상 듣기 시즌2]",
+      "author": "재정경제부",
+      "cover": "https://image.millie.co.kr/service/cover/180192665/81f9c8aa993c4bf38805818fd00b240d.jpg",
+      "open_date": "2027-01-01",
+      "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "fd45cdedc77d44dd",
+      "title": "8호 땅과 집, 그리고 규제 이야기 [하루 10분, 경제로 세상 듣기 시즌2]",
+      "author": "재정경제부",
+      "cover": "https://image.millie.co.kr/service/cover/180192668/3bf62d166ffe429a97b78dc3dec69a0f.jpg",
+      "open_date": "2027-02-01",
+      "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
       "id": "2375fc47a496420b",
       "title": "오늘의 할 일",
       "author": "김동수",
@@ -293,22 +313,32 @@
       "is_comic": false
     },
     {
-      "id": "81adb112432a4d1f",
-      "title": "7호 당근 시장에서 레몬을 피하는 방법 [하루 10분, 경제로 세상 듣기 시즌2]",
-      "author": "재정경제부",
-      "cover": "https://image.millie.co.kr/service/cover/180192665/81f9c8aa993c4bf38805818fd00b240d.jpg",
-      "open_date": "2027-01-01",
-      "is_audiobook": true,
+      "id": "c675d26316074222",
+      "title": "어린이수학동아 Vol.18 : 2026.09.15",
+      "author": "어린이수학동아 편집부",
+      "cover": "https://image.millie.co.kr/service/cover/180192585/bba1c54d1c94417ab15a734835693662.jpg",
+      "open_date": "2026-12-15",
+      "is_audiobook": false,
       "is_series": false,
       "is_comic": false
     },
     {
-      "id": "fd45cdedc77d44dd",
-      "title": "8호 땅과 집, 그리고 규제 이야기 [하루 10분, 경제로 세상 듣기 시즌2]",
-      "author": "재정경제부",
-      "cover": "https://image.millie.co.kr/service/cover/180192668/3bf62d166ffe429a97b78dc3dec69a0f.jpg",
-      "open_date": "2027-02-01",
-      "is_audiobook": true,
+      "id": "115412526bd2402d",
+      "title": "어린이과학동아 Vol.18 : 2026.09.15",
+      "author": "어린이과학동아 편집부",
+      "cover": "https://image.millie.co.kr/service/cover/180192546/8780633782c343b6a74f84815a064797.jpg",
+      "open_date": "2026-12-15",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "5f982f16bf4c461f",
+      "title": "매경이코노미 2388호",
+      "author": "매경이코노미 편집부",
+      "cover": "https://image.millie.co.kr/service/cover/180195621/676917737d164523878e49484f73be5a.jpg",
+      "open_date": "2026-12-08",
+      "is_audiobook": false,
       "is_series": false,
       "is_comic": false
     }
