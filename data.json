@@ -87,7 +87,7 @@
             "p": 3
           },
           "millie": {
-            "t": 4,
+            "t": 6,
             "pid": "3c6a6202ffc142a6",
             "ship": "",
             "audio": false,
@@ -400,7 +400,7 @@
           "isbn": "싯다르타",
           "title": "싯다르타",
           "author": "헤르만 헤세 저/김길웅 역",
-          "pub": "",
+          "pub": "민음사",
           "yes24_crema": {
             "t": 24,
             "pid": "124731156",
@@ -409,7 +409,7 @@
             "p": 29
           },
           "millie": {
-            "t": 22,
+            "t": 14,
             "pid": "c30629db9f3a4f65",
             "ship": "",
             "audio": false,
@@ -729,13 +729,6 @@
             "ship": "",
             "audio": false,
             "p": 2
-          },
-          "millie": {
-            "t": 32,
-            "pid": "87a57cd0e86746a3",
-            "ship": "",
-            "audio": false,
-            "p": 32
           },
           "hkey": "워런버핏바이블완결판"
         },
@@ -1195,82 +1188,12 @@
           "hkey": "일일반출록"
         },
         {
-          "isbn": "경성활자미스터리",
-          "title": "경성 활자 미스터리",
-          "author": "이미정",
-          "pub": "창비",
-          "millie": {
-            "t": 3,
-            "pid": "51c489e38c0f4673",
-            "ship": "",
-            "audio": false,
-            "p": 3
-          },
-          "hkey": "경성활자미스터리"
-        },
-        {
-          "isbn": "일일반출록__audio",
-          "title": "일일 반출록",
-          "author": "성해나",
-          "pub": "무제(Muze)",
-          "millie": {
-            "t": 5,
-            "pid": "6c9429661a9444ff",
-            "ship": "",
-            "audio": true,
-            "p": 5
-          },
-          "hkey": "일일반출록__audio"
-        },
-        {
-          "isbn": "원하는답을찾으신것같네요",
-          "title": "원하는 답을 찾으신 것 같네요",
-          "author": "정세음",
-          "pub": "반타",
-          "millie": {
-            "t": 6,
-            "pid": "caa925ebbdf048fd",
-            "ship": "",
-            "audio": false,
-            "p": 6
-          },
-          "hkey": "원하는답을찾으신것같네요"
-        },
-        {
-          "isbn": "우리는가장밝은밤에헤어졌다__audio",
-          "title": "우리는 가장 밝은 밤에 헤어졌다",
-          "author": "표도르 도스토옙스키 지음 / 김희숙 옮김",
-          "pub": "윌마",
-          "millie": {
-            "t": 7,
-            "pid": "7fb192cc8d124580",
-            "ship": "",
-            "audio": true,
-            "p": 7
-          },
-          "hkey": "우리는가장밝은밤에헤어졌다__audio"
-        },
-        {
-          "isbn": "독하게돈공부__audio",
-          "title": "독하게 돈 공부",
-          "author": "박소연",
-          "pub": "메이븐",
-          "millie": {
-            "t": 8,
-            "pid": "288e15973d2d4533",
-            "ship": "",
-            "audio": true,
-            "p": 8
-          },
-          "hkey": "독하게돈공부__audio"
-        },
-        {
           "isbn": "찌니주의보",
           "title": "찌니주의보",
           "author": "정지아",
           "pub": "창비",
           "millie": {
-            "t": 9,
+            "t": 3,
             "pid": "d90340986559453e",
             "ship": "",
             "audio": false,
@@ -1279,32 +1202,32 @@
           "hkey": "찌니주의보"
         },
         {
-          "isbn": "동전게임",
-          "title": "동전 게임",
-          "author": "김동식",
-          "pub": "밀리의서재",
+          "isbn": "일일반출록__audio",
+          "title": "일일 반출록",
+          "author": "성해나",
+          "pub": "무제(Muze)",
           "millie": {
-            "t": 10,
-            "pid": "3082b85880de48e3",
-            "ship": "",
-            "audio": false,
-            "p": 10
-          },
-          "hkey": "동전게임"
-        },
-        {
-          "isbn": "한국사이상현상연구원__audio",
-          "title": "한국사 이상현상 연구원",
-          "author": "최인서",
-          "pub": "다이브",
-          "millie": {
-            "t": 11,
-            "pid": "8dd179f435e940cf",
+            "t": 4,
+            "pid": "6c9429661a9444ff",
             "ship": "",
             "audio": true,
-            "p": 11
+            "p": 5
           },
-          "hkey": "한국사이상현상연구원__audio"
+          "hkey": "일일반출록__audio"
+        },
+        {
+          "isbn": "경성활자미스터리",
+          "title": "경성 활자 미스터리",
+          "author": "이미정",
+          "pub": "창비",
+          "millie": {
+            "t": 5,
+            "pid": "51c489e38c0f4673",
+            "ship": "",
+            "audio": false,
+            "p": 3
+          },
+          "hkey": "경성활자미스터리"
         },
         {
           "isbn": "고작잠봉뵈르하나먹었을뿐인데",
@@ -1312,7 +1235,7 @@
           "author": "해어비",
           "pub": "밀리의서재",
           "millie": {
-            "t": 12,
+            "t": 7,
             "pid": "b35e295155f14290",
             "ship": "",
             "audio": false,
@@ -1321,46 +1244,74 @@
           "hkey": "고작잠봉뵈르하나먹었을뿐인데"
         },
         {
-          "isbn": "독하게돈공부",
-          "title": "독하게 돈 공부",
-          "author": "박소연",
-          "pub": "메이븐",
+          "isbn": "원하는답을찾으신것같네요",
+          "title": "원하는 답을 찾으신 것 같네요",
+          "author": "정세음",
+          "pub": "반타",
           "millie": {
-            "t": 13,
-            "pid": "5c9f57dc2a7f416f",
+            "t": 8,
+            "pid": "caa925ebbdf048fd",
             "ship": "",
             "audio": false,
-            "p": 13
+            "p": 6
           },
-          "hkey": "독하게돈공부"
+          "hkey": "원하는답을찾으신것같네요"
         },
         {
-          "isbn": "공부의종말",
-          "title": "공부의 종말",
-          "author": "로랑 알렉상드르, 올리비에 바보 지음 / 조민영 옮김",
-          "pub": "부키(주)",
+          "isbn": "자연의것들은그저자란다__audio",
+          "title": "자연의 것들은 그저 자란다",
+          "author": "이윤 리 지음 / 정혜윤 옮김",
+          "pub": "다산책방",
           "millie": {
-            "t": 14,
-            "pid": "0feccc48f11943fd",
+            "t": 9,
+            "pid": "e5110fec932a4807",
             "ship": "",
-            "audio": false,
-            "p": 14
+            "audio": true,
+            "p": null
           },
-          "hkey": "공부의종말"
+          "hkey": "자연의것들은그저자란다__audio"
         },
         {
-          "isbn": "세상에서가장아름다운이별",
-          "title": "세상에서 가장 아름다운 이별",
-          "author": "노희경 지음",
-          "pub": "북로그컴퍼니",
+          "isbn": "사춘기엄마의오장육부",
+          "title": "사춘기 엄마의 오장육부",
+          "author": "나민애 ",
+          "pub": "서교책방",
           "millie": {
-            "t": 15,
-            "pid": "b668ccfbe3054258",
+            "t": 10,
+            "pid": "0604cd0e41274384",
             "ship": "",
             "audio": false,
-            "p": 15
+            "p": null
           },
-          "hkey": "세상에서가장아름다운이별"
+          "hkey": "사춘기엄마의오장육부"
+        },
+        {
+          "isbn": "우리는가장밝은밤에헤어졌다__audio",
+          "title": "우리는 가장 밝은 밤에 헤어졌다",
+          "author": "표도르 도스토옙스키 지음 / 김희숙 옮김",
+          "pub": "윌마",
+          "millie": {
+            "t": 11,
+            "pid": "7fb192cc8d124580",
+            "ship": "",
+            "audio": true,
+            "p": 7
+          },
+          "hkey": "우리는가장밝은밤에헤어졌다__audio"
+        },
+        {
+          "isbn": "한국사이상현상연구원__audio",
+          "title": "한국사 이상현상 연구원",
+          "author": "최인서",
+          "pub": "다이브",
+          "millie": {
+            "t": 12,
+            "pid": "8dd179f435e940cf",
+            "ship": "",
+            "audio": true,
+            "p": 11
+          },
+          "hkey": "한국사이상현상연구원__audio"
         },
         {
           "isbn": "눈물을마시는새1",
@@ -1368,7 +1319,7 @@
           "author": "이영도",
           "pub": "황금가지",
           "millie": {
-            "t": 16,
+            "t": 13,
             "pid": "b1bc577bd4e34497",
             "ship": "",
             "audio": false,
@@ -1377,152 +1328,54 @@
           "hkey": "눈물을마시는새1"
         },
         {
-          "isbn": "일요일에잊힌사람들",
-          "title": "일요일에 잊힌 사람들",
-          "author": "발레리 페랭 지음 / 장소미 옮김",
-          "pub": "엘리",
-          "millie": {
-            "t": 18,
-            "pid": "a36facbdbdca4c63",
-            "ship": "",
-            "audio": false,
-            "p": 18
-          },
-          "hkey": "일요일에잊힌사람들"
-        },
-        {
-          "isbn": "같은여자끼리",
-          "title": "같은 여자끼리",
-          "author": "청예",
+          "isbn": "동전게임",
+          "title": "동전 게임",
+          "author": "김동식",
           "pub": "밀리의서재",
           "millie": {
-            "t": 19,
-            "pid": "30f18a1196304025",
+            "t": 15,
+            "pid": "3082b85880de48e3",
             "ship": "",
             "audio": false,
-            "p": 19
+            "p": 10
           },
-          "hkey": "같은여자끼리"
+          "hkey": "동전게임"
         },
         {
-          "isbn": "내게무해한사람",
-          "title": "내게 무해한 사람",
-          "author": "최은영",
-          "pub": "문학동네",
+          "isbn": "공부의종말",
+          "title": "공부의 종말",
+          "author": "로랑 알렉상드르, 올리비에 바보 지음 / 조민영 옮김",
+          "pub": "부키(주)",
           "millie": {
-            "t": 20,
-            "pid": "a953049307304bfa",
+            "t": 16,
+            "pid": "0feccc48f11943fd",
             "ship": "",
             "audio": false,
-            "p": 20
+            "p": 14
           },
-          "hkey": "내게무해한사람"
+          "hkey": "공부의종말"
         },
         {
-          "isbn": "순례주택",
-          "title": "순례 주택",
-          "author": "유은실",
-          "pub": "",
+          "isbn": "프로젝트헤일메리__audio",
+          "title": "프로젝트 헤일메리",
+          "author": "앤디 위어",
+          "pub": "알에이치코리아(RHK)",
           "millie": {
-            "t": 23,
-            "pid": "eaa6be736a49480d",
-            "ship": "",
-            "audio": false,
-            "p": 23
-          },
-          "hkey": "순례주택"
-        },
-        {
-          "isbn": "쇼펜하우어인생수업한번뿐인삶이렇게살아라",
-          "title": "쇼펜하우어 인생수업: 한 번뿐인 삶 이렇게 살아라",
-          "author": "쇼펜하우어",
-          "pub": "",
-          "millie": {
-            "t": 24,
-            "pid": "93569bb033714d3f",
-            "ship": "",
-            "audio": false,
-            "p": 24
-          },
-          "hkey": "쇼펜하우어인생수업한번뿐인삶이렇게살아라"
-        },
-        {
-          "isbn": "대화할때필요한최소한의상식문장력__audio",
-          "title": "대화할 때 필요한 최소한의 상식 - 문장력",
-          "author": "오원재",
-          "pub": "",
-          "millie": {
-            "t": 25,
-            "pid": "1edee72d9b4b4763",
+            "t": 18,
+            "pid": "15924be3ab024184",
             "ship": "",
             "audio": true,
-            "p": 25
+            "p": 43
           },
-          "hkey": "대화할때필요한최소한의상식문장력__audio"
-        },
-        {
-          "isbn": "불필요한생각버리기연습",
-          "title": "불필요한 생각 버리기 연습",
-          "author": "스즈키 도시아키",
-          "pub": "",
-          "millie": {
-            "t": 26,
-            "pid": "c362c18a725d4a99",
-            "ship": "",
-            "audio": false,
-            "p": 26
-          },
-          "hkey": "불필요한생각버리기연습"
-        },
-        {
-          "isbn": "눈물을마시는새1__audio",
-          "title": "눈물을 마시는 새 1",
-          "author": "이영도",
-          "pub": "",
-          "millie": {
-            "t": 27,
-            "pid": "ae789eb411374d32",
-            "ship": "",
-            "audio": true,
-            "p": 27
-          },
-          "hkey": "눈물을마시는새1__audio"
-        },
-        {
-          "isbn": "이토록멋진휴식",
-          "title": "이토록 멋진 휴식",
-          "author": "존피치, 맥스프렌젤 지음 / 손현선 옮김",
-          "pub": "",
-          "millie": {
-            "t": 28,
-            "pid": "74b4237866f3452e",
-            "ship": "",
-            "audio": false,
-            "p": 28
-          },
-          "hkey": "이토록멋진휴식"
-        },
-        {
-          "isbn": "회복탄력성",
-          "title": "회복탄력성",
-          "author": "김주환",
-          "pub": "",
-          "millie": {
-            "t": 29,
-            "pid": "cbfce4ac5698433b",
-            "ship": "",
-            "audio": false,
-            "p": 29
-          },
-          "hkey": "회복탄력성"
+          "hkey": "프로젝트헤일메리__audio"
         },
         {
           "isbn": "혼모노",
           "title": "혼모노",
           "author": "성해나",
-          "pub": "",
+          "pub": "창비",
           "millie": {
-            "t": 30,
+            "t": 19,
             "pid": "ee335c0dbe4c4d92",
             "ship": "",
             "audio": false,
@@ -1531,74 +1384,130 @@
           "hkey": "혼모노"
         },
         {
-          "isbn": "데미안",
-          "title": "데미안",
-          "author": "헤르만 헤세 지음 / 전영애 옮김",
-          "pub": "",
+          "isbn": "쇼펜하우어인생수업한번뿐인삶이렇게살아라",
+          "title": "쇼펜하우어 인생수업: 한 번뿐인 삶 이렇게 살아라",
+          "author": "쇼펜하우어",
+          "pub": "하이스트",
           "millie": {
-            "t": 31,
-            "pid": "21b5262b146840fc",
+            "t": 20,
+            "pid": "93569bb033714d3f",
             "ship": "",
             "audio": false,
-            "p": 31
+            "p": 24
           },
-          "hkey": "데미안"
+          "hkey": "쇼펜하우어인생수업한번뿐인삶이렇게살아라"
         },
         {
-          "isbn": "후회없는삶을위한아주오래된가르침",
-          "title": "후회 없는 삶을 위한 아주 오래된 가르침",
-          "author": "기타가와 야스시 지음 / 지소연 옮김 ",
+          "isbn": "운명거래연구소__audio",
+          "title": "운명 거래 연구소",
+          "author": "도선우",
           "pub": "",
           "millie": {
-            "t": 33,
-            "pid": "f00bb9fc27bf4dad",
-            "ship": "",
-            "audio": false,
-            "p": 33
-          },
-          "hkey": "후회없는삶을위한아주오래된가르침"
-        },
-        {
-          "isbn": "가재가노래하는곳",
-          "title": "가재가 노래하는 곳",
-          "author": "델리아 오언스 (지은이), 김선형 (옮긴이)",
-          "pub": "",
-          "millie": {
-            "t": 34,
-            "pid": "c7510e5687cb4c84",
-            "ship": "",
-            "audio": false,
-            "p": 34
-          },
-          "hkey": "가재가노래하는곳"
-        },
-        {
-          "isbn": "트렌드코리아2027__audio",
-          "title": "트렌드 코리아 2027",
-          "author": "김난도, 전미영, 최지혜, 권정윤, 한다혜, 이혜원, 전다현, 이수진, 서유현, 이준영, 이향은, 김나은, 문지수",
-          "pub": "",
-          "millie": {
-            "t": 35,
-            "pid": "88bea0211d5448f9",
+            "t": 22,
+            "pid": "e1876059a3ff4ffd",
             "ship": "",
             "audio": true,
-            "p": 35
+            "p": 44
           },
-          "hkey": "트렌드코리아2027__audio"
+          "hkey": "운명거래연구소__audio"
         },
         {
-          "isbn": "박태웅의ai사회",
-          "title": "박태웅의 AI 사회",
-          "author": "박태웅",
+          "isbn": "눈물을마시는새1__audio",
+          "title": "눈물을 마시는 새 1",
+          "author": "이영도",
           "pub": "",
           "millie": {
-            "t": 36,
-            "pid": "f9bd4e9ffae5446b",
+            "t": 23,
+            "pid": "ae789eb411374d32",
+            "ship": "",
+            "audio": true,
+            "p": 27
+          },
+          "hkey": "눈물을마시는새1__audio"
+        },
+        {
+          "isbn": "대화할때필요한최소한의상식문장력__audio",
+          "title": "대화할 때 필요한 최소한의 상식 - 문장력",
+          "author": "오원재",
+          "pub": "",
+          "millie": {
+            "t": 24,
+            "pid": "1edee72d9b4b4763",
+            "ship": "",
+            "audio": true,
+            "p": 25
+          },
+          "hkey": "대화할때필요한최소한의상식문장력__audio"
+        },
+        {
+          "isbn": "나는고양이로소이다",
+          "title": "나는 고양이로소이다",
+          "author": "나쓰메소세키 지음, 송태욱 옮김",
+          "pub": "",
+          "millie": {
+            "t": 25,
+            "pid": "b6fd9899597d49da",
             "ship": "",
             "audio": false,
-            "p": 36
+            "p": null
           },
-          "hkey": "박태웅의ai사회"
+          "hkey": "나는고양이로소이다"
+        },
+        {
+          "isbn": "세상에서가장아름다운이별",
+          "title": "세상에서 가장 아름다운 이별",
+          "author": "노희경 지음",
+          "pub": "",
+          "millie": {
+            "t": 26,
+            "pid": "b668ccfbe3054258",
+            "ship": "",
+            "audio": false,
+            "p": 15
+          },
+          "hkey": "세상에서가장아름다운이별"
+        },
+        {
+          "isbn": "달걀의온기__audio",
+          "title": "달걀의 온기",
+          "author": "김혜진",
+          "pub": "",
+          "millie": {
+            "t": 27,
+            "pid": "823330b920074077",
+            "ship": "",
+            "audio": true,
+            "p": null
+          },
+          "hkey": "달걀의온기__audio"
+        },
+        {
+          "isbn": "부처님말씀대로살아보니__audio",
+          "title": "부처님 말씀대로 살아보니",
+          "author": "토니 페르난도 지음 / 강정선 옮김",
+          "pub": "",
+          "millie": {
+            "t": 28,
+            "pid": "9d274317cde44ffb",
+            "ship": "",
+            "audio": true,
+            "p": null
+          },
+          "hkey": "부처님말씀대로살아보니__audio"
+        },
+        {
+          "isbn": "독하게돈공부__audio",
+          "title": "독하게 돈 공부",
+          "author": "박소연",
+          "pub": "",
+          "millie": {
+            "t": 29,
+            "pid": "288e15973d2d4533",
+            "ship": "",
+            "audio": true,
+            "p": 8
+          },
+          "hkey": "독하게돈공부__audio"
         },
         {
           "isbn": "이방인",
@@ -1606,7 +1515,7 @@
           "author": "알베르 카뮈 지음 / 김화영 옮김 ",
           "pub": "",
           "millie": {
-            "t": 37,
+            "t": 30,
             "pid": "0032db4361e349a0",
             "ship": "",
             "audio": false,
@@ -1615,46 +1524,144 @@
           "hkey": "이방인"
         },
         {
-          "isbn": "빵집에서는수수께끼의향기가난다__audio",
-          "title": "빵집에서는 수수께끼의 향기가 난다",
-          "author": "쓰치야 우사기 지음 / 이선희 옮김",
+          "isbn": "더블클릭",
+          "title": "더블 클릭",
+          "author": "알간지",
+          "pub": "",
+          "millie": {
+            "t": 31,
+            "pid": "db1531de6169401b",
+            "ship": "",
+            "audio": false,
+            "p": null
+          },
+          "hkey": "더블클릭"
+        },
+        {
+          "isbn": "매경이코노미2388호",
+          "title": "매경이코노미 2388호",
+          "author": "매경이코노미 편집부",
+          "pub": "",
+          "millie": {
+            "t": 32,
+            "pid": "5f982f16bf4c461f",
+            "ship": "",
+            "audio": false,
+            "p": null
+          },
+          "hkey": "매경이코노미2388호"
+        },
+        {
+          "isbn": "독하게돈공부",
+          "title": "독하게 돈 공부",
+          "author": "박소연",
+          "pub": "",
+          "millie": {
+            "t": 33,
+            "pid": "5c9f57dc2a7f416f",
+            "ship": "",
+            "audio": false,
+            "p": 13
+          },
+          "hkey": "독하게돈공부"
+        },
+        {
+          "isbn": "괴테는모든것을말했다__audio",
+          "title": "괴테는 모든 것을 말했다",
+          "author": "스즈키 유이 지음 / 이지수 옮김",
+          "pub": "",
+          "millie": {
+            "t": 34,
+            "pid": "07645d9e898544a3",
+            "ship": "",
+            "audio": true,
+            "p": null
+          },
+          "hkey": "괴테는모든것을말했다__audio"
+        },
+        {
+          "isbn": "내게무해한사람",
+          "title": "내게 무해한 사람",
+          "author": "최은영",
+          "pub": "",
+          "millie": {
+            "t": 35,
+            "pid": "a953049307304bfa",
+            "ship": "",
+            "audio": false,
+            "p": 20
+          },
+          "hkey": "내게무해한사람"
+        },
+        {
+          "isbn": "그리고강은그녀를끌어내린다__audio",
+          "title": "그리고 강은 그녀를 끌어내린다",
+          "author": "윤지현 지음 / 박지선 옮김",
+          "pub": "",
+          "millie": {
+            "t": 36,
+            "pid": "3448e6751f6f4fd4",
+            "ship": "",
+            "audio": true,
+            "p": 48
+          },
+          "hkey": "그리고강은그녀를끌어내린다__audio"
+        },
+        {
+          "isbn": "불필요한생각버리기연습",
+          "title": "불필요한 생각 버리기 연습",
+          "author": "스즈키 도시아키",
+          "pub": "",
+          "millie": {
+            "t": 37,
+            "pid": "c362c18a725d4a99",
+            "ship": "",
+            "audio": false,
+            "p": 26
+          },
+          "hkey": "불필요한생각버리기연습"
+        },
+        {
+          "isbn": "돌이킬수있는",
+          "title": "돌이킬 수 있는",
+          "author": "문목하",
           "pub": "",
           "millie": {
             "t": 38,
-            "pid": "3f43ead8927b47a8",
+            "pid": "5567abb55df04f5e",
             "ship": "",
-            "audio": true,
-            "p": 38
+            "audio": false,
+            "p": null
           },
-          "hkey": "빵집에서는수수께끼의향기가난다__audio"
+          "hkey": "돌이킬수있는"
         },
         {
-          "isbn": "왜나는너를사랑하는가__audio",
-          "title": "왜 나는 너를 사랑하는가",
-          "author": "알랭 드 보통",
+          "isbn": "같은여자끼리",
+          "title": "같은 여자끼리",
+          "author": "청예",
           "pub": "",
           "millie": {
             "t": 39,
-            "pid": "89afc4a65f7249e2",
+            "pid": "30f18a1196304025",
             "ship": "",
-            "audio": true,
-            "p": 39
+            "audio": false,
+            "p": 19
           },
-          "hkey": "왜나는너를사랑하는가__audio"
+          "hkey": "같은여자끼리"
         },
         {
-          "isbn": "가면산장살인사건",
-          "title": "가면 산장 살인 사건",
-          "author": "히가시노 게이고 / 김난주",
+          "isbn": "트렌드코리아2027__audio",
+          "title": "트렌드 코리아 2027",
+          "author": "김난도, 전미영, 최지혜, 권정윤, 한다혜, 이혜원, 전다현, 이수진, 서유현, 이준영, 이향은, 김나은, 문지수",
           "pub": "",
           "millie": {
             "t": 40,
-            "pid": "e58fadd3365a4bf9",
+            "pid": "88bea0211d5448f9",
             "ship": "",
-            "audio": false,
-            "p": 40
+            "audio": true,
+            "p": 35
           },
-          "hkey": "가면산장살인사건"
+          "hkey": "트렌드코리아2027__audio"
         },
         {
           "isbn": "세네카인생수업죽음을두려워하기전에제대로살지못한삶을두려워하라",
@@ -1671,102 +1678,18 @@
           "hkey": "세네카인생수업죽음을두려워하기전에제대로살지못한삶을두려워하라"
         },
         {
-          "isbn": "홍학의자리",
-          "title": "홍학의 자리",
-          "author": "정해연",
+          "isbn": "데미안",
+          "title": "데미안",
+          "author": "헤르만 헤세 지음 / 전영애 옮김",
           "pub": "",
           "millie": {
             "t": 42,
-            "pid": "806508b09ed74322",
+            "pid": "21b5262b146840fc",
             "ship": "",
             "audio": false,
-            "p": 42
+            "p": 31
           },
-          "hkey": "홍학의자리"
-        },
-        {
-          "isbn": "프로젝트헤일메리__audio",
-          "title": "프로젝트 헤일메리",
-          "author": "앤디 위어",
-          "pub": "",
-          "millie": {
-            "t": 43,
-            "pid": "15924be3ab024184",
-            "ship": "",
-            "audio": true,
-            "p": 43
-          },
-          "hkey": "프로젝트헤일메리__audio"
-        },
-        {
-          "isbn": "운명거래연구소__audio",
-          "title": "운명 거래 연구소",
-          "author": "도선우",
-          "pub": "",
-          "millie": {
-            "t": 44,
-            "pid": "e1876059a3ff4ffd",
-            "ship": "",
-            "audio": true,
-            "p": 44
-          },
-          "hkey": "운명거래연구소__audio"
-        },
-        {
-          "isbn": "첫사랑혼밥식당",
-          "title": "첫사랑 혼밥식당",
-          "author": "범유진",
-          "pub": "",
-          "millie": {
-            "t": 45,
-            "pid": "79621e9cd0264150",
-            "ship": "",
-            "audio": false,
-            "p": 45
-          },
-          "hkey": "첫사랑혼밥식당"
-        },
-        {
-          "isbn": "사랑의기술",
-          "title": "사랑의 기술",
-          "author": "에리히 프롬 지음 / 강주헌 옮김",
-          "pub": "",
-          "millie": {
-            "t": 46,
-            "pid": "eb878ff9c91b416a",
-            "ship": "",
-            "audio": false,
-            "p": 46
-          },
-          "hkey": "사랑의기술"
-        },
-        {
-          "isbn": "브로콜리지만사랑받고싶어두번째이야기",
-          "title": "브로콜리지만 사랑받고 싶어: 두 번째 이야기",
-          "author": "달다름 지음 / 서영 그림",
-          "pub": "",
-          "millie": {
-            "t": 47,
-            "pid": "ad50f079e99e4774",
-            "ship": "",
-            "audio": false,
-            "p": 47
-          },
-          "hkey": "브로콜리지만사랑받고싶어두번째이야기"
-        },
-        {
-          "isbn": "그리고강은그녀를끌어내린다__audio",
-          "title": "그리고 강은 그녀를 끌어내린다",
-          "author": "윤지현 지음 / 박지선 옮김",
-          "pub": "",
-          "millie": {
-            "t": 48,
-            "pid": "3448e6751f6f4fd4",
-            "ship": "",
-            "audio": true,
-            "p": 48
-          },
-          "hkey": "그리고강은그녀를끌어내린다__audio"
+          "hkey": "데미안"
         },
         {
           "isbn": "나는당신이빈틈없이행복했으면좋겠습니다",
@@ -1774,7 +1697,7 @@
           "author": "이혁",
           "pub": "",
           "millie": {
-            "t": 49,
+            "t": 43,
             "pid": "6219b46d8eee4cec",
             "ship": "",
             "audio": false,
@@ -1783,18 +1706,102 @@
           "hkey": "나는당신이빈틈없이행복했으면좋겠습니다"
         },
         {
-          "isbn": "총균쇠",
-          "title": "총 균 쇠",
-          "author": "재레드 다이아몬드 지음 / 강주헌 옮김",
+          "isbn": "저재밌는거혼자아는사람아닙니다",
+          "title": "저 재밌는 거 혼자 아는 사람 아닙니다",
+          "author": "쩜(신시연)",
+          "pub": "",
+          "millie": {
+            "t": 44,
+            "pid": "e82e288ca17e438e",
+            "ship": "",
+            "audio": false,
+            "p": null
+          },
+          "hkey": "저재밌는거혼자아는사람아닙니다"
+        },
+        {
+          "isbn": "최소한의삼국지__audio",
+          "title": "최소한의 삼국지",
+          "author": "최태성 지음 / 이성원 감수",
+          "pub": "",
+          "millie": {
+            "t": 45,
+            "pid": "08f64a8c59274998",
+            "ship": "",
+            "audio": true,
+            "p": null
+          },
+          "hkey": "최소한의삼국지__audio"
+        },
+        {
+          "isbn": "가면산장살인사건",
+          "title": "가면 산장 살인 사건",
+          "author": "히가시노 게이고 / 김난주",
+          "pub": "",
+          "millie": {
+            "t": 46,
+            "pid": "e58fadd3365a4bf9",
+            "ship": "",
+            "audio": false,
+            "p": 40
+          },
+          "hkey": "가면산장살인사건"
+        },
+        {
+          "isbn": "니체의초월자",
+          "title": "니체의 초월자",
+          "author": "프리드리히 니체 지음 / 김철 옮김",
+          "pub": "",
+          "millie": {
+            "t": 47,
+            "pid": "ee0a8a960d254e62",
+            "ship": "",
+            "audio": false,
+            "p": null
+          },
+          "hkey": "니체의초월자"
+        },
+        {
+          "isbn": "싯다르타__audio",
+          "title": "싯다르타",
+          "author": "헤르만 헤세 지음 / 박병덕 옮김 ",
+          "pub": "",
+          "millie": {
+            "t": 48,
+            "pid": "a4a3d7846b3d4bea",
+            "ship": "",
+            "audio": true,
+            "p": null
+          },
+          "hkey": "싯다르타__audio"
+        },
+        {
+          "isbn": "일요일에잊힌사람들",
+          "title": "일요일에 잊힌 사람들",
+          "author": "발레리 페랭 지음 / 장소미 옮김",
+          "pub": "",
+          "millie": {
+            "t": 49,
+            "pid": "a36facbdbdca4c63",
+            "ship": "",
+            "audio": false,
+            "p": 18
+          },
+          "hkey": "일요일에잊힌사람들"
+        },
+        {
+          "isbn": "박태웅의ai사회",
+          "title": "박태웅의 AI 사회",
+          "author": "박태웅",
           "pub": "",
           "millie": {
             "t": 50,
-            "pid": "f597af3b22f74426",
+            "pid": "f9bd4e9ffae5446b",
             "ship": "",
             "audio": false,
-            "p": 50
+            "p": 36
           },
-          "hkey": "총균쇠"
+          "hkey": "박태웅의ai사회"
         }
       ]
     }
