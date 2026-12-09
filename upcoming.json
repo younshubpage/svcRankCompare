@@ -1,17 +1,7 @@
 {
-  "updated": "2026-12-08T17:22:38.782320+09:00",
-  "count": 52,
+  "updated": "2026-12-09T09:15:28.380606+09:00",
+  "count": 50,
   "books": [
-    {
-      "id": "11e4dbfd1e6149e0",
-      "title": "살",
-      "author": "데이비드 솔로이 지음 / 송예슬 옮김",
-      "cover": "https://image.millie.co.kr/service/cover/180192356/71408a4ec635410896ffbb96d2c6438a.jpg",
-      "open_date": "2026-12-09",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
     {
       "id": "0feccc48f11943fd",
       "title": "공부의 종말",
@@ -38,16 +28,6 @@
       "author": "프리다 맥파든 지음 / 이경아 옮김",
       "cover": "https://image.millie.co.kr/service/cover/180185051/74ac54d47ed844a5be448e627fb1d5e3.jpg",
       "open_date": "2026-12-21",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "76a5b79baa7246a2",
-      "title": "남겨진 것들의 기록",
-      "author": "김새별, 전애원",
-      "cover": "https://image.millie.co.kr/service/cover/180192040/44c304a29a2f4243b119d79482962153.jpg",
-      "open_date": "2026-12-09",
       "is_audiobook": true,
       "is_series": false,
       "is_comic": false
@@ -283,41 +263,11 @@
       "is_comic": false
     },
     {
-      "id": "d4eee5ecef0c4a94",
-      "title": "희망 (오디오 요약판)",
-      "author": "양귀자",
-      "cover": "https://image.millie.co.kr/service/cover/180194970/5ec45d154ed141cf86a7662e1fd3d434.jpg",
-      "open_date": "2026-12-14",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "f413f1765bf245d0",
-      "title": "천년의 사랑 (오디오 요약판)",
-      "author": "양귀자",
-      "cover": "https://image.millie.co.kr/service/cover/180194961/b94dd41d4d9649cdb0ef73dad1f40929.jpg",
-      "open_date": "2026-12-14",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "89ac2db745a2402d",
-      "title": "사랑의 기술",
-      "author": "에리히 프롬 지음 / 강주헌 옮김",
-      "cover": "https://image.millie.co.kr/service/cover/180195557/0c0562e47f4d485a94f8e26f07deae71.jpg",
-      "open_date": "2026-12-09",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "3b051b0c06a64e8b",
-      "title": "불안한 완벽주의자를 위한 책",
-      "author": "마이클 투히그, 클라리사 옹 지음 / 이진 옮김",
-      "cover": "https://img.millie.co.kr/200x/service/cover/179607043/746aba2a0cdd4b4481d907a5f6e3cdc6.jpg",
-      "open_date": "2026-12-10",
+      "id": "c83845e76fb040be",
+      "title": "계산된 삶",
+      "author": "앤 차녹 지음 / 김창규 옮김",
+      "cover": "https://image.millie.co.kr/service/cover/180192372/ba21df0708124e1fb37aa45357b4d36a.jpg",
+      "open_date": "2026-12-21",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -333,11 +283,31 @@
       "is_comic": false
     },
     {
-      "id": "c83845e76fb040be",
-      "title": "계산된 삶",
-      "author": "앤 차녹 지음 / 김창규 옮김",
-      "cover": "https://image.millie.co.kr/service/cover/180192372/ba21df0708124e1fb37aa45357b4d36a.jpg",
-      "open_date": "2026-12-21",
+      "id": "f413f1765bf245d0",
+      "title": "천년의 사랑 (오디오 요약판)",
+      "author": "양귀자",
+      "cover": "https://image.millie.co.kr/service/cover/180194961/b94dd41d4d9649cdb0ef73dad1f40929.jpg",
+      "open_date": "2026-12-14",
+      "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "d4eee5ecef0c4a94",
+      "title": "희망 (오디오 요약판)",
+      "author": "양귀자",
+      "cover": "https://image.millie.co.kr/service/cover/180194970/5ec45d154ed141cf86a7662e1fd3d434.jpg",
+      "open_date": "2026-12-14",
+      "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "3b051b0c06a64e8b",
+      "title": "불안한 완벽주의자를 위한 책",
+      "author": "마이클 투히그, 클라리사 옹 지음 / 이진 옮김",
+      "cover": "https://img.millie.co.kr/200x/service/cover/179607043/746aba2a0cdd4b4481d907a5f6e3cdc6.jpg",
+      "open_date": "2026-12-10",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -393,6 +363,16 @@
       "is_comic": false
     },
     {
+      "id": "c70e9fc411b84667",
+      "title": "예민해서 힘들 땐 뇌과학",
+      "author": "린네아 파살러 지음 / 김미정 옮김 ",
+      "cover": "https://img.millie.co.kr/200x/service/cover/180066114/2c8dbb5688774c5891fd9bf894f4988a.jpg",
+      "open_date": "2026-12-10",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
       "id": "2661eeb266b14a09",
       "title": "데일 카네기 인간관계론",
       "author": "데일 카네기",
@@ -413,31 +393,11 @@
       "is_comic": false
     },
     {
-      "id": "c70e9fc411b84667",
-      "title": "예민해서 힘들 땐 뇌과학",
-      "author": "린네아 파살러 지음 / 김미정 옮김 ",
-      "cover": "https://img.millie.co.kr/200x/service/cover/180066114/2c8dbb5688774c5891fd9bf894f4988a.jpg",
-      "open_date": "2026-12-10",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
       "id": "c675d26316074222",
       "title": "어린이수학동아 Vol.18 : 2026.09.15",
       "author": "어린이수학동아 편집부",
       "cover": "https://image.millie.co.kr/service/cover/180192585/bba1c54d1c94417ab15a734835693662.jpg",
       "open_date": "2026-12-15",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "28b6e7034e5843c6",
-      "title": "1% 카피라이터의 기록법",
-      "author": "아라키 슌야 지음 / 신찬 옮김",
-      "cover": "https://image.millie.co.kr/service/cover/180164228/fc75d99d9a384e68b6f4ba805cd45fd6.jpg",
-      "open_date": "2026-12-10",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -453,32 +413,22 @@
       "is_comic": false
     },
     {
-      "id": "ef89c384f2d844b9",
-      "title": "이토록 다정한 사춘기 상담소",
-      "author": "이정아",
-      "cover": "https://img.millie.co.kr/200x/service/cover/179676094/6096e31ebd1449a585d13aa721359eda.jpg",
+      "id": "28b6e7034e5843c6",
+      "title": "1% 카피라이터의 기록법",
+      "author": "아라키 슌야 지음 / 신찬 옮김",
+      "cover": "https://image.millie.co.kr/service/cover/180164228/fc75d99d9a384e68b6f4ba805cd45fd6.jpg",
       "open_date": "2026-12-10",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
     },
     {
-      "id": "0fcee731865f4e82",
-      "title": "엄마의 멘탈 수업",
-      "author": "데니즈 머렉 지음 / 신솔잎 옮김",
-      "cover": "https://img.millie.co.kr/200x/service/cover/179676712/68cfbed1e934472eb4944e44afdbf6e2.jpg",
-      "open_date": "2026-12-10",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "779ecbf21e374e24",
-      "title": "조용한 회복",
-      "author": "박재연",
-      "cover": "https://image.millie.co.kr/service/cover/180116527/580d0c7538a34e6db3400a4bb040880f.jpg",
-      "open_date": "2026-12-10",
-      "is_audiobook": false,
+      "id": "2375fc47a496420b",
+      "title": "오늘의 할 일",
+      "author": "김동수",
+      "cover": "https://image.millie.co.kr/service/cover/180194205/4519a458d1ae46b0807b24c6e8aae200.jpg",
+      "open_date": "2026-12-14",
+      "is_audiobook": true,
       "is_series": false,
       "is_comic": false
     },
@@ -493,12 +443,22 @@
       "is_comic": false
     },
     {
-      "id": "2375fc47a496420b",
-      "title": "오늘의 할 일",
-      "author": "김동수",
-      "cover": "https://image.millie.co.kr/service/cover/180194205/4519a458d1ae46b0807b24c6e8aae200.jpg",
-      "open_date": "2026-12-14",
-      "is_audiobook": true,
+      "id": "779ecbf21e374e24",
+      "title": "조용한 회복",
+      "author": "박재연",
+      "cover": "https://image.millie.co.kr/service/cover/180116527/580d0c7538a34e6db3400a4bb040880f.jpg",
+      "open_date": "2026-12-10",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "ef89c384f2d844b9",
+      "title": "이토록 다정한 사춘기 상담소",
+      "author": "이정아",
+      "cover": "https://img.millie.co.kr/200x/service/cover/179676094/6096e31ebd1449a585d13aa721359eda.jpg",
+      "open_date": "2026-12-10",
+      "is_audiobook": false,
       "is_series": false,
       "is_comic": false
     },
@@ -518,6 +478,26 @@
       "author": "재정경제부",
       "cover": "https://image.millie.co.kr/service/cover/180192668/3bf62d166ffe429a97b78dc3dec69a0f.jpg",
       "open_date": "2027-02-01",
+      "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "b8ab5deb8a2645fb",
+      "title": "클로드 스킬 AI 비서 고용하기 클로드 코드 X MCP 커넥터 X 옵시디언",
+      "author": "제이든",
+      "cover": "https://image.millie.co.kr/service/cover/180195818/911aa2d3f10645f9abb4276a49f61830.jpg",
+      "open_date": "2026-12-13",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "4d80baff0ee54dd6",
+      "title": "요즘 소비 트렌드 2027",
+      "author": "노준영",
+      "cover": "https://image.millie.co.kr/service/cover/180195169/716509267f6c4786ac7f31f7027e9cfc.jpg",
+      "open_date": "2026-12-11",
       "is_audiobook": true,
       "is_series": false,
       "is_comic": false
