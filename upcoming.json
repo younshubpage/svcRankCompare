@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T09:01:07.201824+09:00",
-  "count": 48,
+  "updated": "2026-12-10T20:22:31.323454+09:00",
+  "count": 54,
   "books": [
     {
       "id": "0feccc48f11943fd",
@@ -423,16 +423,6 @@
       "is_comic": false
     },
     {
-      "id": "fd45cdedc77d44dd",
-      "title": "8호 땅과 집, 그리고 규제 이야기 [하루 10분, 경제로 세상 듣기 시즌2]",
-      "author": "재정경제부",
-      "cover": "https://image.millie.co.kr/service/cover/180192668/3bf62d166ffe429a97b78dc3dec69a0f.jpg",
-      "open_date": "2027-02-01",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
       "id": "81adb112432a4d1f",
       "title": "7호 당근 시장에서 레몬을 피하는 방법 [하루 10분, 경제로 세상 듣기 시즌2]",
       "author": "재정경제부",
@@ -449,6 +439,16 @@
       "cover": "https://image.millie.co.kr/service/cover/180195918/64b37ab83eec4b49b4a4ea14058b9bc2.jpg",
       "open_date": "2026-12-21",
       "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "fd45cdedc77d44dd",
+      "title": "8호 땅과 집, 그리고 규제 이야기 [하루 10분, 경제로 세상 듣기 시즌2]",
+      "author": "재정경제부",
+      "cover": "https://image.millie.co.kr/service/cover/180192668/3bf62d166ffe429a97b78dc3dec69a0f.jpg",
+      "open_date": "2027-02-01",
+      "is_audiobook": true,
       "is_series": false,
       "is_comic": false
     },
@@ -480,6 +480,66 @@
       "open_date": "2026-12-14",
       "is_audiobook": false,
       "is_series": true,
+      "is_comic": false
+    },
+    {
+      "id": "029c8d227bda40e5",
+      "title": "어디서부터 읽을까, 정이현",
+      "author": "밀리의서재",
+      "cover": "https://image.millie.co.kr/service/cover/180196211/8556681e0fdc43c78b16b52e805cb448.jpg",
+      "open_date": "2026-12-14",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "3bb13a4ad1554d7f",
+      "title": "도파민네이션",
+      "author": "애나 렘키 지음 / 김두완 옮김",
+      "cover": "https://image.millie.co.kr/service/cover/180195542/73e8ea725ee440ff813029c3299fb595.jpg",
+      "open_date": "2026-12-23",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "a184f5cfe5094c22",
+      "title": "쓸 만한 어른",
+      "author": "이호선",
+      "cover": "https://image.millie.co.kr/service/cover/180195995/8da3db9bb704446ebb81a87e777dce04.jpg",
+      "open_date": "2026-12-24",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "95e1c112b3344ad9",
+      "title": "시간의 감촉",
+      "author": "은희경",
+      "cover": "https://image.millie.co.kr/service/cover/180195792/bdefd645511342c6a3eee1d9c327bc7f.jpg",
+      "open_date": "2027-01-01",
+      "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "091a6fe9773e4e53",
+      "title": "뒷면",
+      "author": "이승우",
+      "cover": "https://image.millie.co.kr/service/cover/180196207/b8fee05477ac4da1915918352183b920.jpg",
+      "open_date": "2027-01-06",
+      "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "860a69bfbb6b492d",
+      "title": "같은 여자끼리",
+      "author": "청예",
+      "cover": "https://image.millie.co.kr/service/cover/180196208/7a37d0e6a895409e86b14689d9eed2e1.jpg",
+      "open_date": "2027-01-11",
+      "is_audiobook": true,
+      "is_series": false,
       "is_comic": false
     }
   ]
