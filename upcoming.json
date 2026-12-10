@@ -1,17 +1,7 @@
 {
-  "updated": "2026-12-10T20:22:31.323454+09:00",
-  "count": 54,
+  "updated": "2026-12-11T08:31:24.196971+09:00",
+  "count": 49,
   "books": [
-    {
-      "id": "0feccc48f11943fd",
-      "title": "공부의 종말",
-      "author": "로랑 알렉상드르, 올리비에 바보 지음 / 조민영 옮김",
-      "cover": "https://image.millie.co.kr/service/cover/180195114/9f0b3fc052ff4e24acfc296cf6b4bb4a.jpg",
-      "open_date": "2026-12-11",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
     {
       "id": "e5e8d7fe0ed24982",
       "title": "기억의 무늬",
@@ -33,21 +23,21 @@
       "is_comic": false
     },
     {
-      "id": "e3cffbb1bf9b439b",
-      "title": "뉴 잭 스윙",
-      "author": "박서련",
-      "cover": "https://image.millie.co.kr/service/cover/180192322/37aa50384eb9416b815a231502418f69.jpg",
-      "open_date": "2026-12-16",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
       "id": "fb22c19983a348cf",
       "title": "오두막",
       "author": "윌리엄 폴 영 지음 / 한은경 옮김",
       "cover": "https://image.millie.co.kr/service/cover/180195000/a65a479b23ed4f5db9b9a9e0fde611b2.jpg",
       "open_date": "2026-12-20",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "e3cffbb1bf9b439b",
+      "title": "뉴 잭 스윙",
+      "author": "박서련",
+      "cover": "https://image.millie.co.kr/service/cover/180192322/37aa50384eb9416b815a231502418f69.jpg",
+      "open_date": "2026-12-16",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -83,6 +73,16 @@
       "is_comic": false
     },
     {
+      "id": "a3a2d024cbc74279",
+      "title": "고수의 메모법",
+      "author": "사노 마사요 지음 / 송현정 옮김",
+      "cover": "https://image.millie.co.kr/service/cover/180193711/7b312cd4d7d842e9846010a427b04347.jpg",
+      "open_date": "2026-12-14",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
       "id": "4107243ef4ac4317",
       "title": "달력 없는 집",
       "author": "효도 루리 지음 / 황국영 옮김",
@@ -103,21 +103,11 @@
       "is_comic": false
     },
     {
-      "id": "a3a2d024cbc74279",
-      "title": "고수의 메모법",
-      "author": "사노 마사요 지음 / 송현정 옮김",
-      "cover": "https://image.millie.co.kr/service/cover/180193711/7b312cd4d7d842e9846010a427b04347.jpg",
-      "open_date": "2026-12-14",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "c0ba406691b94180",
-      "title": "감정을 다스리면 인생이 달라진다",
-      "author": "데이비드 J. 리버만 지음 / 이영래 옮김",
-      "cover": "https://image.millie.co.kr/service/cover/180195596/5be89d9bd0854c0081ede5a7202c39bb.jpg",
-      "open_date": "2026-12-11",
+      "id": "74f0a868934048c7",
+      "title": "바이브",
+      "author": "애덤 그랜트 지음 / 홍지수 옮김",
+      "cover": "https://image.millie.co.kr/service/cover/180193793/0ac889227b5748a39d2c9204acdfb9b6.jpg",
+      "open_date": "2026-12-15",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -128,16 +118,6 @@
       "author": "김홍",
       "cover": "https://image.millie.co.kr/service/cover/180195117/4663c0a8cd0240f2b331d807f331e8a7.jpg",
       "open_date": "2026-12-21",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "74f0a868934048c7",
-      "title": "바이브",
-      "author": "애덤 그랜트 지음 / 홍지수 옮김",
-      "cover": "https://image.millie.co.kr/service/cover/180193793/0ac889227b5748a39d2c9204acdfb9b6.jpg",
-      "open_date": "2026-12-15",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -158,16 +138,6 @@
       "author": "김태홍",
       "cover": "https://image.millie.co.kr/service/cover/180194001/bf77787723c841b380f9cda25cdcfcd9.jpg",
       "open_date": "2026-12-19",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "66724e88db124f45",
-      "title": "전지적 루이&후이 시점 3",
-      "author": "에버랜드 동물원, 송영관(에버랜드 동물원) 지음 / 류정훈(에버랜드 커뮤니케이션 그룹) 사진",
-      "cover": "https://image.millie.co.kr/service/cover/180192529/a686c903bf7841d292809ea37a57fd22.jpg",
-      "open_date": "2026-12-11",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -233,6 +203,16 @@
       "is_comic": false
     },
     {
+      "id": "d4eee5ecef0c4a94",
+      "title": "희망 (오디오 요약판)",
+      "author": "양귀자",
+      "cover": "https://image.millie.co.kr/service/cover/180194970/5ec45d154ed141cf86a7662e1fd3d434.jpg",
+      "open_date": "2026-12-14",
+      "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
       "id": "c83845e76fb040be",
       "title": "계산된 삶",
       "author": "앤 차녹 지음 / 김창규 옮김",
@@ -253,10 +233,10 @@
       "is_comic": false
     },
     {
-      "id": "d4eee5ecef0c4a94",
-      "title": "희망 (오디오 요약판)",
+      "id": "f413f1765bf245d0",
+      "title": "천년의 사랑 (오디오 요약판)",
       "author": "양귀자",
-      "cover": "https://image.millie.co.kr/service/cover/180194970/5ec45d154ed141cf86a7662e1fd3d434.jpg",
+      "cover": "https://image.millie.co.kr/service/cover/180194961/b94dd41d4d9649cdb0ef73dad1f40929.jpg",
       "open_date": "2026-12-14",
       "is_audiobook": true,
       "is_series": false,
@@ -269,26 +249,6 @@
       "cover": "https://image.millie.co.kr/service/cover/180195789/2a14ffd5a7c24b35a0986d4d6d7222ca.jpg",
       "open_date": "2026-12-14",
       "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "fa4d29f852c74ce8",
-      "title": "전지적 루이&후이 시점 2",
-      "author": "에버랜드 동물원, 송영관 (에버랜드 동물원) 지음 / 류정훈 (에버랜드 커뮤니케이션 그룹) 사진",
-      "cover": "https://image.millie.co.kr/service/cover/180192528/4242312e60754355823c618ca4fcb59b.jpg",
-      "open_date": "2026-12-11",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "f413f1765bf245d0",
-      "title": "천년의 사랑 (오디오 요약판)",
-      "author": "양귀자",
-      "cover": "https://image.millie.co.kr/service/cover/180194961/b94dd41d4d9649cdb0ef73dad1f40929.jpg",
-      "open_date": "2026-12-14",
-      "is_audiobook": true,
       "is_series": false,
       "is_comic": false
     },
@@ -323,61 +283,11 @@
       "is_comic": false
     },
     {
-      "id": "c2e46a8f20a24b5f",
-      "title": "어떻게 나이 들지 배웁니다",
-      "author": "김광일",
-      "cover": "https://image.millie.co.kr/service/cover/180186960/87ccb4bb48554dbc8b3603c6198e0062.jpg",
-      "open_date": "2026-12-14",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
       "id": "071722ccb83248e5",
       "title": "청포도를 줄게",
       "author": "현호정, 임승유",
       "cover": "https://image.millie.co.kr/service/cover/180195756/9917bc4d89704ed2b90d05e6fb1fc9a3.jpg",
       "open_date": "2026-12-21",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "afd5f0eca6b6468a",
-      "title": "천사가 지구 옆을 스쳐 갈 때",
-      "author": "김희선, 김승일",
-      "cover": "https://image.millie.co.kr/service/cover/180195755/daa88269feeb4d31aa73c02bbc89dc7b.jpg",
-      "open_date": "2026-12-21",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "115412526bd2402d",
-      "title": "어린이과학동아 Vol.18 : 2026.09.15",
-      "author": "어린이과학동아 편집부",
-      "cover": "https://image.millie.co.kr/service/cover/180192546/8780633782c343b6a74f84815a064797.jpg",
-      "open_date": "2026-12-15",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "4d80baff0ee54dd6",
-      "title": "요즘 소비 트렌드 2027",
-      "author": "노준영",
-      "cover": "https://image.millie.co.kr/service/cover/180195169/716509267f6c4786ac7f31f7027e9cfc.jpg",
-      "open_date": "2026-12-11",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "0a81c614f58d4690",
-      "title": "꿀잠 선물 가게, 기적을 팝니다",
-      "author": "박초은 지음 / 모차 그림",
-      "cover": "https://image.millie.co.kr/service/cover/180195905/039e9b324b0c4c2eb3841ef3571a5507.jpg",
-      "open_date": "2026-12-14",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -393,100 +303,50 @@
       "is_comic": false
     },
     {
-      "id": "8d8fbe5fbab94243",
-      "title": "사라진 저녁",
-      "author": "권정민",
-      "cover": "https://image.millie.co.kr/service/cover/180194203/2888f2bb726a43589698827403e7ff01.jpg",
-      "open_date": "2026-12-14",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "c675d26316074222",
-      "title": "어린이수학동아 Vol.18 : 2026.09.15",
-      "author": "어린이수학동아 편집부",
-      "cover": "https://image.millie.co.kr/service/cover/180192585/bba1c54d1c94417ab15a734835693662.jpg",
+      "id": "115412526bd2402d",
+      "title": "어린이과학동아 Vol.18 : 2026.09.15",
+      "author": "어린이과학동아 편집부",
+      "cover": "https://image.millie.co.kr/service/cover/180192546/8780633782c343b6a74f84815a064797.jpg",
       "open_date": "2026-12-15",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
     },
     {
-      "id": "2375fc47a496420b",
-      "title": "오늘의 할 일",
-      "author": "김동수",
-      "cover": "https://image.millie.co.kr/service/cover/180194205/4519a458d1ae46b0807b24c6e8aae200.jpg",
+      "id": "c2e46a8f20a24b5f",
+      "title": "어떻게 나이 들지 배웁니다",
+      "author": "김광일",
+      "cover": "https://image.millie.co.kr/service/cover/180186960/87ccb4bb48554dbc8b3603c6198e0062.jpg",
       "open_date": "2026-12-14",
-      "is_audiobook": true,
+      "is_audiobook": false,
       "is_series": false,
       "is_comic": false
     },
     {
-      "id": "81adb112432a4d1f",
-      "title": "7호 당근 시장에서 레몬을 피하는 방법 [하루 10분, 경제로 세상 듣기 시즌2]",
-      "author": "재정경제부",
-      "cover": "https://image.millie.co.kr/service/cover/180192665/81f9c8aa993c4bf38805818fd00b240d.jpg",
-      "open_date": "2027-01-01",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "de72f0e958974a4e",
-      "title": "알록달록 쌍둥이 2: 알록이는 용돈이 필요해!",
-      "author": "소휘 지음 / 이주희 그림",
-      "cover": "https://image.millie.co.kr/service/cover/180195918/64b37ab83eec4b49b4a4ea14058b9bc2.jpg",
+      "id": "afd5f0eca6b6468a",
+      "title": "천사가 지구 옆을 스쳐 갈 때",
+      "author": "김희선, 김승일",
+      "cover": "https://image.millie.co.kr/service/cover/180195755/daa88269feeb4d31aa73c02bbc89dc7b.jpg",
       "open_date": "2026-12-21",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
     },
     {
-      "id": "fd45cdedc77d44dd",
-      "title": "8호 땅과 집, 그리고 규제 이야기 [하루 10분, 경제로 세상 듣기 시즌2]",
-      "author": "재정경제부",
-      "cover": "https://image.millie.co.kr/service/cover/180192668/3bf62d166ffe429a97b78dc3dec69a0f.jpg",
-      "open_date": "2027-02-01",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "ac930f1317a94ed6",
-      "title": "알록달록 쌍둥이 1: 달록이의 충치를 숨겨라!",
-      "author": "소휘 지음 / 이주희 그림",
-      "cover": "https://image.millie.co.kr/service/cover/180195917/fe75d9d037db4e859b0ac28c0ba2e786.jpg",
-      "open_date": "2026-12-21",
+      "id": "a184f5cfe5094c22",
+      "title": "쓸 만한 어른",
+      "author": "이호선",
+      "cover": "https://image.millie.co.kr/service/cover/180195995/8da3db9bb704446ebb81a87e777dce04.jpg",
+      "open_date": "2026-12-24",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
     },
     {
-      "id": "242ea6ed119647d3",
-      "title": "식물은 어떻게 느끼고 행동하고 기억하는가",
-      "author": "곽준명",
-      "cover": "https://image.millie.co.kr/service/cover/180165926/1d0a527ed8db4e8aa19fbbf358cee7d6.jpg",
-      "open_date": "2026-12-14",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "49f86b70b04a4664",
-      "title": "산타 판사 1: 말썽꾸러기를 판결하라!",
-      "author": "나은 지음 / 슷카이 그림",
-      "cover": "https://image.millie.co.kr/service/cover/180195920/bee2020cf3744328a0ce825eae51c123.jpg",
-      "open_date": "2026-12-14",
-      "is_audiobook": false,
-      "is_series": true,
-      "is_comic": false
-    },
-    {
-      "id": "029c8d227bda40e5",
-      "title": "어디서부터 읽을까, 정이현",
-      "author": "밀리의서재",
-      "cover": "https://image.millie.co.kr/service/cover/180196211/8556681e0fdc43c78b16b52e805cb448.jpg",
+      "id": "0a81c614f58d4690",
+      "title": "꿀잠 선물 가게, 기적을 팝니다",
+      "author": "박초은 지음 / 모차 그림",
+      "cover": "https://image.millie.co.kr/service/cover/180195905/039e9b324b0c4c2eb3841ef3571a5507.jpg",
       "open_date": "2026-12-14",
       "is_audiobook": false,
       "is_series": false,
@@ -503,12 +363,12 @@
       "is_comic": false
     },
     {
-      "id": "a184f5cfe5094c22",
-      "title": "쓸 만한 어른",
-      "author": "이호선",
-      "cover": "https://image.millie.co.kr/service/cover/180195995/8da3db9bb704446ebb81a87e777dce04.jpg",
-      "open_date": "2026-12-24",
-      "is_audiobook": false,
+      "id": "860a69bfbb6b492d",
+      "title": "같은 여자끼리",
+      "author": "청예",
+      "cover": "https://image.millie.co.kr/service/cover/180196208/7a37d0e6a895409e86b14689d9eed2e1.jpg",
+      "open_date": "2027-01-11",
+      "is_audiobook": true,
       "is_series": false,
       "is_comic": false
     },
@@ -518,6 +378,36 @@
       "author": "은희경",
       "cover": "https://image.millie.co.kr/service/cover/180195792/bdefd645511342c6a3eee1d9c327bc7f.jpg",
       "open_date": "2027-01-01",
+      "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "49f86b70b04a4664",
+      "title": "산타 판사 1: 말썽꾸러기를 판결하라!",
+      "author": "나은 지음 / 슷카이 그림",
+      "cover": "https://image.millie.co.kr/service/cover/180195920/bee2020cf3744328a0ce825eae51c123.jpg",
+      "open_date": "2026-12-14",
+      "is_audiobook": false,
+      "is_series": true,
+      "is_comic": false
+    },
+    {
+      "id": "c675d26316074222",
+      "title": "어린이수학동아 Vol.18 : 2026.09.15",
+      "author": "어린이수학동아 편집부",
+      "cover": "https://image.millie.co.kr/service/cover/180192585/bba1c54d1c94417ab15a734835693662.jpg",
+      "open_date": "2026-12-15",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "8d8fbe5fbab94243",
+      "title": "사라진 저녁",
+      "author": "권정민",
+      "cover": "https://image.millie.co.kr/service/cover/180194203/2888f2bb726a43589698827403e7ff01.jpg",
+      "open_date": "2026-12-14",
       "is_audiobook": true,
       "is_series": false,
       "is_comic": false
@@ -533,11 +423,71 @@
       "is_comic": false
     },
     {
-      "id": "860a69bfbb6b492d",
-      "title": "같은 여자끼리",
-      "author": "청예",
-      "cover": "https://image.millie.co.kr/service/cover/180196208/7a37d0e6a895409e86b14689d9eed2e1.jpg",
-      "open_date": "2027-01-11",
+      "id": "2375fc47a496420b",
+      "title": "오늘의 할 일",
+      "author": "김동수",
+      "cover": "https://image.millie.co.kr/service/cover/180194205/4519a458d1ae46b0807b24c6e8aae200.jpg",
+      "open_date": "2026-12-14",
+      "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "242ea6ed119647d3",
+      "title": "식물은 어떻게 느끼고 행동하고 기억하는가",
+      "author": "곽준명",
+      "cover": "https://image.millie.co.kr/service/cover/180165926/1d0a527ed8db4e8aa19fbbf358cee7d6.jpg",
+      "open_date": "2026-12-14",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "ac930f1317a94ed6",
+      "title": "알록달록 쌍둥이 1: 달록이의 충치를 숨겨라!",
+      "author": "소휘 지음 / 이주희 그림",
+      "cover": "https://image.millie.co.kr/service/cover/180195917/fe75d9d037db4e859b0ac28c0ba2e786.jpg",
+      "open_date": "2026-12-21",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "de72f0e958974a4e",
+      "title": "알록달록 쌍둥이 2: 알록이는 용돈이 필요해!",
+      "author": "소휘 지음 / 이주희 그림",
+      "cover": "https://image.millie.co.kr/service/cover/180195918/64b37ab83eec4b49b4a4ea14058b9bc2.jpg",
+      "open_date": "2026-12-21",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "81adb112432a4d1f",
+      "title": "7호 당근 시장에서 레몬을 피하는 방법 [하루 10분, 경제로 세상 듣기 시즌2]",
+      "author": "재정경제부",
+      "cover": "https://image.millie.co.kr/service/cover/180192665/81f9c8aa993c4bf38805818fd00b240d.jpg",
+      "open_date": "2027-01-01",
+      "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "029c8d227bda40e5",
+      "title": "어디서부터 읽을까, 정이현",
+      "author": "밀리의서재",
+      "cover": "https://image.millie.co.kr/service/cover/180196211/8556681e0fdc43c78b16b52e805cb448.jpg",
+      "open_date": "2026-12-14",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "fd45cdedc77d44dd",
+      "title": "8호 땅과 집, 그리고 규제 이야기 [하루 10분, 경제로 세상 듣기 시즌2]",
+      "author": "재정경제부",
+      "cover": "https://image.millie.co.kr/service/cover/180192668/3bf62d166ffe429a97b78dc3dec69a0f.jpg",
+      "open_date": "2027-02-01",
       "is_audiobook": true,
       "is_series": false,
       "is_comic": false
