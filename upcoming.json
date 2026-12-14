@@ -1,17 +1,7 @@
 {
-  "updated": "2026-12-14T19:53:08.442356+09:00",
-  "count": 42,
+  "updated": "2026-12-15T08:53:42.159957+09:00",
+  "count": 34,
   "books": [
-    {
-      "id": "fb22c19983a348cf",
-      "title": "오두막",
-      "author": "윌리엄 폴 영 지음 / 한은경 옮김",
-      "cover": "https://image.millie.co.kr/service/cover/180195000/a65a479b23ed4f5db9b9a9e0fde611b2.jpg",
-      "open_date": "2026-12-20",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
     {
       "id": "e5e8d7fe0ed24982",
       "title": "기억의 무늬",
@@ -23,12 +13,12 @@
       "is_comic": false
     },
     {
-      "id": "3b3f399b2c114197",
-      "title": "세입자",
-      "author": "프리다 맥파든 지음 / 이경아 옮김",
-      "cover": "https://image.millie.co.kr/service/cover/180185051/74ac54d47ed844a5be448e627fb1d5e3.jpg",
-      "open_date": "2026-12-21",
-      "is_audiobook": true,
+      "id": "fb22c19983a348cf",
+      "title": "오두막",
+      "author": "윌리엄 폴 영 지음 / 한은경 옮김",
+      "cover": "https://image.millie.co.kr/service/cover/180195000/a65a479b23ed4f5db9b9a9e0fde611b2.jpg",
+      "open_date": "2026-12-20",
+      "is_audiobook": false,
       "is_series": false,
       "is_comic": false
     },
@@ -39,6 +29,16 @@
       "cover": "https://image.millie.co.kr/service/cover/180195539/bb62dd3c00f547a38f1e7350de7ba313.jpg",
       "open_date": "2026-12-18",
       "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "3b3f399b2c114197",
+      "title": "세입자",
+      "author": "프리다 맥파든 지음 / 이경아 옮김",
+      "cover": "https://image.millie.co.kr/service/cover/180185051/74ac54d47ed844a5be448e627fb1d5e3.jpg",
+      "open_date": "2026-12-21",
+      "is_audiobook": true,
       "is_series": false,
       "is_comic": false
     },
@@ -58,26 +58,6 @@
       "author": "테드 창, 아닐 세스, 도미니크 첸, 수전 스테프니, 나카무라 게이코, 시모니시 가제토, 이케가미 다카시, 군지 페기오유키오 지음 / 송태욱 옮김",
       "cover": "https://image.millie.co.kr/service/cover/180193987/0eb5d91cb79b49efaf0b16a2e96ee8a9.jpg",
       "open_date": "2026-12-17",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "4a1df5b7df214361",
-      "title": "슈거 제너레이션",
-      "author": "박소민",
-      "cover": "https://image.millie.co.kr/service/cover/180193647/f44acfe5a3164f74beb0be122a174110.jpg",
-      "open_date": "2026-12-15",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "74f0a868934048c7",
-      "title": "바이브",
-      "author": "애덤 그랜트 지음 / 홍지수 옮김",
-      "cover": "https://image.millie.co.kr/service/cover/180193793/0ac889227b5748a39d2c9204acdfb9b6.jpg",
-      "open_date": "2026-12-15",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -103,6 +83,16 @@
       "is_comic": false
     },
     {
+      "id": "a184f5cfe5094c22",
+      "title": "쓸 만한 어른",
+      "author": "이호선",
+      "cover": "https://image.millie.co.kr/service/cover/180195995/8da3db9bb704446ebb81a87e777dce04.jpg",
+      "open_date": "2026-12-24",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
       "id": "f1c994e7104043d1",
       "title": "나는 나를 방치하지 않기로 했다",
       "author": "김현정",
@@ -123,21 +113,11 @@
       "is_comic": false
     },
     {
-      "id": "9559f0eba6004565",
-      "title": "AI 시대, 인간은 무엇을 배워야 하는가?",
-      "author": "이민석",
-      "cover": "https://image.millie.co.kr/service/cover/180188357/5c7a10d344ac4bedb8068b7eb75b5630.jpg",
-      "open_date": "2026-12-15",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "a184f5cfe5094c22",
-      "title": "쓸 만한 어른",
-      "author": "이호선",
-      "cover": "https://image.millie.co.kr/service/cover/180195995/8da3db9bb704446ebb81a87e777dce04.jpg",
-      "open_date": "2026-12-24",
+      "id": "931060c93628482f",
+      "title": "마흔에 읽는 쇼펜하우어",
+      "author": "강용수",
+      "cover": "https://image.millie.co.kr/service/cover/180195894/350b6962477d4f7db123fef0fc94bc63.jpg",
+      "open_date": "2026-12-26",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -153,11 +133,21 @@
       "is_comic": false
     },
     {
-      "id": "931060c93628482f",
-      "title": "마흔에 읽는 쇼펜하우어",
-      "author": "강용수",
-      "cover": "https://image.millie.co.kr/service/cover/180195894/350b6962477d4f7db123fef0fc94bc63.jpg",
-      "open_date": "2026-12-26",
+      "id": "3bb13a4ad1554d7f",
+      "title": "도파민네이션",
+      "author": "애나 렘키 지음 / 김두완 옮김",
+      "cover": "https://image.millie.co.kr/service/cover/180195542/73e8ea725ee440ff813029c3299fb595.jpg",
+      "open_date": "2026-12-23",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "ef8510c27c3f4fa9",
+      "title": "저주를 당근합니다",
+      "author": "52HZ (거목, 김시작)",
+      "cover": "https://image.millie.co.kr/service/cover/180195749/2753e984eb5c40059ef128fa2ceb2fdd.jpg",
+      "open_date": "2026-12-24",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -183,6 +173,16 @@
       "is_comic": false
     },
     {
+      "id": "214445407e4f41c4",
+      "title": "전기 전쟁",
+      "author": "김선교",
+      "cover": "https://image.millie.co.kr/service/cover/180196138/cecbc785ebe7478598ffc3396cefcc89.jpg",
+      "open_date": "2026-12-22",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
       "id": "860a69bfbb6b492d",
       "title": "같은 여자끼리",
       "author": "청예",
@@ -193,41 +193,11 @@
       "is_comic": false
     },
     {
-      "id": "3bb13a4ad1554d7f",
-      "title": "도파민네이션",
-      "author": "애나 렘키 지음 / 김두완 옮김",
-      "cover": "https://image.millie.co.kr/service/cover/180195542/73e8ea725ee440ff813029c3299fb595.jpg",
-      "open_date": "2026-12-23",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
       "id": "c83845e76fb040be",
       "title": "계산된 삶",
       "author": "앤 차녹 지음 / 김창규 옮김",
       "cover": "https://image.millie.co.kr/service/cover/180192372/ba21df0708124e1fb37aa45357b4d36a.jpg",
       "open_date": "2026-12-21",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "a8f2eb596a924fb1",
-      "title": "출력되는 마음",
-      "author": "예소연, 유선혜",
-      "cover": "https://image.millie.co.kr/service/cover/180195757/067dc4f637d543dcaac95cafd7653afa.jpg",
-      "open_date": "2026-12-21",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "ef8510c27c3f4fa9",
-      "title": "저주를 당근합니다",
-      "author": "52HZ (거목, 김시작)",
-      "cover": "https://image.millie.co.kr/service/cover/180195749/2753e984eb5c40059ef128fa2ceb2fdd.jpg",
-      "open_date": "2026-12-24",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -243,40 +213,30 @@
       "is_comic": false
     },
     {
-      "id": "d4242f5924d845aa",
-      "title": "네가 세계의 마지막 소년이라면",
-      "author": "알렉산더 케이 지음 / 박중서 옮김",
-      "cover": "https://image.millie.co.kr/service/cover/180192371/85fe536f06c146c38bbe18ae61de51ba.jpg",
+      "id": "a8f2eb596a924fb1",
+      "title": "출력되는 마음",
+      "author": "예소연, 유선혜",
+      "cover": "https://image.millie.co.kr/service/cover/180195757/067dc4f637d543dcaac95cafd7653afa.jpg",
       "open_date": "2026-12-21",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
     },
     {
-      "id": "214445407e4f41c4",
-      "title": "전기 전쟁",
-      "author": "김선교",
-      "cover": "https://image.millie.co.kr/service/cover/180196138/cecbc785ebe7478598ffc3396cefcc89.jpg",
+      "id": "e8b8ba6db7be4eba",
+      "title": "언젠가 이발관",
+      "author": "이석원",
+      "cover": "https://image.millie.co.kr/service/cover/180195551/21e101b7678b42898d5b753293b224c7.jpg",
       "open_date": "2026-12-22",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
     },
     {
-      "id": "115412526bd2402d",
-      "title": "어린이과학동아 Vol.18 : 2026.09.15",
-      "author": "어린이과학동아 편집부",
-      "cover": "https://image.millie.co.kr/service/cover/180192546/8780633782c343b6a74f84815a064797.jpg",
-      "open_date": "2026-12-15",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "afd5f0eca6b6468a",
-      "title": "천사가 지구 옆을 스쳐 갈 때",
-      "author": "김희선, 김승일",
-      "cover": "https://image.millie.co.kr/service/cover/180195755/daa88269feeb4d31aa73c02bbc89dc7b.jpg",
+      "id": "d4242f5924d845aa",
+      "title": "네가 세계의 마지막 소년이라면",
+      "author": "알렉산더 케이 지음 / 박중서 옮김",
+      "cover": "https://image.millie.co.kr/service/cover/180192371/85fe536f06c146c38bbe18ae61de51ba.jpg",
       "open_date": "2026-12-21",
       "is_audiobook": false,
       "is_series": false,
@@ -303,41 +263,11 @@
       "is_comic": false
     },
     {
-      "id": "091a6fe9773e4e53",
-      "title": "뒷면",
-      "author": "이승우",
-      "cover": "https://image.millie.co.kr/service/cover/180196207/b8fee05477ac4da1915918352183b920.jpg",
-      "open_date": "2027-01-06",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "e8b8ba6db7be4eba",
-      "title": "언젠가 이발관",
-      "author": "이석원",
-      "cover": "https://image.millie.co.kr/service/cover/180195551/21e101b7678b42898d5b753293b224c7.jpg",
-      "open_date": "2026-12-22",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "364cec3369364fad",
-      "title": "매경이코노미 2389호",
-      "author": "매경이코노미 편집부",
-      "cover": "https://image.millie.co.kr/service/cover/180196428/ca8e05ec79514f67a0cba97cbcc5e845.jpg",
-      "open_date": "2026-12-15",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "c675d26316074222",
-      "title": "어린이수학동아 Vol.18 : 2026.09.15",
-      "author": "어린이수학동아 편집부",
-      "cover": "https://image.millie.co.kr/service/cover/180192585/bba1c54d1c94417ab15a734835693662.jpg",
-      "open_date": "2026-12-15",
+      "id": "afd5f0eca6b6468a",
+      "title": "천사가 지구 옆을 스쳐 갈 때",
+      "author": "김희선, 김승일",
+      "cover": "https://image.millie.co.kr/service/cover/180195755/daa88269feeb4d31aa73c02bbc89dc7b.jpg",
+      "open_date": "2026-12-21",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -353,12 +283,22 @@
       "is_comic": false
     },
     {
-      "id": "fd45cdedc77d44dd",
-      "title": "8호 땅과 집, 그리고 규제 이야기 [하루 10분, 경제로 세상 듣기 시즌2]",
-      "author": "재정경제부",
-      "cover": "https://image.millie.co.kr/service/cover/180192668/3bf62d166ffe429a97b78dc3dec69a0f.jpg",
-      "open_date": "2027-02-01",
+      "id": "091a6fe9773e4e53",
+      "title": "뒷면",
+      "author": "이승우",
+      "cover": "https://image.millie.co.kr/service/cover/180196207/b8fee05477ac4da1915918352183b920.jpg",
+      "open_date": "2027-01-06",
       "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "bc75ecd0e2cd4a49",
+      "title": "삶이 단순해지는 365일",
+      "author": "베르너 티키 퀴스텐마허, 루트 드로스트-휘틀 지음 / 김지유 옮김",
+      "cover": "https://image.millie.co.kr/service/cover/180196099/c2a9ec3fe34644d5bbbb079041dbcedb.jpg",
+      "open_date": "2026-12-30",
+      "is_audiobook": false,
       "is_series": false,
       "is_comic": false
     },
@@ -383,42 +323,22 @@
       "is_comic": false
     },
     {
+      "id": "fd45cdedc77d44dd",
+      "title": "8호 땅과 집, 그리고 규제 이야기 [하루 10분, 경제로 세상 듣기 시즌2]",
+      "author": "재정경제부",
+      "cover": "https://image.millie.co.kr/service/cover/180192668/3bf62d166ffe429a97b78dc3dec69a0f.jpg",
+      "open_date": "2027-02-01",
+      "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
       "id": "81adb112432a4d1f",
       "title": "7호 당근 시장에서 레몬을 피하는 방법 [하루 10분, 경제로 세상 듣기 시즌2]",
       "author": "재정경제부",
       "cover": "https://image.millie.co.kr/service/cover/180192665/81f9c8aa993c4bf38805818fd00b240d.jpg",
       "open_date": "2027-01-01",
       "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "5a9b5699361549a9",
-      "title": "이코노미조선 664호 : 2026.12.16",
-      "author": "이코노미조선",
-      "cover": "https://image.millie.co.kr/service/cover/180196337/7fa54cc22984411b8f3316f56a31c7c1.jpg",
-      "open_date": "2026-12-15",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "bc75ecd0e2cd4a49",
-      "title": "삶이 단순해지는 365일",
-      "author": "베르너 티키 퀴스텐마허, 루트 드로스트-휘틀 지음 / 김지유 옮김",
-      "cover": "https://image.millie.co.kr/service/cover/180196099/c2a9ec3fe34644d5bbbb079041dbcedb.jpg",
-      "open_date": "2026-12-30",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "ce1a021c757f475f",
-      "title": "빅이슈 코리아 The Big Issue No.354",
-      "author": "빅이슈코리",
-      "cover": "https://image.millie.co.kr/service/cover/180194691/26cd598f71884299a23aa03d776e0cd8.jpg",
-      "open_date": "2026-12-15",
-      "is_audiobook": false,
       "is_series": false,
       "is_comic": false
     }
