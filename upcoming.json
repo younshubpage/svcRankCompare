@@ -1,17 +1,7 @@
 {
-  "updated": "2026-12-15T08:53:42.159957+09:00",
-  "count": 34,
+  "updated": "2026-12-16T01:53:30.361574+09:00",
+  "count": 40,
   "books": [
-    {
-      "id": "e5e8d7fe0ed24982",
-      "title": "기억의 무늬",
-      "author": "백희성",
-      "cover": "https://image.millie.co.kr/service/cover/180187926/2830764b45574f2d885a72c4c2c7a2d2.jpg",
-      "open_date": "2026-12-16",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
     {
       "id": "fb22c19983a348cf",
       "title": "오두막",
@@ -39,16 +29,6 @@
       "cover": "https://image.millie.co.kr/service/cover/180185051/74ac54d47ed844a5be448e627fb1d5e3.jpg",
       "open_date": "2026-12-21",
       "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "e3cffbb1bf9b439b",
-      "title": "뉴 잭 스윙",
-      "author": "박서련",
-      "cover": "https://image.millie.co.kr/service/cover/180192322/37aa50384eb9416b815a231502418f69.jpg",
-      "open_date": "2026-12-16",
-      "is_audiobook": false,
       "is_series": false,
       "is_comic": false
     },
@@ -253,20 +233,20 @@
       "is_comic": false
     },
     {
-      "id": "071722ccb83248e5",
-      "title": "청포도를 줄게",
-      "author": "현호정, 임승유",
-      "cover": "https://image.millie.co.kr/service/cover/180195756/9917bc4d89704ed2b90d05e6fb1fc9a3.jpg",
+      "id": "afd5f0eca6b6468a",
+      "title": "천사가 지구 옆을 스쳐 갈 때",
+      "author": "김희선, 김승일",
+      "cover": "https://image.millie.co.kr/service/cover/180195755/daa88269feeb4d31aa73c02bbc89dc7b.jpg",
       "open_date": "2026-12-21",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
     },
     {
-      "id": "afd5f0eca6b6468a",
-      "title": "천사가 지구 옆을 스쳐 갈 때",
-      "author": "김희선, 김승일",
-      "cover": "https://image.millie.co.kr/service/cover/180195755/daa88269feeb4d31aa73c02bbc89dc7b.jpg",
+      "id": "071722ccb83248e5",
+      "title": "청포도를 줄게",
+      "author": "현호정, 임승유",
+      "cover": "https://image.millie.co.kr/service/cover/180195756/9917bc4d89704ed2b90d05e6fb1fc9a3.jpg",
       "open_date": "2026-12-21",
       "is_audiobook": false,
       "is_series": false,
@@ -339,6 +319,86 @@
       "cover": "https://image.millie.co.kr/service/cover/180192665/81f9c8aa993c4bf38805818fd00b240d.jpg",
       "open_date": "2027-01-01",
       "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "6a57a9917b8744bd",
+      "title": "신나라 전파사",
+      "author": "윤준형, 윤민정",
+      "cover": "https://image.millie.co.kr/service/cover/180196673/6e795ba282664281ad9d27f863175dff.jpg",
+      "open_date": "2026-12-21",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "e4e8501b9e874a26",
+      "title": "다음 계절엔 홋카이도",
+      "author": "윤설희",
+      "cover": "https://image.millie.co.kr/service/cover/180196628/10ad8836a5f74731b88b3028b42a81f9.jpg",
+      "open_date": "2026-12-21",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "83c7f7ed5f66471b",
+      "title": "고전의 숲",
+      "author": "김태완",
+      "cover": "https://image.millie.co.kr/service/cover/180196184/b0582165aae64d498360c48a3b284a3b.jpg",
+      "open_date": "2026-12-21",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "f0828e276cf34626",
+      "title": "논리의 숲",
+      "author": "이은경",
+      "cover": "https://image.millie.co.kr/service/cover/180196177/7dbe969234a24050b978f82bde5d27da.jpg",
+      "open_date": "2026-12-21",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "dea47e47e4d64448",
+      "title": "천재들의 무기",
+      "author": "안재준",
+      "cover": "https://image.millie.co.kr/service/cover/180196079/8e6a16958ade4273872cc7ac85f320e9.jpg",
+      "open_date": "2026-12-21",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "310da504871d45f5",
+      "title": "오늘부터 초등 독해왕: 영어편",
+      "author": "김효민",
+      "cover": "https://image.millie.co.kr/service/cover/180195130/939b51ac2add40a8a8648d5f6defdb8d.jpg",
+      "open_date": "2026-12-21",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "1abddb42f760447a",
+      "title": "다이노나이츠 1",
+      "author": "한상호 지음 / 홍경님 그림",
+      "cover": "https://image.millie.co.kr/service/cover/180195027/17f613aae0e541faa40d457d66251298.jpg",
+      "open_date": "2026-12-21",
+      "is_audiobook": false,
+      "is_series": true,
+      "is_comic": false
+    },
+    {
+      "id": "5e24c353ba074043",
+      "title": "마인드 피지컬",
+      "author": "김대호",
+      "cover": "https://image.millie.co.kr/service/cover/180195874/c7c0d434bc914e5e86d03b6f830f2eb4.jpg",
+      "open_date": "2026-12-18",
+      "is_audiobook": false,
       "is_series": false,
       "is_comic": false
     }
