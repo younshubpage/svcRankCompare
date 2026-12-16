@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T08:37:39.354834+09:00",
-  "count": 40,
+  "updated": "2026-12-16T19:14:30.361555+09:00",
+  "count": 46,
   "books": [
     {
       "id": "fb22c19983a348cf",
@@ -113,21 +113,21 @@
       "is_comic": false
     },
     {
-      "id": "dd2e37fc6c72410b",
-      "title": "나중엔 다들 반대했었다고 말할 것이다",
-      "author": "오마르 엘 아카드 지음 / 송섬별 옮김",
-      "cover": "https://image.millie.co.kr/service/cover/180194207/aabc3ee947194d5dbed51d546ab07c9b.jpg",
-      "open_date": "2026-12-18",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
       "id": "ef8510c27c3f4fa9",
       "title": "저주를 당근합니다",
       "author": "52HZ (거목, 김시작)",
       "cover": "https://image.millie.co.kr/service/cover/180195749/2753e984eb5c40059ef128fa2ceb2fdd.jpg",
       "open_date": "2026-12-24",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "dd2e37fc6c72410b",
+      "title": "나중엔 다들 반대했었다고 말할 것이다",
+      "author": "오마르 엘 아카드 지음 / 송섬별 옮김",
+      "cover": "https://image.millie.co.kr/service/cover/180194207/aabc3ee947194d5dbed51d546ab07c9b.jpg",
+      "open_date": "2026-12-18",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -398,6 +398,66 @@
       "author": "김효민",
       "cover": "https://image.millie.co.kr/service/cover/180195130/939b51ac2add40a8a8648d5f6defdb8d.jpg",
       "open_date": "2026-12-21",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "6cbc15a353904336",
+      "title": "열 살에 시작하는 스스로 계획 습관",
+      "author": "요시타케 아사코 감수 / 우디 그림 / 박선정 옮김",
+      "cover": "https://image.millie.co.kr/service/cover/180196349/cfeda2620d0c42ac8f8f96b510b5126e.jpg",
+      "open_date": "2026-12-21",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "191afafe084e43df",
+      "title": "호주 시골에서 닭꼬치를 팝니다",
+      "author": "박미란",
+      "cover": "https://image.millie.co.kr/service/cover/180196358/8e85b12dae9444258a18f1787dec4463.jpg",
+      "open_date": "2026-12-28",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "c105a2772f39455e",
+      "title": "감정이 행동을 결정하지 않게",
+      "author": "제니퍼 C. 베이유 지음 / 백지선 옮김",
+      "cover": "https://image.millie.co.kr/service/cover/180195897/d7b49df277be4c32b400ddc2c7aa5502.jpg",
+      "open_date": "2026-12-21",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "a38b7f3623fa4075",
+      "title": "이코노미스트 2027 세계대전망",
+      "author": "영국 이코노미스트",
+      "cover": "https://image.millie.co.kr/service/cover/180196766/2784e4b7a46d40e88b856fec61a00d92.jpg",
+      "open_date": "2027-01-02",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "4d063521a986435d",
+      "title": "튼이뿐이 유아식",
+      "author": "정주희(희야) 지음 / 이수진(고고맘) 감수",
+      "cover": "https://image.millie.co.kr/service/cover/180196746/66c5e91762df46bd98c3ac67f0115a4b.jpg",
+      "open_date": "2027-01-03",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "a5f4137dada749b4",
+      "title": "지금 서울교육 2026년 12월호",
+      "author": "서울특별시교육청",
+      "cover": "https://image.millie.co.kr/service/cover/180196167/ada0769c7b304a39a5a7b96a2350244d.jpg",
+      "open_date": "2026-12-17",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
