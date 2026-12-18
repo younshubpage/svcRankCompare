@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T09:08:54.411478+09:00",
+  "updated": "2026-12-18T11:31:35.509723+09:00",
   "count": 63,
   "books": [
     {
@@ -387,7 +387,7 @@
       "title": "1일 1페이지 니체의 문장 365",
       "author": "장재형",
       "cover": "https://image.millie.co.kr/service/cover/180196754/247a28c1964e4eddb6af38a0c86657c9.jpg",
-      "open_date": "2027-01-02",
+      "open_date": "2026-12-31",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -553,6 +553,16 @@
       "is_comic": false
     },
     {
+      "id": "1f1633fcd85d4c42",
+      "title": "소크라테스, 네 영혼을 돌보라",
+      "author": "윤동희",
+      "cover": "https://image.millie.co.kr/service/cover/180196545/6d0effc6ff894d158d8fcd22aa55a070.jpg",
+      "open_date": "2026-12-21",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
       "id": "81adb112432a4d1f",
       "title": "7호 당근 시장에서 레몬을 피하는 방법 [하루 10분, 경제로 세상 듣기 시즌2]",
       "author": "재정경제부",
@@ -567,16 +577,6 @@
       "title": "볼보와 볼보",
       "author": "김혜연",
       "cover": "https://image.millie.co.kr/service/cover/180195996/8eee7601ea114fd39a2a3c897803ec4d.jpg",
-      "open_date": "2026-12-21",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "1f1633fcd85d4c42",
-      "title": "소크라테스, 네 영혼을 돌보라",
-      "author": "윤동희",
-      "cover": "https://image.millie.co.kr/service/cover/180196545/6d0effc6ff894d158d8fcd22aa55a070.jpg",
       "open_date": "2026-12-21",
       "is_audiobook": false,
       "is_series": false,
