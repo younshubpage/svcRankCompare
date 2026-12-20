@@ -1,6 +1,6 @@
 {
-  "today": "2026-12-18",
-  "prev": "2026-12-17",
+  "today": "2026-12-19",
+  "prev": "2026-12-18",
   "surge_gap": 4,
   "categories": [
     {
@@ -28,14 +28,21 @@
             "pid": "E000013902603",
             "ship": "",
             "audio": false,
-            "p": 7
+            "p": 8
+          },
+          "kyobo_premium": {
+            "t": 19,
+            "pid": "E000013902603",
+            "ship": "",
+            "audio": false,
+            "p": null
           },
           "millie": {
             "t": 35,
             "pid": "5683472c80b14ea1",
             "ship": "",
             "audio": false,
-            "p": 25
+            "p": 35
           },
           "hkey": "방을치웠을뿐인데운이트이기시작했다"
         },
@@ -49,30 +56,16 @@
             "pid": "202936958",
             "ship": "",
             "audio": false,
-            "p": null
+            "p": 2
           },
           "millie": {
-            "t": 32,
+            "t": 49,
             "pid": "8992d2b4d341493d",
             "ship": "",
             "audio": false,
-            "p": null
+            "p": 32
           },
           "hkey": "내가숨쉬는모든곳"
-        },
-        {
-          "isbn": "일잘하는사람은ai를이렇게쓴다",
-          "title": "일 잘하는 사람은 AI를 이렇게 쓴다",
-          "author": "정보근 저",
-          "pub": "지니의서재",
-          "yes24_crema": {
-            "t": 3,
-            "pid": "199471500",
-            "ship": "",
-            "audio": false,
-            "p": 12
-          },
-          "hkey": "일잘하는사람은ai를이렇게쓴다"
         },
         {
           "isbn": "나인",
@@ -80,27 +73,41 @@
           "author": "천선란 저",
           "pub": "창비",
           "yes24_crema": {
-            "t": 4,
+            "t": 3,
             "pid": "176969283",
             "ship": "",
             "audio": false,
-            "p": 5
+            "p": 4
           },
           "hkey": "나인"
         },
         {
-          "isbn": "모네빛의순간들",
-          "title": "모네, 빛의 순간들",
-          "author": "박송이 저",
-          "pub": "빅피시",
+          "isbn": "대화를한다는것",
+          "title": "대화를 한다는 것",
+          "author": "피에르 쌍소저,이진희역",
+          "pub": "드림셀러",
           "yes24_crema": {
-            "t": 5,
-            "pid": "190250931",
+            "t": 4,
+            "pid": "204051503",
             "ship": "",
             "audio": false,
             "p": null
           },
-          "hkey": "모네빛의순간들"
+          "hkey": "대화를한다는것"
+        },
+        {
+          "isbn": "일잘하는사람은ai를이렇게쓴다",
+          "title": "일 잘하는 사람은 AI를 이렇게 쓴다",
+          "author": "정보근 저",
+          "pub": "지니의서재",
+          "yes24_crema": {
+            "t": 5,
+            "pid": "199471500",
+            "ship": "",
+            "audio": false,
+            "p": 3
+          },
+          "hkey": "일잘하는사람은ai를이렇게쓴다"
         },
         {
           "isbn": "트렌드코리아2027",
@@ -112,7 +119,7 @@
             "pid": "197315922",
             "ship": "",
             "audio": false,
-            "p": 3
+            "p": 6
           },
           "kyobo_unlimited": {
             "t": 2,
@@ -122,34 +129,34 @@
             "p": 2
           },
           "kyobo_premium": {
-            "t": 5,
+            "t": 2,
             "pid": "E000013660023",
             "ship": "",
             "audio": false,
-            "p": 3
+            "p": 5
           },
           "millie": {
-            "t": 22,
+            "t": 21,
             "pid": "3c6a6202ffc142a6",
             "ship": "",
             "audio": false,
-            "p": 19
+            "p": 22
           },
           "hkey": "트렌드코리아2027"
         },
         {
-          "isbn": "인류멸종실패기",
-          "title": "인류 멸종 실패기",
-          "author": "유진 저",
+          "isbn": "요즘10대를위한최소한의미국사",
+          "title": "요즘 10대를 위한 최소한의 미국사",
+          "author": "김봉중 저",
           "pub": "빅피시",
           "yes24_crema": {
             "t": 7,
-            "pid": "187946433",
+            "pid": "184349694",
             "ship": "",
             "audio": false,
-            "p": 4
+            "p": null
           },
-          "hkey": "인류멸종실패기"
+          "hkey": "요즘10대를위한최소한의미국사"
         },
         {
           "isbn": "마흔에읽는쇼펜하우어",
@@ -161,23 +168,37 @@
             "pid": "202800087",
             "ship": "",
             "audio": false,
-            "p": 6
+            "p": 8
           },
           "hkey": "마흔에읽는쇼펜하우어"
         },
         {
-          "isbn": "세네카감정수업",
-          "title": "세네카 감정 수업",
-          "author": "임재성 저",
-          "pub": "",
+          "isbn": "김범준의과학독서클럽",
+          "title": "김범준의 과학 독서 클럽",
+          "author": "김범준 저",
+          "pub": "동아시아",
           "yes24_crema": {
             "t": 9,
-            "pid": "202447854",
+            "pid": "202245381",
             "ship": "",
             "audio": false,
-            "p": null
+            "p": 11
           },
-          "hkey": "세네카감정수업"
+          "kyobo_unlimited": {
+            "t": 1,
+            "pid": "E000013864792",
+            "ship": "",
+            "audio": false,
+            "p": 10
+          },
+          "kyobo_premium": {
+            "t": 6,
+            "pid": "E000013864792",
+            "ship": "",
+            "audio": false,
+            "p": 2
+          },
+          "hkey": "김범준의과학독서클럽"
         },
         {
           "isbn": "고수의메모법",
@@ -189,107 +210,9 @@
             "pid": "203586176",
             "ship": "",
             "audio": false,
-            "p": 8
+            "p": 10
           },
           "hkey": "고수의메모법"
-        },
-        {
-          "isbn": "김범준의과학독서클럽",
-          "title": "김범준의 과학 독서 클럽",
-          "author": "김범준 저",
-          "pub": "동아시아",
-          "yes24_crema": {
-            "t": 11,
-            "pid": "202245381",
-            "ship": "",
-            "audio": false,
-            "p": 7
-          },
-          "kyobo_unlimited": {
-            "t": 10,
-            "pid": "E000013864792",
-            "ship": "",
-            "audio": false,
-            "p": null
-          },
-          "kyobo_premium": {
-            "t": 2,
-            "pid": "E000013864792",
-            "ship": "",
-            "audio": false,
-            "p": 6
-          },
-          "hkey": "김범준의과학독서클럽"
-        },
-        {
-          "isbn": "위대한매일영어쫌1",
-          "title": "위대한 매일 영어 쫌 1",
-          "author": "오석태 저",
-          "pub": "사람in",
-          "yes24_crema": {
-            "t": 12,
-            "pid": "71034309",
-            "ship": "",
-            "audio": false,
-            "p": null
-          },
-          "hkey": "위대한매일영어쫌1"
-        },
-        {
-          "isbn": "위대한매일영어쫌2",
-          "title": "위대한 매일 영어 쫌 2",
-          "author": "오석태 저",
-          "pub": "사람in",
-          "yes24_crema": {
-            "t": 13,
-            "pid": "71034308",
-            "ship": "",
-            "audio": false,
-            "p": null
-          },
-          "hkey": "위대한매일영어쫌2"
-        },
-        {
-          "isbn": "영어발음은이런것이다",
-          "title": "영어발음은 이런 것이다",
-          "author": "케빈 강 저",
-          "pub": "사람in",
-          "yes24_crema": {
-            "t": 14,
-            "pid": "83536453",
-            "ship": "",
-            "audio": false,
-            "p": null
-          },
-          "hkey": "영어발음은이런것이다"
-        },
-        {
-          "isbn": "다크심리학",
-          "title": "다크 심리학",
-          "author": "다크 사이드 프로젝트 저",
-          "pub": "어센딩",
-          "yes24_crema": {
-            "t": 15,
-            "pid": "199016361",
-            "ship": "",
-            "audio": false,
-            "p": 16
-          },
-          "hkey": "다크심리학"
-        },
-        {
-          "isbn": "확신의일본어첫걸음",
-          "title": "확신의 일본어 첫걸음",
-          "author": "김다혜 저",
-          "pub": "사람in",
-          "yes24_crema": {
-            "t": 16,
-            "pid": "143310834",
-            "ship": "",
-            "audio": false,
-            "p": null
-          },
-          "hkey": "확신의일본어첫걸음"
         },
         {
           "isbn": "두려움없는삶에대하여",
@@ -297,41 +220,13 @@
           "author": "에픽테토스 저/박문재 역",
           "pub": "현대지성",
           "yes24_crema": {
-            "t": 17,
+            "t": 11,
             "pid": "198018397",
             "ship": "",
             "audio": false,
-            "p": 15
+            "p": 17
           },
           "hkey": "두려움없는삶에대하여"
-        },
-        {
-          "isbn": "식물이내게가르쳐준것들",
-          "title": "식물이 내게 가르쳐준 것들",
-          "author": "이유리저",
-          "pub": "청림출판",
-          "yes24_crema": {
-            "t": 18,
-            "pid": "200935792",
-            "ship": "",
-            "audio": false,
-            "p": null
-          },
-          "hkey": "식물이내게가르쳐준것들"
-        },
-        {
-          "isbn": "부자아빠의행복철학",
-          "title": "부자 아빠의 행복 철학",
-          "author": "이주택 저",
-          "pub": "월요일의꿈",
-          "yes24_crema": {
-            "t": 19,
-            "pid": "168500376",
-            "ship": "",
-            "audio": false,
-            "p": null
-          },
-          "hkey": "부자아빠의행복철학"
         },
         {
           "isbn": "싯다르타",
@@ -339,34 +234,132 @@
           "author": "헤르만 헤세 저/김길웅 역",
           "pub": "열림원",
           "yes24_crema": {
-            "t": 20,
+            "t": 12,
             "pid": "124731156",
             "ship": "",
             "audio": false,
-            "p": 23
+            "p": 20
           },
           "millie": {
             "t": 8,
             "pid": "c30629db9f3a4f65",
             "ship": "",
             "audio": false,
-            "p": 9
+            "p": 8
           },
           "hkey": "싯다르타"
         },
         {
-          "isbn": "확신의일본어여행",
-          "title": "확신의 일본어 여행",
-          "author": "김다혜 저",
-          "pub": "",
+          "isbn": "인류멸종실패기",
+          "title": "인류 멸종 실패기",
+          "author": "유진 저",
+          "pub": "빅피시",
           "yes24_crema": {
-            "t": 21,
-            "pid": "143310835",
+            "t": 13,
+            "pid": "187946433",
+            "ship": "",
+            "audio": false,
+            "p": 7
+          },
+          "hkey": "인류멸종실패기"
+        },
+        {
+          "isbn": "다크심리학",
+          "title": "다크 심리학",
+          "author": "다크 사이드 프로젝트 저",
+          "pub": "어센딩",
+          "yes24_crema": {
+            "t": 14,
+            "pid": "199016361",
+            "ship": "",
+            "audio": false,
+            "p": 15
+          },
+          "hkey": "다크심리학"
+        },
+        {
+          "isbn": "과학은누구의것인가",
+          "title": "과학은 누구의 것인가",
+          "author": "홍성욱 저",
+          "pub": "동아시아",
+          "yes24_crema": {
+            "t": 15,
+            "pid": "202936956",
             "ship": "",
             "audio": false,
             "p": null
           },
-          "hkey": "확신의일본어여행"
+          "hkey": "과학은누구의것인가"
+        },
+        {
+          "isbn": "비극을비추는거울을부수고",
+          "title": "비극을 비추는 거울을 부수고",
+          "author": "앨릭스 E. 해로우 저/황소연 역",
+          "pub": "든",
+          "yes24_crema": {
+            "t": 16,
+            "pid": "199429386",
+            "ship": "",
+            "audio": false,
+            "p": null
+          },
+          "hkey": "비극을비추는거울을부수고"
+        },
+        {
+          "isbn": "기기묘묘부동산",
+          "title": "기기묘묘 부동산",
+          "author": "박혜연 저",
+          "pub": "다산책방",
+          "yes24_crema": {
+            "t": 17,
+            "pid": "197975604",
+            "ship": "",
+            "audio": false,
+            "p": 27
+          },
+          "hkey": "기기묘묘부동산"
+        },
+        {
+          "isbn": "투자를위한투자",
+          "title": "투자를 위한 투자",
+          "author": "김태홍 저",
+          "pub": "위너스북",
+          "yes24_crema": {
+            "t": 18,
+            "pid": "112050141",
+            "ship": "",
+            "audio": false,
+            "p": null
+          },
+          "hkey": "투자를위한투자"
+        },
+        {
+          "isbn": "영어회화의결정적단어들",
+          "title": "영어 회화의 결정적 단어들",
+          "author": "서영조 저",
+          "pub": "사람in",
+          "yes24_crema": {
+            "t": 19,
+            "pid": "89521736",
+            "ship": "",
+            "audio": false,
+            "p": 38
+          },
+          "hkey": "영어회화의결정적단어들"
+        },
+        {
+          "isbn": "모네빛의순간들",
+          "title": "모네, 빛의 순간들",
+          "author": "박송이 저",
+          "pub": "빅피시",
+          "yes24_crema": {
+            "t": 20,
+            "pid": "190250931",
+            "ship": "",
+            "audio": false,
+            "p": 5
+          },
+          "hkey": "모네빛의순간들"
         },
         {
           "isbn": "연재당신의하루를차려드립니다포장마차낙원1화",
@@ -374,125 +367,69 @@
           "author": "여태현 저",
           "pub": "",
           "yes24_crema": {
-            "t": 22,
+            "t": 21,
             "pid": "202907901",
             "ship": "",
             "audio": false,
-            "p": 28
+            "p": 22
           },
           "hkey": "연재당신의하루를차려드립니다포장마차낙원1화"
         },
         {
-          "isbn": "연재당신의하루를차려드립니다포장마차낙원3화",
-          "title": "[연재] 당신의 하루를 차려드립니다, 포장마차 낙원 3화",
-          "author": "여태현 저",
+          "isbn": "위대한매일영어쫌1",
+          "title": "위대한 매일 영어 쫌 1",
+          "author": "오석태 저",
+          "pub": "",
+          "yes24_crema": {
+            "t": 22,
+            "pid": "71034309",
+            "ship": "",
+            "audio": false,
+            "p": 12
+          },
+          "hkey": "위대한매일영어쫌1"
+        },
+        {
+          "isbn": "푸울에풍덩",
+          "title": "푸울에 풍덩",
+          "author": "이재은 저",
           "pub": "",
           "yes24_crema": {
             "t": 23,
-            "pid": "202907903",
+            "pid": "203303065",
             "ship": "",
             "audio": false,
             "p": null
           },
-          "hkey": "연재당신의하루를차려드립니다포장마차낙원3화"
+          "hkey": "푸울에풍덩"
         },
         {
-          "isbn": "일억번째여름",
-          "title": "일억 번째 여름",
-          "author": "청예 저",
+          "isbn": "토익답이되는단어들",
+          "title": "토익 답이 되는 단어들",
+          "author": "김대균 저",
           "pub": "",
           "yes24_crema": {
             "t": 24,
-            "pid": "176969485",
+            "pid": "141510148",
             "ship": "",
             "audio": false,
-            "p": 18
+            "p": null
           },
-          "hkey": "일억번째여름"
+          "hkey": "토익답이되는단어들"
         },
         {
-          "isbn": "투자의본질",
-          "title": "투자의 본질",
-          "author": "박세익 저",
+          "isbn": "율의시선",
+          "title": "율의 시선",
+          "author": "김민서 저",
           "pub": "",
           "yes24_crema": {
             "t": 25,
-            "pid": "103730556",
+            "pid": "176969422",
             "ship": "",
             "audio": false,
-            "p": null
+            "p": 31
           },
-          "hkey": "투자의본질"
-        },
-        {
-          "isbn": "고슴도치딜레마",
-          "title": "고슴도치 딜레마",
-          "author": "아르투어 쇼펜하우어 원저/어나니머스 편저",
-          "pub": "떠오름(RISE)",
-          "yes24_crema": {
-            "t": 26,
-            "pid": "203931483",
-            "ship": "",
-            "audio": false,
-            "p": 11
-          },
-          "kyobo_unlimited": {
-            "t": 6,
-            "pid": "E000013939934",
-            "ship": "",
-            "audio": false,
-            "p": 9
-          },
-          "kyobo_premium": {
-            "t": 7,
-            "pid": "E000013939934",
-            "ship": "",
-            "audio": false,
-            "p": 13
-          },
-          "hkey": "고슴도치딜레마"
-        },
-        {
-          "isbn": "기기묘묘부동산",
-          "title": "기기묘묘 부동산",
-          "author": "박혜연 저",
-          "pub": "",
-          "yes24_crema": {
-            "t": 27,
-            "pid": "197975604",
-            "ship": "",
-            "audio": false,
-            "p": null
-          },
-          "hkey": "기기묘묘부동산"
-        },
-        {
-          "isbn": "나는나를방치하지않기로했다",
-          "title": "나는 나를 방치하지 않기로 했다",
-          "author": "김현정 저",
-          "pub": "",
-          "yes24_crema": {
-            "t": 28,
-            "pid": "202447853",
-            "ship": "",
-            "audio": false,
-            "p": 10
-          },
-          "hkey": "나는나를방치하지않기로했다"
-        },
-        {
-          "isbn": "도쿄첫여행그리고일본어",
-          "title": "도쿄 첫 여행 그리고 일본어",
-          "author": "임한준 저",
-          "pub": "",
-          "yes24_crema": {
-            "t": 29,
-            "pid": "9435595",
-            "ship": "",
-            "audio": false,
-            "p": null
-          },
-          "hkey": "도쿄첫여행그리고일본어"
+          "hkey": "율의시선"
         },
         {
           "isbn": "ai프롬프트어휘사전",
@@ -500,20 +437,13 @@
           "author": "류한석저",
           "pub": "클",
           "yes24_crema": {
-            "t": 30,
+            "t": 26,
             "pid": "202808232",
             "ship": "",
             "audio": false,
-            "p": 32
+            "p": 30
           },
           "kyobo_unlimited": {
-            "t": 5,
-            "pid": "E000013881760",
-            "ship": "",
-            "audio": false,
-            "p": 10
-          },
-          "kyobo_premium": {
             "t": 4,
             "pid": "E000013881760",
             "ship": "",
@@ -523,158 +453,18 @@
           "hkey": "ai프롬프트어휘사전"
         },
         {
-          "isbn": "율의시선",
-          "title": "율의 시선",
-          "author": "김민서 저",
+          "isbn": "일억번째여름",
+          "title": "일억 번째 여름",
+          "author": "청예 저",
           "pub": "",
           "yes24_crema": {
-            "t": 31,
-            "pid": "176969422",
+            "t": 27,
+            "pid": "176969485",
             "ship": "",
             "audio": false,
-            "p": null
+            "p": 24
           },
-          "hkey": "율의시선"
-        },
-        {
-          "isbn": "키친가자미도리",
-          "title": "키친 가자미도리",
-          "author": "모리사와 아키오 저/임지인 역",
-          "pub": "",
-          "yes24_crema": {
-            "t": 32,
-            "pid": "201628351",
-            "ship": "",
-            "audio": false,
-            "p": 13
-          },
-          "hkey": "키친가자미도리"
-        },
-        {
-          "isbn": "경제지표알고갑시다",
-          "title": "경제지표 알고 갑시다",
-          "author": "하이엠 저",
-          "pub": "",
-          "yes24_crema": {
-            "t": 33,
-            "pid": "147132505",
-            "ship": "",
-            "audio": false,
-            "p": 2
-          },
-          "hkey": "경제지표알고갑시다"
-        },
-        {
-          "isbn": "내향형영어의비밀",
-          "title": "내향형 영어의 비밀",
-          "author": "일간 소울영어 저",
-          "pub": "",
-          "yes24_crema": {
-            "t": 34,
-            "pid": "118564950",
-            "ship": "",
-            "audio": false,
-            "p": null
-          },
-          "hkey": "내향형영어의비밀"
-        },
-        {
-          "isbn": "미술관에간법의학자",
-          "title": "미술관에 간 법의학자",
-          "author": "나주영저",
-          "pub": "",
-          "yes24_crema": {
-            "t": 35,
-            "pid": "205181768",
-            "ship": "",
-            "audio": false,
-            "p": 9
-          },
-          "hkey": "미술관에간법의학자"
-        },
-        {
-          "isbn": "페인트",
-          "title": "페인트",
-          "author": "이희영 저",
-          "pub": "",
-          "yes24_crema": {
-            "t": 36,
-            "pid": "176969253",
-            "ship": "",
-            "audio": false,
-            "p": 17
-          },
-          "hkey": "페인트"
-        },
-        {
-          "isbn": "너는내일부터치킨집사장이다",
-          "title": "너는 내일부터 치킨집 사장이다",
-          "author": "편석준,이상협,강순천,정서현,이재경,타키갤러리 공저",
-          "pub": "",
-          "yes24_crema": {
-            "t": 37,
-            "pid": "115298243",
-            "ship": "",
-            "audio": false,
-            "p": null
-          },
-          "hkey": "너는내일부터치킨집사장이다"
-        },
-        {
-          "isbn": "영어회화의결정적단어들",
-          "title": "영어 회화의 결정적 단어들",
-          "author": "서영조 저",
-          "pub": "",
-          "yes24_crema": {
-            "t": 38,
-            "pid": "89521736",
-            "ship": "",
-            "audio": false,
-            "p": 30
-          },
-          "hkey": "영어회화의결정적단어들"
-        },
-        {
-          "isbn": "오래곁에두어좋은말",
-          "title": "오래 곁에 두어 좋은 말",
-          "author": "나민애 저",
-          "pub": "",
-          "yes24_crema": {
-            "t": 39,
-            "pid": "200829560",
-            "ship": "",
-            "audio": false,
-            "p": 41
-          },
-          "hkey": "오래곁에두어좋은말"
-        },
-        {
-          "isbn": "리스본15일의자유",
-          "title": "리스본, 15일의 자유",
-          "author": "현새로 저",
-          "pub": "",
-          "yes24_crema": {
-            "t": 40,
-            "pid": "204312969",
-            "ship": "",
-            "audio": false,
-            "p": null
-          },
-          "hkey": "리스본15일의자유"
-        },
-        {
-          "isbn": "삼체1부",
-          "title": "삼체 1부",
-          "author": "류츠신 저/이현아 역",
-          "pub": "",
-          "yes24_crema": {
-            "t": 41,
-            "pid": "116421936",
-            "ship": "",
-            "audio": false,
-            "p": 47
-          },
-          "hkey": "삼체1부"
+          "hkey": "일억번째여름"
         },
         {
           "isbn": "투명한나선",
@@ -682,11 +472,11 @@
           "author": "히가시노 게이고 저",
           "pub": "북다",
           "yes24_crema": {
-            "t": 42,
+            "t": 28,
             "pid": "195027442",
             "ship": "",
             "audio": false,
-            "p": 31
+            "p": 42
           },
           "kyobo_unlimited": {
             "t": 3,
@@ -696,27 +486,13 @@
             "p": 3
           },
           "kyobo_premium": {
-            "t": 6,
+            "t": 4,
             "pid": "E000013264345",
             "ship": "",
             "audio": false,
-            "p": 9
+            "p": 6
           },
           "hkey": "투명한나선"
-        },
-        {
-          "isbn": "천개의파랑",
-          "title": "천 개의 파랑",
-          "author": "천선란 저",
-          "pub": "",
-          "yes24_crema": {
-            "t": 43,
-            "pid": "91871728",
-            "ship": "",
-            "audio": false,
-            "p": null
-          },
-          "hkey": "천개의파랑"
         },
         {
           "isbn": "사피엔스",
@@ -724,41 +500,195 @@
           "author": "유발 하라리 저/조현욱 역/이태수 감수",
           "pub": "",
           "yes24_crema": {
-            "t": 44,
+            "t": 29,
             "pid": "117165912",
             "ship": "",
             "audio": false,
-            "p": 42
+            "p": 44
           },
           "hkey": "사피엔스"
         },
         {
-          "isbn": "나는건물없이도월세받는다",
-          "title": "나는 건물 없이도 월세 받는다",
-          "author": "강영식 저",
+          "isbn": "남겨진것들의기록",
+          "title": "남겨진 것들의 기록",
+          "author": "김새별,전애원 저",
           "pub": "",
           "yes24_crema": {
-            "t": 45,
-            "pid": "118440850",
+            "t": 30,
+            "pid": "124908943",
             "ship": "",
             "audio": false,
             "p": null
           },
-          "hkey": "나는건물없이도월세받는다"
+          "hkey": "남겨진것들의기록"
         },
         {
-          "isbn": "컬러의감각",
-          "title": "컬러의 감각",
-          "author": "해나 스트롱 저/박예하 역",
-          "pub": "",
+          "isbn": "내면근력",
+          "title": "내면 근력",
+          "author": "짐 머피 저/지여울 역",
+          "pub": "윌북",
           "yes24_crema": {
-            "t": 46,
-            "pid": "201625773",
+            "t": 31,
+            "pid": "187571975",
             "ship": "",
             "audio": false,
-            "p": 19
+            "p": 49
           },
-          "hkey": "컬러의감각"
+          "kyobo_premium": {
+            "t": 14,
+            "pid": "E000012806216",
+            "ship": "",
+            "audio": false,
+            "p": null
+          },
+          "millie": {
+            "t": 29,
+            "pid": "0cabac1a7dcb4366",
+            "ship": "",
+            "audio": false,
+            "p": 28
+          },
+          "hkey": "내면근력"
+        },
+        {
+          "isbn": "오래곁에두어좋은말",
+          "title": "오래 곁에 두어 좋은 말",
+          "author": "나민애 저",
+          "pub": "",
+          "yes24_crema": {
+            "t": 32,
+            "pid": "200829560",
+            "ship": "",
+            "audio": false,
+            "p": 39
+          },
+          "hkey": "오래곁에두어좋은말"
+        },
+        {
+          "isbn": "일본어능력시험답다n3언어지식",
+          "title": "일본어능력시험 답다! N3 언어지식",
+          "author": "이종권 저",
+          "pub": "",
+          "yes24_crema": {
+            "t": 33,
+            "pid": "9360482",
+            "ship": "",
+            "audio": false,
+            "p": null
+          },
+          "hkey": "일본어능력시험답다n3언어지식"
+        },
+        {
+          "isbn": "경제지표알고갑시다",
+          "title": "경제지표 알고 갑시다",
+          "author": "하이엠 저",
+          "pub": "",
+          "yes24_crema": {
+            "t": 34,
+            "pid": "147132505",
+            "ship": "",
+            "audio": false,
+            "p": 33
+          },
+          "hkey": "경제지표알고갑시다"
+        },
+        {
+          "isbn": "고슴도치딜레마",
+          "title": "고슴도치 딜레마",
+          "author": "아르투어 쇼펜하우어 원저/어나니머스 편저",
+          "pub": "떠오름(RISE)",
+          "yes24_crema": {
+            "t": 35,
+            "pid": "203931483",
+            "ship": "",
+            "audio": false,
+            "p": 26
+          },
+          "kyobo_unlimited": {
+            "t": 6,
+            "pid": "E000013939934",
+            "ship": "",
+            "audio": false,
+            "p": 6
+          },
+          "kyobo_premium": {
+            "t": 10,
+            "pid": "E000013939934",
+            "ship": "",
+            "audio": false,
+            "p": 7
+          },
+          "hkey": "고슴도치딜레마"
+        },
+        {
+          "isbn": "영어회화의결정적표현들",
+          "title": "영어 회화의 결정적 표현들",
+          "author": "오석태 저",
+          "pub": "",
+          "yes24_crema": {
+            "t": 36,
+            "pid": "83536454",
+            "ship": "",
+            "audio": false,
+            "p": null
+          },
+          "hkey": "영어회화의결정적표현들"
+        },
+        {
+          "isbn": "삼체1부",
+          "title": "삼체 1부",
+          "author": "류츠신 저/이현아 역",
+          "pub": "",
+          "yes24_crema": {
+            "t": 37,
+            "pid": "116421936",
+            "ship": "",
+            "audio": false,
+            "p": 41
+          },
+          "hkey": "삼체1부"
+        },
+        {
+          "isbn": "일본어능력시험답다n3문법독해",
+          "title": "일본어능력시험 답다! N3 문법·독해",
+          "author": "이종권",
+          "pub": "",
+          "yes24_crema": {
+            "t": 38,
+            "pid": "9360483",
+            "ship": "",
+            "audio": false,
+            "p": null
+          },
+          "hkey": "일본어능력시험답다n3문법독해"
+        },
+        {
+          "isbn": "세네카감정수업",
+          "title": "세네카 감정 수업",
+          "author": "임재성 저",
+          "pub": "",
+          "yes24_crema": {
+            "t": 39,
+            "pid": "202447854",
+            "ship": "",
+            "audio": false,
+            "p": 9
+          },
+          "hkey": "세네카감정수업"
+        },
+        {
+          "isbn": "확신의일본어첫걸음",
+          "title": "확신의 일본어 첫걸음",
+          "author": "김다혜 저",
+          "pub": "",
+          "yes24_crema": {
+            "t": 40,
+            "pid": "143310834",
+            "ship": "",
+            "audio": false,
+            "p": 16
+          },
+          "hkey": "확신의일본어첫걸음"
         },
         {
           "isbn": "센스메이커",
@@ -766,62 +696,153 @@
           "author": "이상현",
           "pub": "",
           "yes24_crema": {
-            "t": 47,
+            "t": 41,
             "pid": "202934580",
             "ship": "",
             "audio": false,
-            "p": null
+            "p": 47
           },
           "hkey": "센스메이커"
-        },
-        {
-          "isbn": "아무튼집밥",
-          "title": "아무튼, 집밥",
-          "author": "변연경저",
-          "pub": "",
-          "yes24_crema": {
-            "t": 48,
-            "pid": "202740568",
-            "ship": "",
-            "audio": false,
-            "p": null
-          },
-          "hkey": "아무튼집밥"
-        },
-        {
-          "isbn": "내면근력",
-          "title": "내면 근력",
-          "author": "짐 머피 저/지여울 역",
-          "pub": "",
-          "yes24_crema": {
-            "t": 49,
-            "pid": "187571975",
-            "ship": "",
-            "audio": false,
-            "p": null
-          },
-          "millie": {
-            "t": 28,
-            "pid": "0cabac1a7dcb4366",
-            "ship": "",
-            "audio": false,
-            "p": null
-          },
-          "hkey": "내면근력"
         },
         {
           "isbn": "365일세계미술관도슨트투어",
           "title": "365일 세계 미술관 도슨트 투어",
           "author": "최상운 저",
-          "pub": "",
+          "pub": "현대지성",
           "yes24_crema": {
-            "t": 50,
+            "t": 42,
             "pid": "199807577",
             "ship": "",
             "audio": false,
-            "p": 46
+            "p": 50
+          },
+          "kyobo_unlimited": {
+            "t": 19,
+            "pid": "E000013778856",
+            "ship": "",
+            "audio": false,
+            "p": null
           },
           "hkey": "365일세계미술관도슨트투어"
+        },
+        {
+          "isbn": "사랑의기술",
+          "title": "사랑의 기술",
+          "author": "에리히 프롬 저/강주헌 역",
+          "pub": "",
+          "yes24_crema": {
+            "t": 43,
+            "pid": "192991625",
+            "ship": "",
+            "audio": false,
+            "p": null
+          },
+          "millie": {
+            "t": 46,
+            "pid": "eb878ff9c91b416a",
+            "ship": "",
+            "audio": false,
+            "p": null
+          },
+          "hkey": "사랑의기술"
+        },
+        {
+          "isbn": "천개의파랑",
+          "title": "천 개의 파랑",
+          "author": "천선란 저",
+          "pub": "",
+          "yes24_crema": {
+            "t": 44,
+            "pid": "91871728",
+            "ship": "",
+            "audio": false,
+            "p": 43
+          },
+          "hkey": "천개의파랑"
+        },
+        {
+          "isbn": "일본어능력시험답다n3청해",
+          "title": "일본어능력시험 답다! N3 청해",
+          "author": "이종권 저",
+          "pub": "",
+          "yes24_crema": {
+            "t": 45,
+            "pid": "9372323",
+            "ship": "",
+            "audio": false,
+            "p": null
+          },
+          "hkey": "일본어능력시험답다n3청해"
+        },
+        {
+          "isbn": "투자의본질",
+          "title": "투자의 본질",
+          "author": "박세익 저",
+          "pub": "",
+          "yes24_crema": {
+            "t": 46,
+            "pid": "103730556",
+            "ship": "",
+            "audio": false,
+            "p": 25
+          },
+          "hkey": "투자의본질"
+        },
+        {
+          "isbn": "연재당신의하루를차려드립니다포장마차낙원3화",
+          "title": "[연재] 당신의 하루를 차려드립니다, 포장마차 낙원 3화",
+          "author": "여태현 저",
+          "pub": "",
+          "yes24_crema": {
+            "t": 47,
+            "pid": "202907903",
+            "ship": "",
+            "audio": false,
+            "p": 23
+          },
+          "hkey": "연재당신의하루를차려드립니다포장마차낙원3화"
+        },
+        {
+          "isbn": "영어발음은이런것이다",
+          "title": "영어발음은 이런 것이다",
+          "author": "케빈 강 저",
+          "pub": "",
+          "yes24_crema": {
+            "t": 48,
+            "pid": "83536453",
+            "ship": "",
+            "audio": false,
+            "p": 14
+          },
+          "hkey": "영어발음은이런것이다"
+        },
+        {
+          "isbn": "일본어능력시험답다n2청해",
+          "title": "일본어능력시험 답다! N2 청해",
+          "author": "이종권 저",
+          "pub": "",
+          "yes24_crema": {
+            "t": 49,
+            "pid": "9360485",
+            "ship": "",
+            "audio": false,
+            "p": null
+          },
+          "hkey": "일본어능력시험답다n2청해"
+        },
+        {
+          "isbn": "거의모든영어의구두법",
+          "title": "거의 모든 영어의 구두법",
+          "author": "준 카사그랜드 저/서영조 역",
+          "pub": "",
+          "yes24_crema": {
+            "t": 50,
+            "pid": "119590133",
+            "ship": "",
+            "audio": false,
+            "p": null
+          },
+          "hkey": "거의모든영어의구두법"
         },
         {
           "isbn": "모래알만한진실이라도",
@@ -829,7 +850,7 @@
           "author": "박완서",
           "pub": "세계사",
           "kyobo_unlimited": {
-            "t": 1,
+            "t": 5,
             "pid": "E000003084803",
             "ship": "",
             "audio": false,
@@ -840,65 +861,9 @@
             "pid": "E000003084803",
             "ship": "",
             "audio": false,
-            "p": 2
+            "p": 3
           },
           "hkey": "모래알만한진실이라도"
-        },
-        {
-          "isbn": "축적과발산",
-          "title": "축적과 발산",
-          "author": "신수정 지음",
-          "pub": "웅진지식하우스",
-          "kyobo_unlimited": {
-            "t": 4,
-            "pid": "E000012964577",
-            "ship": "",
-            "audio": false,
-            "p": 6
-          },
-          "hkey": "축적과발산"
-        },
-        {
-          "isbn": "어떻게생각할것인가howtothink",
-          "title": "어떻게 생각할 것인가(How to Think)",
-          "author": "제임스 앨런 지음",
-          "pub": "클로츠",
-          "kyobo_unlimited": {
-            "t": 7,
-            "pid": "E000013706872",
-            "ship": "",
-            "audio": false,
-            "p": 4
-          },
-          "kyobo_premium": {
-            "t": 18,
-            "pid": "E000013706872",
-            "ship": "",
-            "audio": false,
-            "p": null
-          },
-          "hkey": "어떻게생각할것인가howtothink"
-        },
-        {
-          "isbn": "운명을바꾸는초압축경제공부",
-          "title": "운명을 바꾸는 초압축 경제 공부",
-          "author": "한애란 지음",
-          "pub": "어웨이크(AWAKE)",
-          "kyobo_unlimited": {
-            "t": 9,
-            "pid": "E000013877952",
-            "ship": "",
-            "audio": false,
-            "p": 8
-          },
-          "kyobo_premium": {
-            "t": 12,
-            "pid": "E000013877952",
-            "ship": "",
-            "audio": false,
-            "p": 8
-          },
-          "hkey": "운명을바꾸는초압축경제공부"
         },
         {
           "isbn": "독서의기술",
@@ -906,14 +871,14 @@
           "author": "고명환 지음",
           "pub": "라곰",
           "kyobo_unlimited": {
-            "t": 11,
+            "t": 7,
             "pid": "E000013424397",
             "ship": "",
             "audio": false,
-            "p": 5
+            "p": 11
           },
           "millie": {
-            "t": 15,
+            "t": 9,
             "pid": "30fd54e378d64dae",
             "ship": "",
             "audio": false,
@@ -922,46 +887,32 @@
           "hkey": "독서의기술"
         },
         {
-          "isbn": "n의일탈",
-          "title": "N의 일탈",
-          "author": "나쓰키 시호 지음",
-          "pub": "해피북스투유",
+          "isbn": "교양있고싶은사람을위한최소한의철학",
+          "title": "교양 있고 싶은 사람을 위한 최소한의 철학",
+          "author": "교있사(김준석) 지음",
+          "pub": "딥앤와이드",
           "kyobo_unlimited": {
-            "t": 12,
-            "pid": "E000013925648",
+            "t": 9,
+            "pid": "E000013441937",
             "ship": "",
             "audio": false,
             "p": null
           },
-          "hkey": "n의일탈"
+          "hkey": "교양있고싶은사람을위한최소한의철학"
         },
         {
-          "isbn": "워런버핏바이블완결판",
-          "title": "워런 버핏 바이블: 완결판",
-          "author": "워런 버핏",
-          "pub": "에프엔미디어",
+          "isbn": "세상에서가장재미있는61가지심리실험인간관계편",
+          "title": "세상에서 가장 재미있는 61가지 심리실험: 인간관계편",
+          "author": "이케가야 유지",
+          "pub": "사람과나무사이",
           "kyobo_unlimited": {
-            "t": 13,
-            "pid": "E000011908996",
+            "t": 10,
+            "pid": "E000012468052",
             "ship": "",
             "audio": false,
-            "p": 11
+            "p": 17
           },
-          "hkey": "워런버핏바이블완결판"
-        },
-        {
-          "isbn": "삶을견디는기쁨",
-          "title": "삶을 견디는 기쁨",
-          "author": "헤르만 헤세",
-          "pub": "문예춘추사",
-          "kyobo_unlimited": {
-            "t": 14,
-            "pid": "E000005041937",
-            "ship": "",
-            "audio": false,
-            "p": 15
-          },
-          "hkey": "삶을견디는기쁨"
+          "hkey": "세상에서가장재미있는61가지심리실험인간관계편"
         },
         {
           "isbn": "투자의감을익히는1분주식차트편",
@@ -969,7 +920,14 @@
           "author": "구보타 마사유키 지음",
           "pub": "북웨이브",
           "kyobo_unlimited": {
-            "t": 15,
+            "t": 11,
+            "pid": "E000013972627",
+            "ship": "",
+            "audio": false,
+            "p": 15
+          },
+          "kyobo_premium": {
+            "t": 9,
             "pid": "E000013972627",
             "ship": "",
             "audio": false,
@@ -978,39 +936,109 @@
           "hkey": "투자의감을익히는1분주식차트편"
         },
         {
+          "isbn": "어떻게생각할것인가howtothink",
+          "title": "어떻게 생각할 것인가(How to Think)",
+          "author": "제임스 앨런 지음",
+          "pub": "클로츠",
+          "kyobo_unlimited": {
+            "t": 12,
+            "pid": "E000013706872",
+            "ship": "",
+            "audio": false,
+            "p": 7
+          },
+          "hkey": "어떻게생각할것인가howtothink"
+        },
+        {
+          "isbn": "부의대전환",
+          "title": "부의 대전환",
+          "author": "신환종 지음",
+          "pub": "부키",
+          "kyobo_unlimited": {
+            "t": 13,
+            "pid": "E000013964148",
+            "ship": "",
+            "audio": false,
+            "p": null
+          },
+          "hkey": "부의대전환"
+        },
+        {
+          "isbn": "운명을바꾸는초압축경제공부",
+          "title": "운명을 바꾸는 초압축 경제 공부",
+          "author": "한애란 지음",
+          "pub": "어웨이크(AWAKE)",
+          "kyobo_unlimited": {
+            "t": 14,
+            "pid": "E000013877952",
+            "ship": "",
+            "audio": false,
+            "p": 9
+          },
+          "hkey": "운명을바꾸는초압축경제공부"
+        },
+        {
+          "isbn": "워런버핏바이블완결판",
+          "title": "워런 버핏 바이블: 완결판",
+          "author": "워런 버핏",
+          "pub": "에프엔미디어",
+          "kyobo_unlimited": {
+            "t": 15,
+            "pid": "E000011908996",
+            "ship": "",
+            "audio": false,
+            "p": 13
+          },
+          "kyobo_premium": {
+            "t": 16,
+            "pid": "E000011908996",
+            "ship": "",
+            "audio": false,
+            "p": null
+          },
+          "hkey": "워런버핏바이블완결판"
+        },
+        {
+          "isbn": "n의일탈",
+          "title": "N의 일탈",
+          "author": "나쓰키 시호 지음",
+          "pub": "해피북스투유",
+          "kyobo_unlimited": {
+            "t": 16,
+            "pid": "E000013925648",
+            "ship": "",
+            "audio": false,
+            "p": 12
+          },
+          "hkey": "n의일탈"
+        },
+        {
           "isbn": "이기적유전자",
           "title": "이기적 유전자",
           "author": "리처드 도킨스 지음",
           "pub": "을유문화사",
           "kyobo_unlimited": {
-            "t": 16,
+            "t": 17,
             "pid": "E000013637797",
             "ship": "",
             "audio": false,
-            "p": 14
+            "p": 16
           },
           "hkey": "이기적유전자"
         },
         {
-          "isbn": "세상에서가장재미있는61가지심리실험인간관계편",
-          "title": "세상에서 가장 재미있는 61가지 심리실험: 인간관계편",
-          "author": "이케가야 유지",
-          "pub": "사람과나무사이",
+          "isbn": "축적과발산",
+          "title": "축적과 발산",
+          "author": "신수정 지음",
+          "pub": "웅진지식하우스",
           "kyobo_unlimited": {
-            "t": 17,
-            "pid": "E000012468052",
+            "t": 18,
+            "pid": "E000012964577",
             "ship": "",
             "audio": false,
-            "p": 20
+            "p": 4
           },
-          "kyobo_premium": {
-            "t": 13,
-            "pid": "E000012468052",
-            "ship": "",
-            "audio": false,
-            "p": null
-          },
-          "hkey": "세상에서가장재미있는61가지심리실험인간관계편"
+          "hkey": "축적과발산"
         },
         {
           "isbn": "조선미술특별전",
@@ -1018,41 +1046,13 @@
           "author": "탁현규 지음",
           "pub": "블랙피쉬",
           "kyobo_unlimited": {
-            "t": 18,
+            "t": 20,
             "pid": "E000013870125",
             "ship": "",
             "audio": false,
-            "p": null
+            "p": 18
           },
           "hkey": "조선미술특별전"
-        },
-        {
-          "isbn": "가공범",
-          "title": "가공범",
-          "author": "히가시노 게이고",
-          "pub": "북다",
-          "kyobo_unlimited": {
-            "t": 19,
-            "pid": "E000011684211",
-            "ship": "",
-            "audio": false,
-            "p": 12
-          },
-          "hkey": "가공범"
-        },
-        {
-          "isbn": "독성인간",
-          "title": "독성 인간",
-          "author": "리앤 텐 브링크 지음",
-          "pub": "웅진지식하우스",
-          "kyobo_unlimited": {
-            "t": 20,
-            "pid": "E000013379737",
-            "ship": "",
-            "audio": false,
-            "p": null
-          },
-          "hkey": "독성인간"
         },
         {
           "isbn": "서늘한대화",
@@ -1069,18 +1069,18 @@
           "hkey": "서늘한대화"
         },
         {
-          "isbn": "7살의나를다시만난다면",
-          "title": "7살의 나를 다시 만난다면",
-          "author": "김은주 지음",
-          "pub": "허밍버드",
+          "isbn": "달러없는세계",
+          "title": "달러 없는 세계",
+          "author": "이하경 지음",
+          "pub": "알에이치코리아",
           "kyobo_premium": {
-            "t": 8,
-            "pid": "E000013930673",
+            "t": 5,
+            "pid": "E000013916187",
             "ship": "",
             "audio": false,
             "p": null
           },
-          "hkey": "7살의나를다시만난다면"
+          "hkey": "달러없는세계"
         },
         {
           "isbn": "내인생이왜당신마음에들어야합니까",
@@ -1088,13 +1088,41 @@
           "author": "김경일 지음",
           "pub": "퍼스트펭귄",
           "kyobo_premium": {
-            "t": 9,
+            "t": 7,
             "pid": "E000013917569",
             "ship": "",
             "audio": false,
-            "p": 10
+            "p": 9
           },
           "hkey": "내인생이왜당신마음에들어야합니까"
+        },
+        {
+          "isbn": "마음의어휘력",
+          "title": "마음의 어휘력",
+          "author": "조아란, 권희, 이정윤 지음",
+          "pub": "페이지2북스",
+          "kyobo_premium": {
+            "t": 8,
+            "pid": "E000013565104",
+            "ship": "",
+            "audio": false,
+            "p": 19
+          },
+          "hkey": "마음의어휘력"
+        },
+        {
+          "isbn": "플루언트포에버",
+          "title": "플루언트 포에버",
+          "author": "게이브리얼 와이너(Gabriel Wyner) 지음",
+          "pub": "페이지2북스",
+          "kyobo_premium": {
+            "t": 11,
+            "pid": "E000013685339",
+            "ship": "",
+            "audio": false,
+            "p": null
+          },
+          "hkey": "플루언트포에버"
         },
         {
           "isbn": "빵충사육준수사항",
@@ -1102,14 +1130,14 @@
           "author": "김혜영 지음",
           "pub": "안전가옥",
           "kyobo_premium": {
-            "t": 10,
+            "t": 12,
             "pid": "E000013477144",
             "ship": "",
             "audio": false,
-            "p": 20
+            "p": 10
           },
           "millie": {
-            "t": 4,
+            "t": 2,
             "pid": "2674d1b2b1d749c3",
             "ship": "",
             "audio": false,
@@ -1118,102 +1146,74 @@
           "hkey": "빵충사육준수사항"
         },
         {
+          "isbn": "바로바로클로드with코워크스킬클로드코드디자인",
+          "title": "바로바로 클로드 with 코워크, 스킬, 클로드 코드, 디자인",
+          "author": "차진우 지음",
+          "pub": "골든래빗(주)",
+          "kyobo_premium": {
+            "t": 13,
+            "pid": "E000013085078",
+            "ship": "",
+            "audio": false,
+            "p": null
+          },
+          "hkey": "바로바로클로드with코워크스킬클로드코드디자인"
+        },
+        {
+          "isbn": "이게되네제미나이완전미친활용법81제",
+          "title": "이게 되네? 제미나이 완전 미친 활용법 81제",
+          "author": "오힘찬 지음",
+          "pub": "골든래빗(주)",
+          "kyobo_premium": {
+            "t": 15,
+            "pid": "E000012629852",
+            "ship": "",
+            "audio": false,
+            "p": null
+          },
+          "hkey": "이게되네제미나이완전미친활용법81제"
+        },
+        {
+          "isbn": "원칙",
+          "title": "원칙",
+          "author": "레이 달리오",
+          "pub": "한빛비즈",
+          "kyobo_premium": {
+            "t": 17,
+            "pid": "E000002927447",
+            "ship": "",
+            "audio": false,
+            "p": null
+          },
+          "hkey": "원칙"
+        },
+        {
+          "isbn": "도파민네이션",
+          "title": "도파민네이션",
+          "author": "애나 렘키 지음",
+          "pub": "흐름출판",
+          "kyobo_premium": {
+            "t": 18,
+            "pid": "E000013925376",
+            "ship": "",
+            "audio": false,
+            "p": null
+          },
+          "hkey": "도파민네이션"
+        },
+        {
           "isbn": "ai2027트렌드&활용백과",
           "title": "AI 2027 트렌드&활용백과",
           "author": "김덕진 지음",
           "pub": "스마트북스",
           "kyobo_premium": {
-            "t": 11,
+            "t": 20,
             "pid": "E000013878650",
             "ship": "",
             "audio": false,
-            "p": 19
+            "p": 11
           },
           "hkey": "ai2027트렌드&활용백과"
-        },
-        {
-          "isbn": "챗gpt제미나이클로드까지모두를위한ai",
-          "title": "챗GPT · 제미나이 · 클로드까지 모두를 위한 AI",
-          "author": "지현이(디지털거북이) 지음",
-          "pub": "시프트",
-          "kyobo_premium": {
-            "t": 14,
-            "pid": "E000013427837",
-            "ship": "",
-            "audio": false,
-            "p": 15
-          },
-          "hkey": "챗gpt제미나이클로드까지모두를위한ai"
-        },
-        {
-          "isbn": "붉은겨울이온다",
-          "title": "붉은 겨울이 온다",
-          "author": "정수종",
-          "pub": "추수밭",
-          "kyobo_premium": {
-            "t": 15,
-            "pid": "E000012181447",
-            "ship": "",
-            "audio": false,
-            "p": null
-          },
-          "hkey": "붉은겨울이온다"
-        },
-        {
-          "isbn": "세상의모든과학",
-          "title": "세상의 모든 과학",
-          "author": "이준호",
-          "pub": "추수밭",
-          "kyobo_premium": {
-            "t": 16,
-            "pid": "E000007100663",
-            "ship": "",
-            "audio": false,
-            "p": null
-          },
-          "hkey": "세상의모든과학"
-        },
-        {
-          "isbn": "2050거주불능지구",
-          "title": "2050 거주불능 지구",
-          "author": "데이비드 월러스 웰즈",
-          "pub": "추수밭",
-          "kyobo_premium": {
-            "t": 17,
-            "pid": "E000002914308",
-            "ship": "",
-            "audio": false,
-            "p": null
-          },
-          "hkey": "2050거주불능지구"
-        },
-        {
-          "isbn": "마음의어휘력",
-          "title": "마음의 어휘력",
-          "author": "조아란, 권희, 이정윤 지음",
-          "pub": "페이지2북스",
-          "kyobo_premium": {
-            "t": 19,
-            "pid": "E000013565104",
-            "ship": "",
-            "audio": false,
-            "p": 12
-          },
-          "hkey": "마음의어휘력"
-        },
-        {
-          "isbn": "i",
-          "title": "I",
-          "author": "미치오 슈스케 저자, 이규원 번역 지음",
-          "pub": "북스피어",
-          "kyobo_premium": {
-            "t": 20,
-            "pid": "E000013410379",
-            "ship": "",
-            "audio": false,
-            "p": null
-          },
-          "hkey": "i"
         },
         {
           "isbn": "공부의종말",
@@ -1235,41 +1235,13 @@
           "author": "백희성",
           "pub": "북로망스",
           "millie": {
-            "t": 2,
+            "t": 3,
             "pid": "e5e8d7fe0ed24982",
             "ship": "",
             "audio": true,
-            "p": 3
-          },
-          "hkey": "기억의무늬__audio"
-        },
-        {
-          "isbn": "일일반출록",
-          "title": "일일 반출록",
-          "author": "성해나",
-          "pub": "무제(Muze)",
-          "millie": {
-            "t": 3,
-            "pid": "1d6f804c305f44ff",
-            "ship": "",
-            "audio": false,
             "p": 2
           },
-          "hkey": "일일반출록"
-        },
-        {
-          "isbn": "부자의언어",
-          "title": "부자의 언어",
-          "author": "존소포릭 지음, 이한이 옮김",
-          "pub": "윌북",
-          "millie": {
-            "t": 5,
-            "pid": "ad9a3ab7003a4407",
-            "ship": "",
-            "audio": false,
-            "p": null
-          },
-          "hkey": "부자의언어"
+          "hkey": "기억의무늬__audio"
         },
         {
           "isbn": "독하게돈공부",
@@ -1277,7 +1249,7 @@
           "author": "박소연",
           "pub": "메이븐",
           "millie": {
-            "t": 6,
+            "t": 4,
             "pid": "5c9f57dc2a7f416f",
             "ship": "",
             "audio": false,
@@ -1286,12 +1258,26 @@
           "hkey": "독하게돈공부"
         },
         {
+          "isbn": "일일반출록",
+          "title": "일일 반출록",
+          "author": "성해나",
+          "pub": "무제(Muze)",
+          "millie": {
+            "t": 5,
+            "pid": "1d6f804c305f44ff",
+            "ship": "",
+            "audio": false,
+            "p": 3
+          },
+          "hkey": "일일반출록"
+        },
+        {
           "isbn": "누군가를이토록사랑한적",
           "title": "누군가를 이토록 사랑한 적",
           "author": "이병률",
           "pub": "문학과지성사",
           "millie": {
-            "t": 7,
+            "t": 6,
             "pid": "c6a34dc6287a4edf",
             "ship": "",
             "audio": false,
@@ -1300,44 +1286,16 @@
           "hkey": "누군가를이토록사랑한적"
         },
         {
-          "isbn": "복수배틀버라이어티",
-          "title": "복수 배틀 버라이어티",
-          "author": "전은지",
-          "pub": "작가정신",
-          "millie": {
-            "t": 9,
-            "pid": "d3835c126a234a64",
-            "ship": "",
-            "audio": false,
-            "p": null
-          },
-          "hkey": "복수배틀버라이어티"
-        },
-        {
-          "isbn": "낙하",
-          "title": "낙하",
-          "author": "이희영",
-          "pub": "밀리의서재",
-          "millie": {
-            "t": 10,
-            "pid": "b4246dff9d6c449a",
-            "ship": "",
-            "audio": false,
-            "p": null
-          },
-          "hkey": "낙하"
-        },
-        {
           "isbn": "크리스마스타일",
           "title": "크리스마스 타일",
           "author": "김금희",
           "pub": "창비",
           "millie": {
-            "t": 11,
+            "t": 7,
             "pid": "4fb98a98d31d495b",
             "ship": "",
             "audio": false,
-            "p": 8
+            "p": 11
           },
           "hkey": "크리스마스타일"
         },
@@ -1347,7 +1305,7 @@
           "author": "재레드 다이아몬드 지음 / 강주헌 옮김",
           "pub": "김영사",
           "millie": {
-            "t": 12,
+            "t": 10,
             "pid": "f597af3b22f74426",
             "ship": "",
             "audio": false,
@@ -1356,18 +1314,18 @@
           "hkey": "총균쇠"
         },
         {
-          "isbn": "일일반출록__audio",
-          "title": "일일 반출록",
-          "author": "성해나",
-          "pub": "무제(Muze)",
+          "isbn": "드라이브",
+          "title": "드라이브",
+          "author": "정해연",
+          "pub": "&(앤드)",
           "millie": {
-            "t": 13,
-            "pid": "6c9429661a9444ff",
+            "t": 11,
+            "pid": "f857867bf8214a5e",
             "ship": "",
-            "audio": true,
-            "p": 10
+            "audio": false,
+            "p": null
           },
-          "hkey": "일일반출록__audio"
+          "hkey": "드라이브"
         },
         {
           "isbn": "싯다르타__audio",
@@ -1375,7 +1333,7 @@
           "author": "헤르만 헤세 지음 / 박병덕 옮김 ",
           "pub": "민음사",
           "millie": {
-            "t": 14,
+            "t": 12,
             "pid": "a4a3d7846b3d4bea",
             "ship": "",
             "audio": true,
@@ -1384,12 +1342,26 @@
           "hkey": "싯다르타__audio"
         },
         {
+          "isbn": "원하는답을찾으신것같네요",
+          "title": "원하는 답을 찾으신 것 같네요",
+          "author": "정세음",
+          "pub": "반타",
+          "millie": {
+            "t": 13,
+            "pid": "caa925ebbdf048fd",
+            "ship": "",
+            "audio": false,
+            "p": 19
+          },
+          "hkey": "원하는답을찾으신것같네요"
+        },
+        {
           "isbn": "감정을다스리면인생이달라진다",
           "title": "감정을 다스리면 인생이 달라진다",
           "author": "데이비드 J. 리버만 지음 / 이영래 옮김",
           "pub": "북파머스",
           "millie": {
-            "t": 16,
+            "t": 14,
             "pid": "c0ba406691b94180",
             "ship": "",
             "audio": false,
@@ -1398,18 +1370,74 @@
           "hkey": "감정을다스리면인생이달라진다"
         },
         {
-          "isbn": "독서트렌드리포트2026",
-          "title": "독서 트렌드 리포트 2026",
-          "author": "밀리 독서 연구소",
-          "pub": "밀리의서재",
+          "isbn": "일일반출록__audio",
+          "title": "일일 반출록",
+          "author": "성해나",
+          "pub": "무제(Muze)",
           "millie": {
-            "t": 17,
-            "pid": "02bf8a1b82d94589",
+            "t": 15,
+            "pid": "6c9429661a9444ff",
+            "ship": "",
+            "audio": true,
+            "p": 13
+          },
+          "hkey": "일일반출록__audio"
+        },
+        {
+          "isbn": "부자의언어",
+          "title": "부자의 언어",
+          "author": "존소포릭 지음, 이한이 옮김",
+          "pub": "윌북",
+          "millie": {
+            "t": 16,
+            "pid": "ad9a3ab7003a4407",
             "ship": "",
             "audio": false,
-            "p": 50
+            "p": 5
           },
-          "hkey": "독서트렌드리포트2026"
+          "hkey": "부자의언어"
+        },
+        {
+          "isbn": "눈물을마시는새1",
+          "title": "눈물을 마시는 새 1",
+          "author": "이영도",
+          "pub": "황금가지",
+          "millie": {
+            "t": 17,
+            "pid": "b1bc577bd4e34497",
+            "ship": "",
+            "audio": false,
+            "p": 23
+          },
+          "hkey": "눈물을마시는새1"
+        },
+        {
+          "isbn": "토마토컵라면",
+          "title": "토마토 컵라면",
+          "author": "차정은",
+          "pub": "부크크(Bookk)",
+          "millie": {
+            "t": 18,
+            "pid": "a53a4304f6e84e2b",
+            "ship": "",
+            "audio": false,
+            "p": 25
+          },
+          "hkey": "토마토컵라면"
+        },
+        {
+          "isbn": "사랑의기술__audio",
+          "title": "사랑의 기술",
+          "author": "에리히 프롬 지음 / 강주헌 옮김",
+          "pub": "문예출판사",
+          "millie": {
+            "t": 19,
+            "pid": "89ac2db745a2402d",
+            "ship": "",
+            "audio": true,
+            "p": 34
+          },
+          "hkey": "사랑의기술__audio"
         },
         {
           "isbn": "한국사이상현상연구원__audio",
@@ -1417,7 +1445,7 @@
           "author": "최인서",
           "pub": "다이브",
           "millie": {
-            "t": 18,
+            "t": 20,
             "pid": "8dd179f435e940cf",
             "ship": "",
             "audio": true,
@@ -1426,60 +1454,18 @@
           "hkey": "한국사이상현상연구원__audio"
         },
         {
-          "isbn": "원하는답을찾으신것같네요",
-          "title": "원하는 답을 찾으신 것 같네요",
-          "author": "정세음",
-          "pub": "반타",
-          "millie": {
-            "t": 19,
-            "pid": "caa925ebbdf048fd",
-            "ship": "",
-            "audio": false,
-            "p": 21
-          },
-          "hkey": "원하는답을찾으신것같네요"
-        },
-        {
-          "isbn": "한말씀만하소서",
-          "title": "한 말씀만 하소서",
-          "author": "박완서",
-          "pub": "세계사",
-          "millie": {
-            "t": 20,
-            "pid": "5e004df20daa4beb",
-            "ship": "",
-            "audio": false,
-            "p": 5
-          },
-          "hkey": "한말씀만하소서"
-        },
-        {
           "isbn": "같은여자끼리",
           "title": "같은 여자끼리",
           "author": "청예",
           "pub": "",
           "millie": {
-            "t": 21,
+            "t": 22,
             "pid": "30f18a1196304025",
             "ship": "",
             "audio": false,
-            "p": 20
+            "p": 21
           },
           "hkey": "같은여자끼리"
-        },
-        {
-          "isbn": "눈물을마시는새1",
-          "title": "눈물을 마시는 새 1",
-          "author": "이영도",
-          "pub": "",
-          "millie": {
-            "t": 23,
-            "pid": "b1bc577bd4e34497",
-            "ship": "",
-            "audio": false,
-            "p": 24
-          },
-          "hkey": "눈물을마시는새1"
         },
         {
           "isbn": "혼모노",
@@ -1487,83 +1473,41 @@
           "author": "성해나",
           "pub": "",
           "millie": {
-            "t": 24,
+            "t": 23,
             "pid": "ee335c0dbe4c4d92",
             "ship": "",
             "audio": false,
-            "p": 22
+            "p": 24
           },
           "hkey": "혼모노"
         },
         {
-          "isbn": "토마토컵라면",
-          "title": "토마토 컵라면",
-          "author": "차정은",
+          "isbn": "복수배틀버라이어티",
+          "title": "복수 배틀 버라이어티",
+          "author": "전은지",
+          "pub": "",
+          "millie": {
+            "t": 24,
+            "pid": "d3835c126a234a64",
+            "ship": "",
+            "audio": false,
+            "p": 9
+          },
+          "hkey": "복수배틀버라이어티"
+        },
+        {
+          "isbn": "크리스마스타일__audio",
+          "title": "크리스마스 타일",
+          "author": "김금희",
           "pub": "",
           "millie": {
             "t": 25,
-            "pid": "a53a4304f6e84e2b",
-            "ship": "",
-            "audio": false,
-            "p": 26
-          },
-          "hkey": "토마토컵라면"
-        },
-        {
-          "isbn": "반복의쓸모__audio",
-          "title": "반복의 쓸모",
-          "author": "억만장자 메신저",
-          "pub": "",
-          "millie": {
-            "t": 26,
-            "pid": "4c5f080c12fe49f3",
+            "pid": "1290663c17d742ba",
             "ship": "",
             "audio": true,
-            "p": 23
+            "p": 37
           },
-          "hkey": "반복의쓸모__audio"
-        },
-        {
-          "isbn": "동전게임",
-          "title": "동전 게임",
-          "author": "김동식",
-          "pub": "",
-          "millie": {
-            "t": 27,
-            "pid": "3082b85880de48e3",
-            "ship": "",
-            "audio": false,
-            "p": 13
-          },
-          "hkey": "동전게임"
-        },
-        {
-          "isbn": "노자도덕경__audio",
-          "title": "노자 도덕경",
-          "author": "이용주",
-          "pub": "",
-          "millie": {
-            "t": 29,
-            "pid": "d809e0dd8b974f24",
-            "ship": "",
-            "audio": true,
-            "p": 30
-          },
-          "hkey": "노자도덕경__audio"
-        },
-        {
-          "isbn": "데미안",
-          "title": "데미안",
-          "author": "헤르만 헤세 지음 / 전영애 옮김",
-          "pub": "",
-          "millie": {
-            "t": 30,
-            "pid": "21b5262b146840fc",
-            "ship": "",
-            "audio": false,
-            "p": 32
-          },
-          "hkey": "데미안"
+          "hkey": "크리스마스타일__audio"
         },
         {
           "isbn": "쇼펜하우어인생수업한번뿐인삶이렇게살아라",
@@ -1571,41 +1515,111 @@
           "author": "쇼펜하우어",
           "pub": "",
           "millie": {
-            "t": 31,
+            "t": 26,
             "pid": "93569bb033714d3f",
             "ship": "",
             "audio": false,
-            "p": 36
+            "p": 31
           },
           "hkey": "쇼펜하우어인생수업한번뿐인삶이렇게살아라"
         },
         {
-          "isbn": "가면산장살인사건",
-          "title": "가면 산장 살인 사건",
-          "author": "히가시노 게이고 / 김난주",
+          "isbn": "7년의밤",
+          "title": "7년의 밤",
+          "author": "정유정",
+          "pub": "",
+          "millie": {
+            "t": 27,
+            "pid": "c43de3db9acb4635",
+            "ship": "",
+            "audio": false,
+            "p": null
+          },
+          "hkey": "7년의밤"
+        },
+        {
+          "isbn": "소크라테스처럼생각하는법",
+          "title": "소크라테스처럼 생각하는 법",
+          "author": "도널드 로버트슨 지음 / 이민철 옮김",
+          "pub": "",
+          "millie": {
+            "t": 28,
+            "pid": "54a8594d77de43db",
+            "ship": "",
+            "audio": false,
+            "p": null
+          },
+          "hkey": "소크라테스처럼생각하는법"
+        },
+        {
+          "isbn": "찌니주의보",
+          "title": "찌니주의보",
+          "author": "정지아",
+          "pub": "",
+          "millie": {
+            "t": 30,
+            "pid": "d90340986559453e",
+            "ship": "",
+            "audio": false,
+            "p": 46
+          },
+          "hkey": "찌니주의보"
+        },
+        {
+          "isbn": "낙하",
+          "title": "낙하",
+          "author": "이희영",
+          "pub": "",
+          "millie": {
+            "t": 31,
+            "pid": "b4246dff9d6c449a",
+            "ship": "",
+            "audio": false,
+            "p": 10
+          },
+          "hkey": "낙하"
+        },
+        {
+          "isbn": "반복의쓸모__audio",
+          "title": "반복의 쓸모",
+          "author": "억만장자 메신저",
+          "pub": "",
+          "millie": {
+            "t": 32,
+            "pid": "4c5f080c12fe49f3",
+            "ship": "",
+            "audio": true,
+            "p": 26
+          },
+          "hkey": "반복의쓸모__audio"
+        },
+        {
+          "isbn": "브로콜리지만사랑받고싶어두번째이야기__audio",
+          "title": "브로콜리지만 사랑받고 싶어: 두 번째 이야기",
+          "author": "달다름 지음 / 서영 그림",
           "pub": "",
           "millie": {
             "t": 33,
-            "pid": "e58fadd3365a4bf9",
+            "pid": "460e80065ea7408f",
             "ship": "",
-            "audio": false,
-            "p": 35
+            "audio": true,
+            "p": null
           },
-          "hkey": "가면산장살인사건"
+          "hkey": "브로콜리지만사랑받고싶어두번째이야기__audio"
         },
         {
-          "isbn": "사랑의기술__audio",
-          "title": "사랑의 기술",
-          "author": "에리히 프롬 지음 / 강주헌 옮김",
+          "isbn": "러브몬스터",
+          "title": "러브 몬스터",
+          "author": "이두온",
           "pub": "",
           "millie": {
             "t": 34,
-            "pid": "89ac2db745a2402d",
+            "pid": "b3340cb79e7b4565",
             "ship": "",
-            "audio": true,
-            "p": 27
+            "audio": false,
+            "p": null
           },
-          "hkey": "사랑의기술__audio"
+          "hkey": "러브몬스터"
         },
         {
           "isbn": "프로젝트헤일메리__audio",
@@ -1617,79 +1631,9 @@
             "pid": "15924be3ab024184",
             "ship": "",
             "audio": true,
-            "p": 34
+            "p": 36
           },
           "hkey": "프로젝트헤일메리__audio"
-        },
-        {
-          "isbn": "크리스마스타일__audio",
-          "title": "크리스마스 타일",
-          "author": "김금희",
-          "pub": "",
-          "millie": {
-            "t": 37,
-            "pid": "1290663c17d742ba",
-            "ship": "",
-            "audio": true,
-            "p": 45
-          },
-          "hkey": "크리스마스타일__audio"
-        },
-        {
-          "isbn": "카라마조프가의형제들1",
-          "title": "카라마조프가의 형제들 1",
-          "author": "표도르 도스토옙스키 지음 / 김연경 옮김",
-          "pub": "",
-          "millie": {
-            "t": 38,
-            "pid": "eef8da1824fe48cb",
-            "ship": "",
-            "audio": false,
-            "p": null
-          },
-          "hkey": "카라마조프가의형제들1"
-        },
-        {
-          "isbn": "눈물을마시는새1__audio",
-          "title": "눈물을 마시는 새 1",
-          "author": "이영도",
-          "pub": "",
-          "millie": {
-            "t": 39,
-            "pid": "ae789eb411374d32",
-            "ship": "",
-            "audio": true,
-            "p": 42
-          },
-          "hkey": "눈물을마시는새1__audio"
-        },
-        {
-          "isbn": "삼체1삼체문제",
-          "title": "삼체 1: 삼체문제",
-          "author": "류츠신 지음 / 이현아 옮김",
-          "pub": "",
-          "millie": {
-            "t": 40,
-            "pid": "019913fc264741b5",
-            "ship": "",
-            "audio": false,
-            "p": 41
-          },
-          "hkey": "삼체1삼체문제"
-        },
-        {
-          "isbn": "희망오디오요약판__audio",
-          "title": "희망 (오디오 요약판)",
-          "author": "양귀자",
-          "pub": "",
-          "millie": {
-            "t": 41,
-            "pid": "d4eee5ecef0c4a94",
-            "ship": "",
-            "audio": true,
-            "p": 38
-          },
-          "hkey": "희망오디오요약판__audio"
         },
         {
           "isbn": "홍학의자리",
@@ -1697,111 +1641,55 @@
           "author": "정해연",
           "pub": "",
           "millie": {
-            "t": 42,
+            "t": 37,
             "pid": "806508b09ed74322",
             "ship": "",
             "audio": false,
-            "p": 39
+            "p": 42
           },
           "hkey": "홍학의자리"
         },
         {
-          "isbn": "남겨진것들의기록__audio",
-          "title": "남겨진 것들의 기록",
-          "author": "김새별, 전애원",
+          "isbn": "삼체1삼체문제",
+          "title": "삼체 1: 삼체문제",
+          "author": "류츠신 지음 / 이현아 옮김",
           "pub": "",
           "millie": {
-            "t": 43,
-            "pid": "76a5b79baa7246a2",
-            "ship": "",
-            "audio": true,
-            "p": 31
-          },
-          "hkey": "남겨진것들의기록__audio"
-        },
-        {
-          "isbn": "종의기원",
-          "title": "종의 기원",
-          "author": "정유정",
-          "pub": "",
-          "millie": {
-            "t": 44,
-            "pid": "189f025f04e84c4b",
-            "ship": "",
-            "audio": false,
-            "p": 49
-          },
-          "hkey": "종의기원"
-        },
-        {
-          "isbn": "달콤한나의도시",
-          "title": "달콤한 나의 도시",
-          "author": "정이현",
-          "pub": "",
-          "millie": {
-            "t": 45,
-            "pid": "ca2f7b2fb1ca43d6",
-            "ship": "",
-            "audio": false,
-            "p": 11
-          },
-          "hkey": "달콤한나의도시"
-        },
-        {
-          "isbn": "찌니주의보",
-          "title": "찌니주의보",
-          "author": "정지아",
-          "pub": "",
-          "millie": {
-            "t": 46,
-            "pid": "d90340986559453e",
+            "t": 38,
+            "pid": "019913fc264741b5",
             "ship": "",
             "audio": false,
             "p": 40
           },
-          "hkey": "찌니주의보"
+          "hkey": "삼체1삼체문제"
         },
         {
-          "isbn": "약속하건대분명좋아질거예요__audio",
-          "title": "약속하건대, 분명 좋아질 거예요",
-          "author": "나태주",
+          "isbn": "가면산장살인사건",
+          "title": "가면 산장 살인 사건",
+          "author": "히가시노 게이고 / 김난주",
           "pub": "",
           "millie": {
-            "t": 47,
-            "pid": "0c8a6ee7e23e46c2",
+            "t": 39,
+            "pid": "e58fadd3365a4bf9",
             "ship": "",
-            "audio": true,
+            "audio": false,
             "p": 33
           },
-          "hkey": "약속하건대분명좋아질거예요__audio"
+          "hkey": "가면산장살인사건"
         },
         {
-          "isbn": "빵충사육준수사항__audio",
-          "title": "빵충 사육 준수 사항",
-          "author": "김혜영",
+          "isbn": "데미안",
+          "title": "데미안",
+          "author": "헤르만 헤세 지음 / 전영애 옮김",
           "pub": "",
           "millie": {
-            "t": 48,
-            "pid": "ed16c3ec59d747ce",
+            "t": 40,
+            "pid": "21b5262b146840fc",
             "ship": "",
-            "audio": true,
-            "p": 46
+            "audio": false,
+            "p": 30
           },
-          "hkey": "빵충사육준수사항__audio"
-        },
-        {
-          "isbn": "우리는가장밝은밤에헤어졌다__audio",
-          "title": "우리는 가장 밝은 밤에 헤어졌다",
-          "author": "표도르 도스토옙스키 지음 / 김희숙 옮김",
-          "pub": "",
-          "millie": {
-            "t": 49,
-            "pid": "7fb192cc8d124580",
-            "ship": "",
-            "audio": true,
-            "p": 17
-          },
-          "hkey": "우리는가장밝은밤에헤어졌다__audio"
+          "hkey": "데미안"
         },
         {
           "isbn": "나는당신이빈틈없이행복했으면좋겠습니다",
@@ -1809,13 +1697,111 @@
           "author": "이혁",
           "pub": "",
           "millie": {
-            "t": 50,
+            "t": 41,
             "pid": "6219b46d8eee4cec",
+            "ship": "",
+            "audio": false,
+            "p": 50
+          },
+          "hkey": "나는당신이빈틈없이행복했으면좋겠습니다"
+        },
+        {
+          "isbn": "습기",
+          "title": "습기",
+          "author": "마태",
+          "pub": "",
+          "millie": {
+            "t": 42,
+            "pid": "a938f05f3fa24f53",
             "ship": "",
             "audio": false,
             "p": null
           },
-          "hkey": "나는당신이빈틈없이행복했으면좋겠습니다"
+          "hkey": "습기"
+        },
+        {
+          "isbn": "기억의무늬",
+          "title": "기억의 무늬",
+          "author": "백희성",
+          "pub": "",
+          "millie": {
+            "t": 43,
+            "pid": "d00b1f6ca73a4544",
+            "ship": "",
+            "audio": false,
+            "p": null
+          },
+          "hkey": "기억의무늬"
+        },
+        {
+          "isbn": "동전게임",
+          "title": "동전 게임",
+          "author": "김동식",
+          "pub": "",
+          "millie": {
+            "t": 44,
+            "pid": "3082b85880de48e3",
+            "ship": "",
+            "audio": false,
+            "p": 27
+          },
+          "hkey": "동전게임"
+        },
+        {
+          "isbn": "동물농장",
+          "title": "동물농장",
+          "author": "조지오웰 지음 / 도정일 옮김",
+          "pub": "",
+          "millie": {
+            "t": 45,
+            "pid": "f8f1121ca9af4f98",
+            "ship": "",
+            "audio": false,
+            "p": null
+          },
+          "hkey": "동물농장"
+        },
+        {
+          "isbn": "눈물을마시는새1__audio",
+          "title": "눈물을 마시는 새 1",
+          "author": "이영도",
+          "pub": "",
+          "millie": {
+            "t": 47,
+            "pid": "ae789eb411374d32",
+            "ship": "",
+            "audio": true,
+            "p": 39
+          },
+          "hkey": "눈물을마시는새1__audio"
+        },
+        {
+          "isbn": "한말씀만하소서",
+          "title": "한 말씀만 하소서",
+          "author": "박완서",
+          "pub": "",
+          "millie": {
+            "t": 48,
+            "pid": "5e004df20daa4beb",
+            "ship": "",
+            "audio": false,
+            "p": 20
+          },
+          "hkey": "한말씀만하소서"
+        },
+        {
+          "isbn": "나목",
+          "title": "나목",
+          "author": "박완서",
+          "pub": "",
+          "millie": {
+            "t": 50,
+            "pid": "f9ab4cd535794d45",
+            "ship": "",
+            "audio": false,
+            "p": null
+          },
+          "hkey": "나목"
         }
       ]
     }

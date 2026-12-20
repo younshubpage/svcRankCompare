@@ -1,17 +1,7 @@
 {
-  "updated": "2026-12-19T11:24:25.144913+09:00",
-  "count": 95,
+  "updated": "2026-12-20T11:03:14.908024+09:00",
+  "count": 94,
   "books": [
-    {
-      "id": "fb22c19983a348cf",
-      "title": "오두막",
-      "author": "윌리엄 폴 영 지음 / 한은경 옮김",
-      "cover": "https://image.millie.co.kr/service/cover/180195000/a65a479b23ed4f5db9b9a9e0fde611b2.jpg",
-      "open_date": "2026-12-20",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
     {
       "id": "a184f5cfe5094c22",
       "title": "쓸 만한 어른",
@@ -123,6 +113,16 @@
       "is_comic": false
     },
     {
+      "id": "a38b7f3623fa4075",
+      "title": "이코노미스트 2027 세계대전망",
+      "author": "영국 이코노미스트",
+      "cover": "https://image.millie.co.kr/service/cover/180196766/2784e4b7a46d40e88b856fec61a00d92.jpg",
+      "open_date": "2027-01-02",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
       "id": "e8b8ba6db7be4eba",
       "title": "언젠가 이발관",
       "author": "이석원",
@@ -143,11 +143,11 @@
       "is_comic": false
     },
     {
-      "id": "a38b7f3623fa4075",
-      "title": "이코노미스트 2027 세계대전망",
-      "author": "영국 이코노미스트",
-      "cover": "https://image.millie.co.kr/service/cover/180196766/2784e4b7a46d40e88b856fec61a00d92.jpg",
-      "open_date": "2027-01-02",
+      "id": "bc75ecd0e2cd4a49",
+      "title": "삶이 단순해지는 365일",
+      "author": "베르너 티키 퀴스텐마허, 루트 드로스트-휘틀 지음 / 김지유 옮김",
+      "cover": "https://image.millie.co.kr/service/cover/180196099/c2a9ec3fe34644d5bbbb079041dbcedb.jpg",
+      "open_date": "2026-12-30",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -158,16 +158,6 @@
       "author": "앤 차녹 지음 / 김창규 옮김",
       "cover": "https://image.millie.co.kr/service/cover/180192372/ba21df0708124e1fb37aa45357b4d36a.jpg",
       "open_date": "2026-12-21",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "bc75ecd0e2cd4a49",
-      "title": "삶이 단순해지는 365일",
-      "author": "베르너 티키 퀴스텐마허, 루트 드로스트-휘틀 지음 / 김지유 옮김",
-      "cover": "https://image.millie.co.kr/service/cover/180196099/c2a9ec3fe34644d5bbbb079041dbcedb.jpg",
-      "open_date": "2026-12-30",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -213,6 +203,16 @@
       "is_comic": false
     },
     {
+      "id": "1abddb42f760447a",
+      "title": "다이노나이츠 1",
+      "author": "한상호 지음 / 홍경님 그림",
+      "cover": "https://image.millie.co.kr/service/cover/180195027/17f613aae0e541faa40d457d66251298.jpg",
+      "open_date": "2026-12-21",
+      "is_audiobook": false,
+      "is_series": true,
+      "is_comic": false
+    },
+    {
       "id": "dd388d5fd6104489",
       "title": "외계 생물의 잠",
       "author": "이유리, 신이인",
@@ -233,6 +233,16 @@
       "is_comic": false
     },
     {
+      "id": "cc41a2ce0af54a3a",
+      "title": "무죄 보장 구역",
+      "author": "정재민",
+      "cover": "https://image.millie.co.kr/service/cover/180197099/d4ec8871e3ee47f6b3a6269445b695a3.jpg",
+      "open_date": "2026-12-28",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
       "id": "afd5f0eca6b6468a",
       "title": "천사가 지구 옆을 스쳐 갈 때",
       "author": "김희선, 김승일",
@@ -243,41 +253,11 @@
       "is_comic": false
     },
     {
-      "id": "1abddb42f760447a",
-      "title": "다이노나이츠 1",
-      "author": "한상호 지음 / 홍경님 그림",
-      "cover": "https://image.millie.co.kr/service/cover/180195027/17f613aae0e541faa40d457d66251298.jpg",
-      "open_date": "2026-12-21",
-      "is_audiobook": false,
-      "is_series": true,
-      "is_comic": false
-    },
-    {
-      "id": "091a6fe9773e4e53",
-      "title": "뒷면",
-      "author": "이승우",
-      "cover": "https://image.millie.co.kr/service/cover/180196207/b8fee05477ac4da1915918352183b920.jpg",
-      "open_date": "2027-01-06",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
       "id": "05d59d37192a44dc",
       "title": "소심한 사자들에게 니체가",
       "author": "진은영",
       "cover": "https://image.millie.co.kr/service/cover/180196680/12dd58ba4099439d91fa61a00cb021e9.jpg",
       "open_date": "2027-01-06",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "6a57a9917b8744bd",
-      "title": "신나라 전파사",
-      "author": "윤준형, 윤민정",
-      "cover": "https://image.millie.co.kr/service/cover/180196673/6e795ba282664281ad9d27f863175dff.jpg",
-      "open_date": "2026-12-21",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -293,21 +273,41 @@
       "is_comic": false
     },
     {
-      "id": "e4e8501b9e874a26",
-      "title": "다음 계절엔 홋카이도",
-      "author": "윤설희",
-      "cover": "https://image.millie.co.kr/service/cover/180196628/10ad8836a5f74731b88b3028b42a81f9.jpg",
+      "id": "091a6fe9773e4e53",
+      "title": "뒷면",
+      "author": "이승우",
+      "cover": "https://image.millie.co.kr/service/cover/180196207/b8fee05477ac4da1915918352183b920.jpg",
+      "open_date": "2027-01-06",
+      "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "b1fd2b18d5394ce5",
+      "title": "북위 37도",
+      "author": "김유철",
+      "cover": "https://image.millie.co.kr/service/cover/180196568/33c5dcd5ce7a4a05aa18ba252aa3d47b.jpg",
+      "open_date": "2026-12-28",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "6a57a9917b8744bd",
+      "title": "신나라 전파사",
+      "author": "윤준형, 윤민정",
+      "cover": "https://image.millie.co.kr/service/cover/180196673/6e795ba282664281ad9d27f863175dff.jpg",
       "open_date": "2026-12-21",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
     },
     {
-      "id": "cc41a2ce0af54a3a",
-      "title": "무죄 보장 구역",
-      "author": "정재민",
-      "cover": "https://image.millie.co.kr/service/cover/180197099/d4ec8871e3ee47f6b3a6269445b695a3.jpg",
-      "open_date": "2026-12-28",
+      "id": "e4e8501b9e874a26",
+      "title": "다음 계절엔 홋카이도",
+      "author": "윤설희",
+      "cover": "https://image.millie.co.kr/service/cover/180196628/10ad8836a5f74731b88b3028b42a81f9.jpg",
+      "open_date": "2026-12-21",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -323,11 +323,11 @@
       "is_comic": false
     },
     {
-      "id": "b1fd2b18d5394ce5",
-      "title": "북위 37도",
-      "author": "김유철",
-      "cover": "https://image.millie.co.kr/service/cover/180196568/33c5dcd5ce7a4a05aa18ba252aa3d47b.jpg",
-      "open_date": "2026-12-28",
+      "id": "d74e8115d560449c",
+      "title": "해봐야 알 수 있는 내가 있다",
+      "author": "리니(기록친구리니)",
+      "cover": "https://image.millie.co.kr/service/cover/180197276/49d1598bf1b14ca5a7d14b953ad7a10c.jpg",
+      "open_date": "2026-12-21",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -343,6 +343,16 @@
       "is_comic": false
     },
     {
+      "id": "81d747add6524ec8",
+      "title": "트레이딩의 정석, 영웅문 실전비기",
+      "author": "키움증권 채널K 지음 / 포모 감수",
+      "cover": "https://image.millie.co.kr/service/cover/180196529/fcc94c3a1d0942dc920edeb5042be768.jpg",
+      "open_date": "2026-12-21",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
       "id": "dea47e47e4d64448",
       "title": "천재들의 무기",
       "author": "안재준",
@@ -353,11 +363,21 @@
       "is_comic": false
     },
     {
-      "id": "81d747add6524ec8",
-      "title": "트레이딩의 정석, 영웅문 실전비기",
-      "author": "키움증권 채널K 지음 / 포모 감수",
-      "cover": "https://image.millie.co.kr/service/cover/180196529/fcc94c3a1d0942dc920edeb5042be768.jpg",
-      "open_date": "2026-12-21",
+      "id": "d8a1c0ced5254af1",
+      "title": "1일 1페이지 니체의 문장 365",
+      "author": "장재형",
+      "cover": "https://image.millie.co.kr/service/cover/180196754/247a28c1964e4eddb6af38a0c86657c9.jpg",
+      "open_date": "2026-12-31",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "9836d90f2bee4583",
+      "title": "인간의 탄생",
+      "author": "마시모 폴리도로 지음 / 최보민 옮김",
+      "cover": "https://image.millie.co.kr/service/cover/180196895/9075dfca35464a57b64294a725554e11.jpg",
+      "open_date": "2026-12-31",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -373,11 +393,101 @@
       "is_comic": false
     },
     {
-      "id": "d8a1c0ced5254af1",
-      "title": "1일 1페이지 니체의 문장 365",
-      "author": "장재형",
-      "cover": "https://image.millie.co.kr/service/cover/180196754/247a28c1964e4eddb6af38a0c86657c9.jpg",
-      "open_date": "2026-12-31",
+      "id": "de12b08fc5b94874",
+      "title": "주식 코인 세금의 모든 것",
+      "author": "이인하",
+      "cover": "https://image.millie.co.kr/service/cover/180196763/9ca2bec3b0fe41628260284f459b4694.jpg",
+      "open_date": "2026-12-21",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "065ffa77d61649a2",
+      "title": "AI는 어떻게 생각하는가",
+      "author": "박상민",
+      "cover": "https://image.millie.co.kr/service/cover/180196862/cb43973468814fb89782f3b7cc8d9e7c.jpg",
+      "open_date": "2026-12-21",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "c6065b7051a34b0d",
+      "title": "부의 대전환",
+      "author": "신환종",
+      "cover": "https://image.millie.co.kr/service/cover/180196602/fb044bfe68da4de7b313ad5d98fbc267.jpg",
+      "open_date": "2027-01-01",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "67eac77e6ace4aad",
+      "title": "밀리언 달러 커리어",
+      "author": "도널드 밀러 지음 / 이민희 옮김",
+      "cover": "https://image.millie.co.kr/service/cover/180195924/0850928aac8b46d9a0474e8b49bbb06f.jpg",
+      "open_date": "2026-12-28",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "bc70206a02444725",
+      "title": "매경이코노미 2390호",
+      "author": "매경이코노미 편집부",
+      "cover": "https://image.millie.co.kr/service/cover/180197594/9f28dced5fbf498d81981cad35c8fce3.jpg",
+      "open_date": "2026-12-22",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "af6ba105195f4cce",
+      "title": "역사 이야기꾼들: 인물편",
+      "author": "JTBC 〈강연배틀쇼 사(史)기꾼들〉 제작진",
+      "cover": "https://image.millie.co.kr/service/cover/180197275/6ff80b0b5b41459ba0e41ee97c0ed80b.jpg",
+      "open_date": "2026-12-29",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "e3590a9a425c4141",
+      "title": "대한민국 부의 감각",
+      "author": "터보832",
+      "cover": "https://image.millie.co.kr/service/cover/180196172/4b860d455d164a54bee782daa928d2ce.jpg",
+      "open_date": "2027-01-01",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "7775e795e159422c",
+      "title": "원시인 수면법",
+      "author": "메레인 판더라르 지음 / 고현석 옮김",
+      "cover": "https://image.millie.co.kr/service/cover/180196855/599e9bb0a3a248b9a6cb5665c50ad28f.jpg",
+      "open_date": "2026-12-21",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "aa79eda78d8c40f0",
+      "title": "어쩌다 리더가 된 당신에게",
+      "author": "최재천",
+      "cover": "https://image.millie.co.kr/service/cover/180196580/1314592a4cf846618418e02a2907e944.jpg",
+      "open_date": "2026-12-21",
+      "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "00514ee02403484b",
+      "title": "희 희 희",
+      "author": "오지영",
+      "cover": "https://image.millie.co.kr/service/cover/180196546/ff51eb0e141d4abb857c22a79e409bb4.jpg",
+      "open_date": "2026-12-21",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -393,26 +503,6 @@
       "is_comic": false
     },
     {
-      "id": "9836d90f2bee4583",
-      "title": "인간의 탄생",
-      "author": "마시모 폴리도로 지음 / 최보민 옮김",
-      "cover": "https://image.millie.co.kr/service/cover/180196895/9075dfca35464a57b64294a725554e11.jpg",
-      "open_date": "2026-12-31",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "d74e8115d560449c",
-      "title": "해봐야 알 수 있는 내가 있다",
-      "author": "리니(기록친구리니)",
-      "cover": "https://image.millie.co.kr/service/cover/180197276/49d1598bf1b14ca5a7d14b953ad7a10c.jpg",
-      "open_date": "2026-12-21",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
       "id": "fd45cdedc77d44dd",
       "title": "8호 땅과 집, 그리고 규제 이야기 [하루 10분, 경제로 세상 듣기 시즌2]",
       "author": "재정경제부",
@@ -423,40 +513,30 @@
       "is_comic": false
     },
     {
+      "id": "7a13c69bd7c845d3",
+      "title": "지도 위 삼국유사",
+      "author": "표정옥, 일연",
+      "cover": "https://image.millie.co.kr/service/cover/180196004/446ed8bc25c644c0a6eddb7a4eda940d.jpg",
+      "open_date": "2026-12-21",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "b12c0c2e8c38416b",
+      "title": "지도 위 국보 이야기",
+      "author": "표정옥",
+      "cover": "https://image.millie.co.kr/service/cover/180196003/ee3f16700cc14b4388a1263b720c95b7.jpg",
+      "open_date": "2026-12-21",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
       "id": "f0828e276cf34626",
       "title": "논리의 숲",
       "author": "이은경",
       "cover": "https://image.millie.co.kr/service/cover/180196177/7dbe969234a24050b978f82bde5d27da.jpg",
-      "open_date": "2026-12-21",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "b0d9ddfd4378431c",
-      "title": "10대를 위한 방구석 1열 인문학 수업",
-      "author": "기라성",
-      "cover": "https://image.millie.co.kr/service/cover/180196542/c5b0972d9a43435ab9fefd8c0d8cca33.jpg",
-      "open_date": "2026-12-21",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "00514ee02403484b",
-      "title": "희 희 희",
-      "author": "오지영",
-      "cover": "https://image.millie.co.kr/service/cover/180196546/ff51eb0e141d4abb857c22a79e409bb4.jpg",
-      "open_date": "2026-12-21",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "c8b50de805994dfb",
-      "title": "구원이 찾아오면",
-      "author": "강은지",
-      "cover": "https://image.millie.co.kr/service/cover/180195999/443bc3da7a9e4de79a7f9f7f339dfbb2.jpg",
       "open_date": "2026-12-21",
       "is_audiobook": false,
       "is_series": false,
@@ -483,60 +563,10 @@
       "is_comic": false
     },
     {
-      "id": "af6ba105195f4cce",
-      "title": "역사 이야기꾼들: 인물편",
-      "author": "JTBC 〈강연배틀쇼 사(史)기꾼들〉 제작진",
-      "cover": "https://image.millie.co.kr/service/cover/180197275/6ff80b0b5b41459ba0e41ee97c0ed80b.jpg",
-      "open_date": "2026-12-29",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "065ffa77d61649a2",
-      "title": "AI는 어떻게 생각하는가",
-      "author": "박상민",
-      "cover": "https://image.millie.co.kr/service/cover/180196862/cb43973468814fb89782f3b7cc8d9e7c.jpg",
-      "open_date": "2026-12-21",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "aa79eda78d8c40f0",
-      "title": "어쩌다 리더가 된 당신에게",
-      "author": "최재천",
-      "cover": "https://image.millie.co.kr/service/cover/180196580/1314592a4cf846618418e02a2907e944.jpg",
-      "open_date": "2026-12-21",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "c6065b7051a34b0d",
-      "title": "부의 대전환",
-      "author": "신환종",
-      "cover": "https://image.millie.co.kr/service/cover/180196602/fb044bfe68da4de7b313ad5d98fbc267.jpg",
-      "open_date": "2027-01-01",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "de12b08fc5b94874",
-      "title": "주식 코인 세금의 모든 것",
-      "author": "이인하",
-      "cover": "https://image.millie.co.kr/service/cover/180196763/9ca2bec3b0fe41628260284f459b4694.jpg",
-      "open_date": "2026-12-21",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "b12c0c2e8c38416b",
-      "title": "지도 위 국보 이야기",
-      "author": "표정옥",
-      "cover": "https://image.millie.co.kr/service/cover/180196003/ee3f16700cc14b4388a1263b720c95b7.jpg",
+      "id": "b0d9ddfd4378431c",
+      "title": "10대를 위한 방구석 1열 인문학 수업",
+      "author": "기라성",
+      "cover": "https://image.millie.co.kr/service/cover/180196542/c5b0972d9a43435ab9fefd8c0d8cca33.jpg",
       "open_date": "2026-12-21",
       "is_audiobook": false,
       "is_series": false,
@@ -553,50 +583,20 @@
       "is_comic": false
     },
     {
-      "id": "7a13c69bd7c845d3",
-      "title": "지도 위 삼국유사",
-      "author": "표정옥, 일연",
-      "cover": "https://image.millie.co.kr/service/cover/180196004/446ed8bc25c644c0a6eddb7a4eda940d.jpg",
+      "id": "c8b50de805994dfb",
+      "title": "구원이 찾아오면",
+      "author": "강은지",
+      "cover": "https://image.millie.co.kr/service/cover/180195999/443bc3da7a9e4de79a7f9f7f339dfbb2.jpg",
       "open_date": "2026-12-21",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
     },
     {
-      "id": "c66fdb9ca4d042f6",
-      "title": "한글",
-      "author": "영케이, 김이나, 배시은, 안대회, 임혜은, 김재은, 최수근, 김은지, 최경봉, 김이향",
-      "cover": "https://image.millie.co.kr/service/cover/180196867/bb8be261ee7241cb87905c1964836dac.jpg",
-      "open_date": "2027-01-04",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "de72f0e958974a4e",
-      "title": "알록달록 쌍둥이 2: 알록이는 용돈이 필요해!",
-      "author": "소휘 지음 / 이주희 그림",
-      "cover": "https://image.millie.co.kr/service/cover/180195918/64b37ab83eec4b49b4a4ea14058b9bc2.jpg",
-      "open_date": "2026-12-21",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "ac930f1317a94ed6",
-      "title": "알록달록 쌍둥이 1: 달록이의 충치를 숨겨라!",
-      "author": "소휘 지음 / 이주희 그림",
-      "cover": "https://image.millie.co.kr/service/cover/180195917/fe75d9d037db4e859b0ac28c0ba2e786.jpg",
-      "open_date": "2026-12-21",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "310da504871d45f5",
-      "title": "오늘부터 초등 독해왕: 영어편",
-      "author": "김효민",
-      "cover": "https://image.millie.co.kr/service/cover/180195130/939b51ac2add40a8a8648d5f6defdb8d.jpg",
+      "id": "66178a56298544e7",
+      "title": "AI 시대, 창업국가 어떻게 만들어지는가",
+      "author": "김영록 지음 / 김선우 감수",
+      "cover": "https://image.millie.co.kr/service/cover/180197053/2307ad7e302d48e7b59a2b45c3308d29.jpg",
       "open_date": "2026-12-21",
       "is_audiobook": false,
       "is_series": false,
