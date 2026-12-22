@@ -61,8 +61,9 @@ RANK_BASELINE_JSON = os.path.join(BASE_DIR, "rank_baseline.json")
 
 STORES = ["kyobo_unlimited", "kyobo_premium", "millie", "yes24_crema"]
 STORE_URLS = {
-    "kyobo_unlimited": "https://sam.kyobobook.co.kr/bestseller/unlimited",
-    "kyobo_premium": "https://sam.kyobobook.co.kr/bestseller/premium",
+    # period=day : 일간 집계로 바로 열린다 (기본 주소는 일간이 아닐 수 있음)
+    "kyobo_unlimited": "https://sam.kyobobook.co.kr/bestseller/unlimited?period=day&type=grid",
+    "kyobo_premium": "https://sam.kyobobook.co.kr/bestseller/premium?period=day&type=grid",
     "millie": "https://apis.millie.co.kr/public/rank/millie/",
     "yes24_crema": "https://cremaclub.yes24.com/Bookclub/GetBookclubSumGoodsList",
 }
@@ -164,7 +165,11 @@ def select_daily_tab(page):
             loc = page.get_by_text("일간", exact=True)
         if loc.count() > 0:
             loc.first.click(timeout=5000)
-            page.wait_for_load_state("networkidle", timeout=15000)
+            try:
+                page.wait_for_load_state("networkidle", timeout=8000)
+            except Exception:
+                pass
+            page.wait_for_timeout(1500)
             print("[INFO] 집계 기준 '일간' 선택")
         else:
             print("[INFO] '일간' 버튼을 찾지 못해 기본 집계 기준 그대로 사용", file=sys.stderr)
@@ -176,6 +181,16 @@ def parse_kyobo_card(card, fallback_rank):
     """카드의 텍스트 줄에서 순위/저자/출판사를 뽑는다."""
     title = card.get("title") or ""
     lines = card.get("lines") or []
+    if not title:
+        for ln in lines:
+            if ln in ("미리보기", "상세보기"):
+                continue
+            if re.fullmatch(r"(?:sam\s*Best\s*)?\d{1,3}", ln, re.IGNORECASE):
+                continue
+            if re.fullmatch(r"sam\s*Best", ln, re.IGNORECASE):
+                continue
+            title = ln
+            break
 
     rank = None
     for ln in lines:
@@ -209,10 +224,15 @@ def parse_kyobo_card(card, fallback_rank):
 
 def scrape_kyobo_bestseller(page, url):
     """교보문고 SAM 무제한/프리미엄 일간 베스트 (새 주소: /bestseller/*)."""
-    page.goto(url, wait_until="networkidle", timeout=60000)
-    page.wait_for_selector('a[href*="ebook-product.kyobobook.co.kr/sam/E"]', timeout=20000)
-    select_daily_tab(page)
-    page.wait_for_selector('a[href*="ebook-product.kyobobook.co.kr/sam/E"]', timeout=20000)
+    # networkidle은 광고/추적 요청 때문에 끝내 오지 않는 경우가 있어
+    # (GitHub 러너에서 60초 타임아웃이 반복됨) domcontentloaded 후 책 링크가
+    # 나타나길 기다리는 방식으로 바꿨다.
+    page.goto(url, wait_until="domcontentloaded", timeout=30000)
+    page.wait_for_selector('a[href*="ebook-product.kyobobook.co.kr/sam/E"]', timeout=30000)
+    if "period=day" not in url:
+        # 주소에 일간 지정이 없을 때만 버튼을 눌러 맞춘다 (누르면 목록이 다시 그려져 읽기가 꼬일 수 있음)
+        select_daily_tab(page)
+        page.wait_for_selector('a[href*="ebook-product.kyobobook.co.kr/sam/E"]', timeout=30000)
     cards = page.evaluate(KYOBO_EXTRACT_JS)
     results = []
     for idx, card in enumerate(cards, start=1):
@@ -220,6 +240,15 @@ def scrape_kyobo_bestseller(page, url):
         if item["title"]:
             results.append(item)
     results.sort(key=lambda x: x["t"])
+    print(f"[DEBUG] {url}: 책 링크 카드 {len(cards)}개 → 유효 {len(results)}건")
+    if not results:
+        try:
+            body = (page.inner_text("body") or "")[:300].replace("\n", " | ")
+            print(f"[DEBUG] 페이지 제목={page.title()!r} 본문 앞부분={body!r}", file=sys.stderr)
+            if cards:
+                print(f"[DEBUG] 첫 카드 샘플={cards[0]!r}"[:600], file=sys.stderr)
+        except Exception:
+            pass
     return results
 
 
@@ -229,8 +258,8 @@ def scrape_kyobo_sam(page, url):
     베스트 페이지(ebook.kyobobook.co.kr)와 동일한 #prdList / div.prodDt
     컴포넌트를 재사용하고 있어 같은 셀렉터로 수집한다.
     """
-    page.goto(url, wait_until="networkidle", timeout=60000)
-    page.wait_for_selector("div#prdList div.prodDt", timeout=20000)
+    page.goto(url, wait_until="domcontentloaded", timeout=30000)
+    page.wait_for_selector("div#prdList div.prodDt", timeout=30000)
     items = page.query_selector_all("div#prdList > div.prodDt")
     results = []
     for li in items:
@@ -639,7 +668,7 @@ def main():
         for store in ("kyobo_unlimited", "kyobo_premium"):
             try:
                 scraped[store] = with_retry(
-                    lambda store=store: scrape_kyobo(page, store), label=store
+                    lambda store=store: scrape_kyobo(page, store), retries=0, label=store
                 )
                 print(f"[OK] {store}: {len(scraped[store])}건 수집")
             except Exception as e:
