@@ -4,8 +4,8 @@
 긁어와서 data.json / history.json / upcoming.json 을 만드는 스크립트.
 
 대상:
-    - 교보문고 SAM 무제한 베스트 (sam.kyobobook.co.kr, 브라우저 렌더링 필요)
-    - 교보문고 SAM 프리미엄 베스트 (sam.kyobobook.co.kr, 브라우저 렌더링 필요)
+    - 교보문고 SAM 무제한 베스트 (sam.kyobobook.co.kr/bestseller/unlimited, 브라우저 렌더링 필요)
+    - 교보문고 SAM 프리미엄 베스트 (sam.kyobobook.co.kr/bestseller/premium, 브라우저 렌더링 필요)
     - 밀리의서재 일간 랭킹 (apis.millie.co.kr 공개 API. 데이터센터 IP의 일반
       HTTP 요청은 403으로 막혀서 브라우저 탭 안에서 fetch()로 호출해야 함)
     - 예스24 크레마클럽 인기 (cremaclub.yes24.com 공개 API, requests만으로 수집 가능)
@@ -29,6 +29,8 @@
 
 ※ 사이트 구조가 바뀌면 아래 SELECTORS / API 부분만 고치면 됩니다.
    (2026-08-18에 실제 응답을 확인해서 작성됨)
+※ 교보 SAM은 2026-12 에 /bestseller/premium, /bestseller/unlimited 주소로 변경.
+   새 주소 수집이 실패하면 예전 주소(LEGACY_KYOBO_URLS)로 자동 폴백한다.
 """
 import json
 import os
@@ -59,14 +61,20 @@ RANK_BASELINE_JSON = os.path.join(BASE_DIR, "rank_baseline.json")
 
 STORES = ["kyobo_unlimited", "kyobo_premium", "millie", "yes24_crema"]
 STORE_URLS = {
-    "kyobo_unlimited": "https://sam.kyobobook.co.kr/dig/sam/landing/best",
-    "kyobo_premium": "https://sam.kyobobook.co.kr/dig/sam/landing/best?pageDvsn=premium",
+    "kyobo_unlimited": "https://sam.kyobobook.co.kr/bestseller/unlimited",
+    "kyobo_premium": "https://sam.kyobobook.co.kr/bestseller/premium",
     "millie": "https://apis.millie.co.kr/public/rank/millie/",
     "yes24_crema": "https://cremaclub.yes24.com/Bookclub/GetBookclubSumGoodsList",
+}
+# 새 주소 수집이 실패했을 때만 쓰는 예전 주소 (기존 셀렉터 방식)
+LEGACY_KYOBO_URLS = {
+    "kyobo_unlimited": "https://sam.kyobobook.co.kr/dig/sam/landing/best",
+    "kyobo_premium": "https://sam.kyobobook.co.kr/dig/sam/landing/best?pageDvsn=premium",
 }
 RANK_LIMIT = 50
 HISTORY_MAX_DAYS = 90
 PUB_LOOKUP_LIMIT = 20  # 화면/엑셀에 실제로 노출되는 개수(TOP 20)만큼만 출판사를 조회
+KYOBO_MIN_ITEMS = 10   # 새 주소에서 이보다 적게 읽히면 실패로 보고 예전 주소로 폴백
 
 UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -105,8 +113,118 @@ def first_publisher(name: str) -> str:
 
 
 # ---------- 서비스별 크롤링 함수 ----------
+# 새 SAM 베스트 페이지(/bestseller/premium, /bestseller/unlimited)는 CSS 클래스명에
+# 기대지 않고, 책 상세 링크(…/sam/E000…)와 카드 안의 텍스트 줄만으로 읽는다.
+# (카드 하나 = 책 상세 링크를 정확히 하나의 상품 ID로 가진 가장 작은 상위 요소)
+KYOBO_EXTRACT_JS = """
+() => {
+  const sel = 'a[href*="ebook-product.kyobobook.co.kr/sam/E"]';
+  const pidOf = (a) => {
+    const m = (a.getAttribute('href') || '').match(/\\/sam\\/(E\\d+)/);
+    return m ? m[1] : '';
+  };
+  const out = [];
+  const seen = new Set();
+  for (const a of document.querySelectorAll(sel)) {
+    const pid = pidOf(a);
+    if (!pid || seen.has(pid)) continue;
+    seen.add(pid);
+    // 이 상품 하나만 담고 있는 가장 큰 상위 요소를 카드로 본다
+    let card = a;
+    while (card.parentElement) {
+      const parent = card.parentElement;
+      const pids = new Set(Array.from(parent.querySelectorAll(sel)).map(pidOf));
+      if (pids.size > 1) break;
+      card = parent;
+    }
+    const links = Array.from(card.querySelectorAll(sel))
+      .filter((x) => pidOf(x) === pid)
+      .map((x) => (x.innerText || '').trim())
+      .filter((t) => t && t !== '상세보기' && t !== '미리보기');
+    out.push({
+      pid: pid,
+      title: links.length ? links[0] : '',
+      lines: (card.innerText || '')
+        .split('\\n')
+        .map((s) => s.trim())
+        .filter(Boolean),
+    });
+  }
+  return out;
+}
+"""
+
+
+def select_daily_tab(page):
+    """집계 기준이 일간이 아닐 수 있어 '일간'을 한 번 눌러 맞춘다.
+    이미 일간이면 같은 결과가 다시 뜰 뿐이고, 버튼을 못 찾으면 그냥 넘어간다."""
+    try:
+        loc = page.get_by_role("button", name="일간", exact=True)
+        if loc.count() == 0:
+            loc = page.get_by_text("일간", exact=True)
+        if loc.count() > 0:
+            loc.first.click(timeout=5000)
+            page.wait_for_load_state("networkidle", timeout=15000)
+            print("[INFO] 집계 기준 '일간' 선택")
+        else:
+            print("[INFO] '일간' 버튼을 찾지 못해 기본 집계 기준 그대로 사용", file=sys.stderr)
+    except Exception as e:
+        print(f"[WARN] 일간 선택 실패(기본 집계 기준 사용): {e}", file=sys.stderr)
+
+
+def parse_kyobo_card(card, fallback_rank):
+    """카드의 텍스트 줄에서 순위/저자/출판사를 뽑는다."""
+    title = card.get("title") or ""
+    lines = card.get("lines") or []
+
+    rank = None
+    for ln in lines:
+        m = re.fullmatch(r"(?:sam\s*Best\s*)?(\d{1,3})", ln, re.IGNORECASE)
+        if m:
+            rank = int(m.group(1))
+            break
+    if rank is None:
+        rank = fallback_rank
+
+    # 제목이 마지막으로 나온 줄 다음에 오는 "저자 · 출판사" 줄을 쓴다
+    start = 0
+    for i, ln in enumerate(lines):
+        if ln == title:
+            start = i + 1
+    author, pub = "", ""
+    for ln in lines[start:]:
+        if " · " in ln:
+            left, _, right = ln.rpartition(" · ")
+            author, pub = left.strip(), first_publisher(right)
+            break
+    return {
+        "t": rank,
+        "title": title,
+        "author": author,
+        "pub": pub,
+        "pid": card.get("pid", ""),
+        "ship": "",
+    }
+
+
+def scrape_kyobo_bestseller(page, url):
+    """교보문고 SAM 무제한/프리미엄 일간 베스트 (새 주소: /bestseller/*)."""
+    page.goto(url, wait_until="networkidle", timeout=60000)
+    page.wait_for_selector('a[href*="ebook-product.kyobobook.co.kr/sam/E"]', timeout=20000)
+    select_daily_tab(page)
+    page.wait_for_selector('a[href*="ebook-product.kyobobook.co.kr/sam/E"]', timeout=20000)
+    cards = page.evaluate(KYOBO_EXTRACT_JS)
+    results = []
+    for idx, card in enumerate(cards, start=1):
+        item = parse_kyobo_card(card, idx)
+        if item["title"]:
+            results.append(item)
+    results.sort(key=lambda x: x["t"])
+    return results
+
+
 def scrape_kyobo_sam(page, url):
-    """교보문고 SAM (무제한/프리미엄) 일간 베스트.
+    """[폴백용] 예전 주소(/dig/sam/landing/best)의 일간 베스트.
     sam.kyobobook.co.kr는 클라이언트 렌더링 페이지이며, 기존 교보문고 eBook
     베스트 페이지(ebook.kyobobook.co.kr)와 동일한 #prdList / div.prodDt
     컴포넌트를 재사용하고 있어 같은 셀렉터로 수집한다.
@@ -138,6 +256,18 @@ def scrape_kyobo_sam(page, url):
             {"t": rank, "title": title, "author": author, "pub": pub, "pid": pid, "ship": ""}
         )
     return results
+
+
+def scrape_kyobo(page, store):
+    """새 주소로 수집하고, 실패하거나 너무 적게 읽히면 예전 주소로 폴백한다."""
+    try:
+        items = scrape_kyobo_bestseller(page, STORE_URLS[store])
+        if len(items) < KYOBO_MIN_ITEMS:
+            raise RuntimeError(f"새 주소에서 {len(items)}건만 읽힘")
+        return items
+    except Exception as e:
+        print(f"[FALLBACK] {store}: 새 주소 수집 실패({e}) → 예전 주소 사용", file=sys.stderr)
+        return scrape_kyobo_sam(page, LEGACY_KYOBO_URLS[store])
 
 
 def fetch_json_via_browser(page, url, params=None):
@@ -509,7 +639,7 @@ def main():
         for store in ("kyobo_unlimited", "kyobo_premium"):
             try:
                 scraped[store] = with_retry(
-                    lambda store=store: scrape_kyobo_sam(page, STORE_URLS[store]), label=store
+                    lambda store=store: scrape_kyobo(page, store), label=store
                 )
                 print(f"[OK] {store}: {len(scraped[store])}건 수집")
             except Exception as e:
