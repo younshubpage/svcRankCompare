@@ -178,19 +178,15 @@ def select_daily_tab(page):
 
 
 def parse_kyobo_card(card, fallback_rank):
-    """카드의 텍스트 줄에서 순위/저자/출판사를 뽑는다."""
-    title = card.get("title") or ""
+    """카드의 텍스트 줄에서 순위/제목/저자/출판사를 뽑는다.
+
+    화면에 보이는 줄 순서는 대략
+        (미리보기) / 순위 / eBook / 신간·프리미엄·무제한 뱃지 / 제목 / 저자 · 출판사 / 별점·리뷰
+    이다. 제목 링크의 글자는 화면에 안 보이는 요소(숨김 처리)일 수 있어서 비어
+    올 때가 있으므로, 그럴 땐 "저자 · 출판사" 줄의 바로 윗줄을 제목으로 쓴다.
+    """
+    title = (card.get("title") or "").strip()
     lines = card.get("lines") or []
-    if not title:
-        for ln in lines:
-            if ln in ("미리보기", "상세보기"):
-                continue
-            if re.fullmatch(r"(?:sam\s*Best\s*)?\d{1,3}", ln, re.IGNORECASE):
-                continue
-            if re.fullmatch(r"sam\s*Best", ln, re.IGNORECASE):
-                continue
-            title = ln
-            break
 
     rank = None
     for ln in lines:
@@ -201,17 +197,25 @@ def parse_kyobo_card(card, fallback_rank):
     if rank is None:
         rank = fallback_rank
 
-    # 제목이 마지막으로 나온 줄 다음에 오는 "저자 · 출판사" 줄을 쓴다
+    # "저자 · 출판사" 줄 찾기: 제목이 알려져 있으면 그 이후 줄에서, 아니면 처음부터
     start = 0
-    for i, ln in enumerate(lines):
-        if ln == title:
-            start = i + 1
-    author, pub = "", ""
-    for ln in lines[start:]:
-        if " · " in ln:
-            left, _, right = ln.rpartition(" · ")
-            author, pub = left.strip(), first_publisher(right)
+    if title:
+        for i, ln in enumerate(lines):
+            if ln == title:
+                start = i + 1
+    info_idx = None
+    for i in range(start, len(lines)):
+        if " · " in lines[i]:
+            info_idx = i
             break
+
+    author, pub = "", ""
+    if info_idx is not None:
+        left, _, right = lines[info_idx].rpartition(" · ")
+        author, pub = left.strip(), first_publisher(right)
+        if not title and info_idx > 0:
+            title = lines[info_idx - 1].strip()
+
     return {
         "t": rank,
         "title": title,
@@ -241,6 +245,14 @@ def scrape_kyobo_bestseller(page, url):
             results.append(item)
     results.sort(key=lambda x: x["t"])
     print(f"[DEBUG] {url}: 책 링크 카드 {len(cards)}개 → 유효 {len(results)}건")
+    if results:
+        print(f"[DEBUG] 첫 항목={results[0]!r} / 마지막 항목={results[-1]!r}")
+        titles = [r["title"] for r in results]
+        label_words = {"eBook", "미리보기", "상세보기", "sam Best"}
+        if any(t in label_words for t in titles) or len(set(titles)) < len(titles) * 0.9:
+            raise RuntimeError(
+                f"제목을 제대로 읽지 못함(서로 다른 제목 {len(set(titles))}/{len(titles)}, 예: {titles[:3]})"
+            )
     if not results:
         try:
             body = (page.inner_text("body") or "")[:300].replace("\n", " | ")
