@@ -24,7 +24,7 @@
             "p": 1
           },
           "kyobo_unlimited": {
-            "t": 5,
+            "t": 6,
             "pid": "E000013902603",
             "ship": "",
             "audio": false,
@@ -584,7 +584,7 @@
             "p": 38
           },
           "kyobo_unlimited": {
-            "t": 15,
+            "t": 14,
             "pid": "E000013881760",
             "ship": "",
             "audio": false,
@@ -654,7 +654,7 @@
             "p": 34
           },
           "kyobo_unlimited": {
-            "t": 9,
+            "t": 5,
             "pid": "E000013264345",
             "ship": "",
             "audio": false,
@@ -801,7 +801,7 @@
             "p": null
           },
           "kyobo_unlimited": {
-            "t": 11,
+            "t": 8,
             "pid": "E000011684211",
             "ship": "",
             "audio": false,
@@ -885,7 +885,7 @@
           "author": "구보타 마사유키 지음",
           "pub": "북웨이브",
           "kyobo_unlimited": {
-            "t": 6,
+            "t": 7,
             "pid": "E000013972627",
             "ship": "",
             "audio": false,
@@ -906,7 +906,7 @@
           "author": "오힘찬 지음",
           "pub": "골든래빗(주)",
           "kyobo_unlimited": {
-            "t": 7,
+            "t": 9,
             "pid": "E000012629852",
             "ship": "",
             "audio": false,
@@ -915,12 +915,33 @@
           "hkey": "이게되네제미나이완전미친활용법81제"
         },
         {
+          "isbn": "삶을견디는기쁨",
+          "title": "삶을 견디는 기쁨",
+          "author": "헤르만 헤세",
+          "pub": "문예춘추사",
+          "kyobo_unlimited": {
+            "t": 11,
+            "pid": "E000005041937",
+            "ship": "",
+            "audio": false,
+            "p": 14
+          },
+          "kyobo_premium": {
+            "t": 14,
+            "pid": "E000005041937",
+            "ship": "",
+            "audio": false,
+            "p": null
+          },
+          "hkey": "삶을견디는기쁨"
+        },
+        {
           "isbn": "어떻게생각할것인가howtothink",
           "title": "어떻게 생각할 것인가(How to Think)",
           "author": "제임스 앨런 지음",
           "pub": "클로츠",
           "kyobo_unlimited": {
-            "t": 8,
+            "t": 12,
             "pid": "E000013706872",
             "ship": "",
             "audio": false,
@@ -934,7 +955,7 @@
           "author": "박완서",
           "pub": "세계사",
           "kyobo_unlimited": {
-            "t": 12,
+            "t": 13,
             "pid": "E000003084803",
             "ship": "",
             "audio": false,
@@ -955,7 +976,7 @@
           "author": "고명환 지음",
           "pub": "라곰",
           "kyobo_unlimited": {
-            "t": 13,
+            "t": 15,
             "pid": "E000013424397",
             "ship": "",
             "audio": false,
@@ -971,39 +992,32 @@
           "hkey": "독서의기술"
         },
         {
-          "isbn": "삶을견디는기쁨",
-          "title": "삶을 견디는 기쁨",
-          "author": "헤르만 헤세",
-          "pub": "문예춘추사",
-          "kyobo_unlimited": {
-            "t": 14,
-            "pid": "E000005041937",
-            "ship": "",
-            "audio": false,
-            "p": 14
-          },
-          "kyobo_premium": {
-            "t": 14,
-            "pid": "E000005041937",
-            "ship": "",
-            "audio": false,
-            "p": null
-          },
-          "hkey": "삶을견디는기쁨"
-        },
-        {
-          "isbn": "무제한",
-          "title": "무제한",
-          "author": "챗GPT · 제미나이",
-          "pub": "클로드까지 모두를 위한 AI",
+          "isbn": "앵무새죽이기",
+          "title": "앵무새 죽이기",
+          "author": "하퍼 리 (원작)",
+          "pub": "미메시스",
           "kyobo_unlimited": {
             "t": 16,
-            "pid": "E000013427837",
+            "pid": "E000002914192",
             "ship": "",
             "audio": false,
-            "p": 16
+            "p": 19
           },
-          "hkey": "무제한"
+          "hkey": "앵무새죽이기"
+        },
+        {
+          "isbn": "부의대전환",
+          "title": "부의 대전환",
+          "author": "신환종 지음",
+          "pub": "부키",
+          "kyobo_unlimited": {
+            "t": 17,
+            "pid": "E000013964148",
+            "ship": "",
+            "audio": false,
+            "p": 20
+          },
+          "hkey": "부의대전환"
         },
         {
           "isbn": "365일세계미술관도슨트투어",
@@ -1011,7 +1025,7 @@
           "author": "최상운 지음",
           "pub": "현대지성",
           "kyobo_unlimited": {
-            "t": 17,
+            "t": 18,
             "pid": "E000013778856",
             "ship": "",
             "audio": false,
@@ -1027,46 +1041,32 @@
           "hkey": "365일세계미술관도슨트투어"
         },
         {
+          "isbn": "이기적유전자",
+          "title": "이기적 유전자",
+          "author": "리처드 도킨스 지음",
+          "pub": "을유문화사",
+          "kyobo_unlimited": {
+            "t": 19,
+            "pid": "E000013637797",
+            "ship": "",
+            "audio": false,
+            "p": null
+          },
+          "hkey": "이기적유전자"
+        },
+        {
           "isbn": "죽음삶의끝에서만나는질문",
           "title": "죽음, 삶의 끝에서 만나는 질문",
           "author": "정현채, 이현숙 지음",
           "pub": "비아북",
           "kyobo_unlimited": {
-            "t": 18,
+            "t": 20,
             "pid": "E000012209562",
             "ship": "",
             "audio": false,
             "p": 18
           },
           "hkey": "죽음삶의끝에서만나는질문"
-        },
-        {
-          "isbn": "앵무새죽이기",
-          "title": "앵무새 죽이기",
-          "author": "하퍼 리 (원작)",
-          "pub": "미메시스",
-          "kyobo_unlimited": {
-            "t": 19,
-            "pid": "E000002914192",
-            "ship": "",
-            "audio": false,
-            "p": 19
-          },
-          "hkey": "앵무새죽이기"
-        },
-        {
-          "isbn": "부의대전환",
-          "title": "부의 대전환",
-          "author": "신환종 지음",
-          "pub": "부키",
-          "kyobo_unlimited": {
-            "t": 20,
-            "pid": "E000013964148",
-            "ship": "",
-            "audio": false,
-            "p": 20
-          },
-          "hkey": "부의대전환"
         },
         {
           "isbn": "서늘한대화",
