@@ -1,33 +1,13 @@
 {
-  "updated": "2026-12-23T12:27:38.265239+09:00",
-  "count": 57,
+  "updated": "2026-12-24T08:18:43.957832+09:00",
+  "count": 55,
   "books": [
-    {
-      "id": "a184f5cfe5094c22",
-      "title": "쓸 만한 어른",
-      "author": "이호선",
-      "cover": "https://image.millie.co.kr/service/cover/180195995/8da3db9bb704446ebb81a87e777dce04.jpg",
-      "open_date": "2026-12-24",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
     {
       "id": "a82eb810584e4c95",
       "title": "알케마이즈드",
       "author": "셀린유 지음 / 이수현 옮김",
       "cover": "https://image.millie.co.kr/service/cover/180197261/c201e8c5e2714c32920b8af5b417ec17.jpg",
       "open_date": "2027-01-01",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "931060c93628482f",
-      "title": "마흔에 읽는 쇼펜하우어",
-      "author": "강용수",
-      "cover": "https://image.millie.co.kr/service/cover/180195894/350b6962477d4f7db123fef0fc94bc63.jpg",
-      "open_date": "2026-12-26",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -43,11 +23,11 @@
       "is_comic": false
     },
     {
-      "id": "ef8510c27c3f4fa9",
-      "title": "저주를 당근합니다",
-      "author": "52HZ (거목, 김시작)",
-      "cover": "https://image.millie.co.kr/service/cover/180195749/2753e984eb5c40059ef128fa2ceb2fdd.jpg",
-      "open_date": "2026-12-24",
+      "id": "931060c93628482f",
+      "title": "마흔에 읽는 쇼펜하우어",
+      "author": "강용수",
+      "cover": "https://image.millie.co.kr/service/cover/180195894/350b6962477d4f7db123fef0fc94bc63.jpg",
+      "open_date": "2026-12-26",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -93,21 +73,31 @@
       "is_comic": false
     },
     {
-      "id": "191afafe084e43df",
-      "title": "호주 시골에서 닭꼬치를 팝니다",
-      "author": "박미란",
-      "cover": "https://image.millie.co.kr/service/cover/180196358/8e85b12dae9444258a18f1787dec4463.jpg",
-      "open_date": "2026-12-28",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
       "id": "d8a1c0ced5254af1",
       "title": "1일 1페이지 니체의 문장 365",
       "author": "장재형",
       "cover": "https://image.millie.co.kr/service/cover/180196754/247a28c1964e4eddb6af38a0c86657c9.jpg",
       "open_date": "2026-12-31",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "b42d6bea059a4d97",
+      "title": "상실의 숲",
+      "author": "샬롯 맥커너히 지음 / 최리외 옮김",
+      "cover": "https://image.millie.co.kr/service/cover/180198296/944983b6791e4ff29ea74b8e46ccf5eb.jpg",
+      "open_date": "2027-01-04",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "191afafe084e43df",
+      "title": "호주 시골에서 닭꼬치를 팝니다",
+      "author": "박미란",
+      "cover": "https://image.millie.co.kr/service/cover/180196358/8e85b12dae9444258a18f1787dec4463.jpg",
+      "open_date": "2026-12-28",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -133,16 +123,6 @@
       "is_comic": false
     },
     {
-      "id": "af6ba105195f4cce",
-      "title": "역사 이야기꾼들: 인물편",
-      "author": "JTBC 〈강연배틀쇼 사(史)기꾼들〉 제작진",
-      "cover": "https://image.millie.co.kr/service/cover/180197275/6ff80b0b5b41459ba0e41ee97c0ed80b.jpg",
-      "open_date": "2026-12-29",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
       "id": "c6065b7051a34b0d",
       "title": "부의 대전환",
       "author": "신환종",
@@ -153,21 +133,21 @@
       "is_comic": false
     },
     {
-      "id": "9836d90f2bee4583",
-      "title": "인간의 탄생",
-      "author": "마시모 폴리도로 지음 / 최보민 옮김",
-      "cover": "https://image.millie.co.kr/service/cover/180196895/9075dfca35464a57b64294a725554e11.jpg",
-      "open_date": "2026-12-31",
+      "id": "af6ba105195f4cce",
+      "title": "역사 이야기꾼들: 인물편",
+      "author": "JTBC 〈강연배틀쇼 사(史)기꾼들〉 제작진",
+      "cover": "https://image.millie.co.kr/service/cover/180197275/6ff80b0b5b41459ba0e41ee97c0ed80b.jpg",
+      "open_date": "2026-12-29",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
     },
     {
-      "id": "e5cdf81de2204a50",
-      "title": "크리스마스 캐슬",
-      "author": "양선",
-      "cover": "https://image.millie.co.kr/service/cover/180194043/0945c64d48ec4a2f91b3ab56fd574fa0.jpg",
-      "open_date": "2026-12-25",
+      "id": "9836d90f2bee4583",
+      "title": "인간의 탄생",
+      "author": "마시모 폴리도로 지음 / 최보민 옮김",
+      "cover": "https://image.millie.co.kr/service/cover/180196895/9075dfca35464a57b64294a725554e11.jpg",
+      "open_date": "2026-12-31",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -193,11 +173,11 @@
       "is_comic": false
     },
     {
-      "id": "b42d6bea059a4d97",
-      "title": "상실의 숲",
-      "author": "샬롯 맥커너히 지음 / 최리외 옮김",
-      "cover": "https://image.millie.co.kr/service/cover/180198296/944983b6791e4ff29ea74b8e46ccf5eb.jpg",
-      "open_date": "2027-01-04",
+      "id": "e5cdf81de2204a50",
+      "title": "크리스마스 캐슬",
+      "author": "양선",
+      "cover": "https://image.millie.co.kr/service/cover/180194043/0945c64d48ec4a2f91b3ab56fd574fa0.jpg",
+      "open_date": "2026-12-25",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -208,6 +188,16 @@
       "author": "김유철",
       "cover": "https://image.millie.co.kr/service/cover/180196568/33c5dcd5ce7a4a05aa18ba252aa3d47b.jpg",
       "open_date": "2026-12-28",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "ee4365e22eaf4b46",
+      "title": "망그러진 만화 4",
+      "author": "유랑",
+      "cover": "https://image.millie.co.kr/service/cover/180198119/4a1b3d3220a441abaf5e3f3d7b436705.jpg",
+      "open_date": "2027-01-10",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -233,11 +223,21 @@
       "is_comic": false
     },
     {
-      "id": "ee4365e22eaf4b46",
-      "title": "망그러진 만화 4",
-      "author": "유랑",
-      "cover": "https://image.millie.co.kr/service/cover/180198119/4a1b3d3220a441abaf5e3f3d7b436705.jpg",
-      "open_date": "2027-01-10",
+      "id": "d0807ef263c44289",
+      "title": "구원 방정식 1",
+      "author": "보엠1800",
+      "cover": "https://image.millie.co.kr/service/cover/180196919/37ff098ee0074bc78faa8d31ee9549eb.jpg",
+      "open_date": "2026-12-27",
+      "is_audiobook": false,
+      "is_series": true,
+      "is_comic": false
+    },
+    {
+      "id": "6d5f64ea52844344",
+      "title": "가이던스",
+      "author": "노청엽",
+      "cover": "https://image.millie.co.kr/service/cover/180197950/0f558b824bd94e458345346c2597ea68.jpg",
+      "open_date": "2027-01-05",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -253,13 +253,23 @@
       "is_comic": false
     },
     {
-      "id": "d0807ef263c44289",
-      "title": "구원 방정식 1",
-      "author": "보엠1800",
-      "cover": "https://image.millie.co.kr/service/cover/180196919/37ff098ee0074bc78faa8d31ee9549eb.jpg",
-      "open_date": "2026-12-27",
+      "id": "56d407382dcf4b20",
+      "title": "경계 긋는 연습",
+      "author": "서윤영",
+      "cover": "https://image.millie.co.kr/service/cover/180198299/a383f252754b48458b1e8f27e5e160a2.jpg",
+      "open_date": "2026-12-28",
       "is_audiobook": false,
-      "is_series": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "adf1e0b1f6b84113",
+      "title": "좋은 하루는 저녁에 시작된다",
+      "author": "소람",
+      "cover": "https://image.millie.co.kr/service/cover/180196892/e6a929c72fef4ac3a90856abce1b7b35.jpg",
+      "open_date": "2027-01-09",
+      "is_audiobook": false,
+      "is_series": false,
       "is_comic": false
     },
     {
@@ -278,46 +288,6 @@
       "author": "장재웅, 장효상",
       "cover": "https://image.millie.co.kr/service/cover/180197965/47cb7d04dbdd45ec839607a0e3e1f957.jpg",
       "open_date": "2027-01-07",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "0160dcd840094370",
-      "title": "이를테면, 사랑",
-      "author": "윤성용",
-      "cover": "https://image.millie.co.kr/service/cover/180197104/0723ffcbbc5f4ac19942a9dcc9927f6e.jpg",
-      "open_date": "2026-12-28",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "6d5f64ea52844344",
-      "title": "가이던스",
-      "author": "노청엽",
-      "cover": "https://image.millie.co.kr/service/cover/180197950/0f558b824bd94e458345346c2597ea68.jpg",
-      "open_date": "2027-01-05",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "2d8fcbed342a4f8d",
-      "title": "구원 방정식 2",
-      "author": "보엠1800",
-      "cover": "https://image.millie.co.kr/service/cover/180196920/d136d9d381b54e798fb07ef3dc451650.jpg",
-      "open_date": "2026-12-27",
-      "is_audiobook": false,
-      "is_series": true,
-      "is_comic": false
-    },
-    {
-      "id": "56d407382dcf4b20",
-      "title": "경계 긋는 연습",
-      "author": "서윤영",
-      "cover": "https://image.millie.co.kr/service/cover/180198299/a383f252754b48458b1e8f27e5e160a2.jpg",
-      "open_date": "2026-12-28",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -343,11 +313,41 @@
       "is_comic": false
     },
     {
-      "id": "adf1e0b1f6b84113",
-      "title": "좋은 하루는 저녁에 시작된다",
-      "author": "소람",
-      "cover": "https://image.millie.co.kr/service/cover/180196892/e6a929c72fef4ac3a90856abce1b7b35.jpg",
-      "open_date": "2027-01-09",
+      "id": "2d8fcbed342a4f8d",
+      "title": "구원 방정식 2",
+      "author": "보엠1800",
+      "cover": "https://image.millie.co.kr/service/cover/180196920/d136d9d381b54e798fb07ef3dc451650.jpg",
+      "open_date": "2026-12-27",
+      "is_audiobook": false,
+      "is_series": true,
+      "is_comic": false
+    },
+    {
+      "id": "0160dcd840094370",
+      "title": "이를테면, 사랑",
+      "author": "윤성용",
+      "cover": "https://image.millie.co.kr/service/cover/180197104/0723ffcbbc5f4ac19942a9dcc9927f6e.jpg",
+      "open_date": "2026-12-28",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "c0cfca515b8041de",
+      "title": "AI는 여성인 당신을 사랑하지 않아요",
+      "author": "반휘은",
+      "cover": "https://image.millie.co.kr/service/cover/180197268/a39113cdee40404fa2231f398b0f641d.jpg",
+      "open_date": "2027-01-16",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "87b01a8a0fbc41fc",
+      "title": "원 플레이트 레시피",
+      "author": "이은경",
+      "cover": "https://image.millie.co.kr/service/cover/180196866/ddb0fd7684294055b950e931138fe2b4.jpg",
+      "open_date": "2027-01-17",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -363,16 +363,6 @@
       "is_comic": false
     },
     {
-      "id": "2122a0d1918845e1",
-      "title": "나는 3학년 2반 7번 애벌레",
-      "author": "김원아 지음 / 이주희 그림",
-      "cover": "https://image.millie.co.kr/service/cover/180196888/338923a7760b4bd3bcac9bc20bed50a3.jpg",
-      "open_date": "2027-01-04",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
       "id": "3af4f60e6a7b495a",
       "title": "내일의 민재",
       "author": "박용재",
@@ -383,11 +373,31 @@
       "is_comic": false
     },
     {
-      "id": "c0cfca515b8041de",
-      "title": "AI는 여성인 당신을 사랑하지 않아요",
-      "author": "반휘은",
-      "cover": "https://image.millie.co.kr/service/cover/180197268/a39113cdee40404fa2231f398b0f641d.jpg",
-      "open_date": "2027-01-16",
+      "id": "7e019954d8a6401f",
+      "title": "슬픈한국",
+      "author": "박홍기",
+      "cover": "https://image.millie.co.kr/service/cover/180198078/d24a523a1f90424192db90779c2e1020.jpg",
+      "open_date": "2027-01-15",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "2122a0d1918845e1",
+      "title": "나는 3학년 2반 7번 애벌레",
+      "author": "김원아 지음 / 이주희 그림",
+      "cover": "https://image.millie.co.kr/service/cover/180196888/338923a7760b4bd3bcac9bc20bed50a3.jpg",
+      "open_date": "2027-01-04",
+      "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "364b2e3a999e488a",
+      "title": "전교 1등을 이기는 생기부의 비밀",
+      "author": "박건영",
+      "cover": "https://image.millie.co.kr/service/cover/180198298/63203164ebe04e3b93bced5bda9429c4.jpg",
+      "open_date": "2026-12-28",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -413,16 +423,6 @@
       "is_comic": false
     },
     {
-      "id": "87b01a8a0fbc41fc",
-      "title": "원 플레이트 레시피",
-      "author": "이은경",
-      "cover": "https://image.millie.co.kr/service/cover/180196866/ddb0fd7684294055b950e931138fe2b4.jpg",
-      "open_date": "2027-01-17",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
       "id": "8673721b3f8e45ae",
       "title": "우리는 서로의 첫번째",
       "author": "최동민",
@@ -433,21 +433,11 @@
       "is_comic": false
     },
     {
-      "id": "7e019954d8a6401f",
-      "title": "슬픈한국",
-      "author": "박홍기",
-      "cover": "https://image.millie.co.kr/service/cover/180198078/d24a523a1f90424192db90779c2e1020.jpg",
-      "open_date": "2027-01-15",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "364b2e3a999e488a",
-      "title": "전교 1등을 이기는 생기부의 비밀",
-      "author": "박건영",
-      "cover": "https://image.millie.co.kr/service/cover/180198298/63203164ebe04e3b93bced5bda9429c4.jpg",
-      "open_date": "2026-12-28",
+      "id": "8a73443e9ab141db",
+      "title": "듣는 우리는 이곳에 남아",
+      "author": "문상훈, 김하나, 오은, 이다혜, 임진아, 김윤하, 옥상달빛 박세진, 김신지",
+      "cover": "https://image.millie.co.kr/service/cover/180198327/4fa7aa751ee9410dafb5c769e0eb01dd.jpg",
+      "open_date": "2027-01-14",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -463,22 +453,62 @@
       "is_comic": false
     },
     {
-      "id": "8a73443e9ab141db",
-      "title": "듣는 우리는 이곳에 남아",
-      "author": "문상훈, 김하나, 오은, 이다혜, 임진아, 김윤하, 옥상달빛 박세진, 김신지",
-      "cover": "https://image.millie.co.kr/service/cover/180198327/4fa7aa751ee9410dafb5c769e0eb01dd.jpg",
-      "open_date": "2027-01-14",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
       "id": "709e5e0f86c24cbb",
       "title": "용이 되는 학교",
       "author": "정진 지음 / 정승환 그림",
       "cover": "https://image.millie.co.kr/service/cover/180196310/be8044df45d34331b8b389c08faabb50.jpg",
       "open_date": "2027-01-04",
       "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "465e00061c3f4828",
+      "title": "할머니의 무명천",
+      "author": "안미란 지음 / 원혜영 그림 / 남경희 감수",
+      "cover": "https://image.millie.co.kr/service/cover/180198482/b8127d81999644679e5215fcc5c82446.jpg",
+      "open_date": "2027-01-04",
+      "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "6cde036678ca40d9",
+      "title": "할머니의 무명천",
+      "author": "안미란 지음 / 원혜영 그림 / 남경희 감수",
+      "cover": "https://image.millie.co.kr/service/cover/180197249/18f6ffce2afe45aabc34040825c692ab.jpg",
+      "open_date": "2027-01-04",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "f1bf0950513d4f5e",
+      "title": "자, 하늘을 날아 볼까?",
+      "author": "이지현 지음 / 송미선 그림 / 정광순 감수",
+      "cover": "https://image.millie.co.kr/service/cover/180196314/f27dc1e9c2f04c859ea2fa6720f7b1b5.jpg",
+      "open_date": "2027-01-04",
+      "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "3d05f1130afa4d8b",
+      "title": "한 걸음 한 걸음",
+      "author": "김향이 지음 / 문구선 그림 / 변순용 감수",
+      "cover": "https://image.millie.co.kr/service/cover/180196313/9e29d8e445f54f0e94f7d4e7321c986c.jpg",
+      "open_date": "2027-01-04",
+      "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "7dcb27c652c442e3",
+      "title": "첫 나라를 연 단군 할아버지",
+      "author": "일연 지음 / 한정영 엮음 / 조태겸 그림",
+      "cover": "https://image.millie.co.kr/service/cover/180196311/59820c979ce543c4b873769ea3a81524.jpg",
+      "open_date": "2027-01-04",
+      "is_audiobook": true,
       "is_series": false,
       "is_comic": false
     },
@@ -519,56 +549,6 @@
       "cover": "https://image.millie.co.kr/service/cover/180192665/81f9c8aa993c4bf38805818fd00b240d.jpg",
       "open_date": "2027-01-01",
       "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "7dcb27c652c442e3",
-      "title": "첫 나라를 연 단군 할아버지",
-      "author": "일연 지음 / 한정영 엮음 / 조태겸 그림",
-      "cover": "https://image.millie.co.kr/service/cover/180196311/59820c979ce543c4b873769ea3a81524.jpg",
-      "open_date": "2027-01-04",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "3d05f1130afa4d8b",
-      "title": "한 걸음 한 걸음",
-      "author": "김향이 지음 / 문구선 그림 / 변순용 감수",
-      "cover": "https://image.millie.co.kr/service/cover/180196313/9e29d8e445f54f0e94f7d4e7321c986c.jpg",
-      "open_date": "2027-01-04",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "f1bf0950513d4f5e",
-      "title": "자, 하늘을 날아 볼까?",
-      "author": "이지현 지음 / 송미선 그림 / 정광순 감수",
-      "cover": "https://image.millie.co.kr/service/cover/180196314/f27dc1e9c2f04c859ea2fa6720f7b1b5.jpg",
-      "open_date": "2027-01-04",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "465e00061c3f4828",
-      "title": "할머니의 무명천",
-      "author": "안미란 지음 / 원혜영 그림 / 남경희 감수",
-      "cover": "https://image.millie.co.kr/service/cover/180198482/b8127d81999644679e5215fcc5c82446.jpg",
-      "open_date": "2027-01-04",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "6cde036678ca40d9",
-      "title": "할머니의 무명천",
-      "author": "안미란 지음 / 원혜영 그림 / 남경희 감수",
-      "cover": "https://image.millie.co.kr/service/cover/180197249/18f6ffce2afe45aabc34040825c692ab.jpg",
-      "open_date": "2027-01-04",
-      "is_audiobook": false,
       "is_series": false,
       "is_comic": false
     }
