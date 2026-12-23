@@ -31,7 +31,7 @@
             "p": 6
           },
           "kyobo_premium": {
-            "t": 9,
+            "t": 4,
             "pid": "E000013902603",
             "ship": "",
             "audio": false,
@@ -178,7 +178,7 @@
             "p": 2
           },
           "kyobo_premium": {
-            "t": 10,
+            "t": 3,
             "pid": "E000013660023",
             "ship": "",
             "audio": false,
@@ -360,7 +360,7 @@
             "p": 15
           },
           "kyobo_premium": {
-            "t": 7,
+            "t": 9,
             "pid": "E000013939934",
             "ship": "",
             "audio": false,
@@ -576,13 +576,6 @@
             "audio": false,
             "p": 4
           },
-          "kyobo_premium": {
-            "t": 11,
-            "pid": "E000013264345",
-            "ship": "",
-            "audio": false,
-            "p": null
-          },
           "hkey": "투명한나선"
         },
         {
@@ -647,7 +640,7 @@
             "p": 8
           },
           "kyobo_premium": {
-            "t": 13,
+            "t": 6,
             "pid": "E000013881760",
             "ship": "",
             "audio": false,
@@ -843,7 +836,7 @@
             "p": 3
           },
           "kyobo_premium": {
-            "t": 4,
+            "t": 5,
             "pid": "E000013441937",
             "ship": "",
             "audio": false,
@@ -864,7 +857,7 @@
             "p": 7
           },
           "kyobo_premium": {
-            "t": 19,
+            "t": 15,
             "pid": "E000012468052",
             "ship": "",
             "audio": false,
@@ -885,7 +878,7 @@
             "p": 5
           },
           "kyobo_premium": {
-            "t": 3,
+            "t": 18,
             "pid": "E000013972627",
             "ship": "",
             "audio": false,
@@ -905,13 +898,6 @@
             "audio": false,
             "p": 12
           },
-          "kyobo_premium": {
-            "t": 14,
-            "pid": "E000012629852",
-            "ship": "",
-            "audio": false,
-            "p": null
-          },
           "hkey": "이게되네제미나이완전미친활용법81제"
         },
         {
@@ -925,13 +911,6 @@
             "ship": "",
             "audio": false,
             "p": 9
-          },
-          "kyobo_premium": {
-            "t": 18,
-            "pid": "E000013706872",
-            "ship": "",
-            "audio": false,
-            "p": null
           },
           "hkey": "어떻게생각할것인가howtothink"
         },
@@ -962,7 +941,7 @@
             "p": 10
           },
           "kyobo_premium": {
-            "t": 5,
+            "t": 7,
             "pid": "E000003084803",
             "ship": "",
             "audio": false,
@@ -977,6 +956,13 @@
           "pub": "라곰",
           "kyobo_unlimited": {
             "t": 13,
+            "pid": "E000013424397",
+            "ship": "",
+            "audio": false,
+            "p": 11
+          },
+          "kyobo_premium": {
+            "t": 11,
             "pid": "E000013424397",
             "ship": "",
             "audio": false,
@@ -998,13 +984,6 @@
           "pub": "문예춘추사",
           "kyobo_unlimited": {
             "t": 14,
-            "pid": "E000005041937",
-            "ship": "",
-            "audio": false,
-            "p": null
-          },
-          "kyobo_premium": {
-            "t": 20,
             "pid": "E000005041937",
             "ship": "",
             "audio": false,
@@ -1032,13 +1011,6 @@
           "author": "최상운 지음",
           "pub": "현대지성",
           "kyobo_unlimited": {
-            "t": 17,
-            "pid": "E000013778856",
-            "ship": "",
-            "audio": false,
-            "p": null
-          },
-          "kyobo_premium": {
             "t": 17,
             "pid": "E000013778856",
             "ship": "",
@@ -1088,7 +1060,7 @@
             "p": 14
           },
           "kyobo_premium": {
-            "t": 15,
+            "t": 19,
             "pid": "E000013964148",
             "ship": "",
             "audio": false,
@@ -1116,7 +1088,7 @@
           "author": "조아란, 권희, 이정윤 지음",
           "pub": "페이지2북스",
           "kyobo_premium": {
-            "t": 6,
+            "t": 8,
             "pid": "E000013565104",
             "ship": "",
             "audio": false,
@@ -1125,12 +1097,47 @@
           "hkey": "마음의어휘력"
         },
         {
+          "isbn": "빵충사육준수사항",
+          "title": "빵충 사육 준수 사항",
+          "author": "김혜영 지음",
+          "pub": "안전가옥",
+          "kyobo_premium": {
+            "t": 10,
+            "pid": "E000013477144",
+            "ship": "",
+            "audio": false,
+            "p": 10
+          },
+          "millie": {
+            "t": 5,
+            "pid": "2674d1b2b1d749c3",
+            "ship": "",
+            "audio": false,
+            "p": 3
+          },
+          "hkey": "빵충사육준수사항"
+        },
+        {
+          "isbn": "수족관",
+          "title": "수족관",
+          "author": "유래혁 지음",
+          "pub": "포스터샵",
+          "kyobo_premium": {
+            "t": 12,
+            "pid": "E000013351230",
+            "ship": "",
+            "audio": false,
+            "p": 12
+          },
+          "hkey": "수족관"
+        },
+        {
           "isbn": "내면근력",
           "title": "내면 근력",
           "author": "짐 머피 지음",
           "pub": "윌북",
           "kyobo_premium": {
-            "t": 8,
+            "t": 13,
             "pid": "E000012806216",
             "ship": "",
             "audio": false,
@@ -1139,39 +1146,60 @@
           "hkey": "내면근력"
         },
         {
-          "isbn": "달러없는세계",
-          "title": "달러 없는 세계",
-          "author": "이하경 지음",
-          "pub": "알에이치코리아",
+          "isbn": "앨리스의모든것",
+          "title": "앨리스의 모든 것",
+          "author": "코니 윌리스 지음",
+          "pub": "아작",
           "kyobo_premium": {
-            "t": 12,
-            "pid": "E000013916187",
+            "t": 14,
+            "pid": "E000012655167",
             "ship": "",
             "audio": false,
-            "p": null
+            "p": 14
           },
-          "hkey": "달러없는세계"
+          "hkey": "앨리스의모든것"
         },
         {
-          "isbn": "ai2027트렌드&활용백과",
-          "title": "AI 2027 트렌드&활용백과",
-          "author": "김덕진 지음",
-          "pub": "스마트북스",
+          "isbn": "부디크리스마스코니윌리스소설집",
+          "title": "부디, 크리스마스: 코니 윌리스 소설집",
+          "author": "코니 윌리스",
+          "pub": "아작",
           "kyobo_premium": {
             "t": 16,
-            "pid": "E000013878650",
+            "pid": "E000012325893",
             "ship": "",
             "audio": false,
-            "p": null
+            "p": 16
           },
-          "millie": {
-            "t": 30,
-            "pid": "58120a8c62c34cf0",
+          "hkey": "부디크리스마스코니윌리스소설집"
+        },
+        {
+          "isbn": "로즈웰가는길",
+          "title": "로즈웰 가는 길",
+          "author": "코니 윌리스",
+          "pub": "아작",
+          "kyobo_premium": {
+            "t": 17,
+            "pid": "E000008119363",
             "ship": "",
             "audio": false,
-            "p": 29
+            "p": 17
           },
-          "hkey": "ai2027트렌드&활용백과"
+          "hkey": "로즈웰가는길"
+        },
+        {
+          "isbn": "천재들의무기",
+          "title": "천재들의 무기",
+          "author": "안재준 지음",
+          "pub": "쌤앤파커스",
+          "kyobo_premium": {
+            "t": 20,
+            "pid": "E000013944663",
+            "ship": "",
+            "audio": false,
+            "p": 20
+          },
+          "hkey": "천재들의무기"
         },
         {
           "isbn": "종이모란",
@@ -1228,20 +1256,6 @@
             "p": 6
           },
           "hkey": "세입자__audio"
-        },
-        {
-          "isbn": "빵충사육준수사항",
-          "title": "빵충 사육 준수 사항",
-          "author": "김혜영",
-          "pub": "안전가옥",
-          "millie": {
-            "t": 5,
-            "pid": "2674d1b2b1d749c3",
-            "ship": "",
-            "audio": false,
-            "p": 3
-          },
-          "hkey": "빵충사육준수사항"
         },
         {
           "isbn": "기억의무늬__audio",
@@ -1536,6 +1550,20 @@
             "p": 30
           },
           "hkey": "나는나를방치하지않기로했다__audio"
+        },
+        {
+          "isbn": "ai2027트렌드&활용백과",
+          "title": "AI 2027 트렌드&활용백과",
+          "author": "김덕진",
+          "pub": "",
+          "millie": {
+            "t": 30,
+            "pid": "58120a8c62c34cf0",
+            "ship": "",
+            "audio": false,
+            "p": 29
+          },
+          "hkey": "ai2027트렌드&활용백과"
         },
         {
           "isbn": "쇼펜하우어인생수업한번뿐인삶이렇게살아라",
