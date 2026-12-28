@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T12:00:42.734132+09:00",
-  "count": 39,
+  "updated": "2026-12-29T08:49:36.429713+09:00",
+  "count": 37,
   "books": [
     {
       "id": "a82eb810584e4c95",
@@ -53,16 +53,6 @@
       "is_comic": false
     },
     {
-      "id": "d8a1c0ced5254af1",
-      "title": "1일 1페이지 니체의 문장 365",
-      "author": "장재형",
-      "cover": "https://image.millie.co.kr/service/cover/180196754/247a28c1964e4eddb6af38a0c86657c9.jpg",
-      "open_date": "2026-12-31",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
       "id": "95e1c112b3344ad9",
       "title": "시간의 감촉",
       "author": "은희경",
@@ -73,11 +63,11 @@
       "is_comic": false
     },
     {
-      "id": "c6065b7051a34b0d",
-      "title": "부의 대전환",
-      "author": "신환종",
-      "cover": "https://image.millie.co.kr/service/cover/180196602/fb044bfe68da4de7b313ad5d98fbc267.jpg",
-      "open_date": "2027-01-01",
+      "id": "d8a1c0ced5254af1",
+      "title": "1일 1페이지 니체의 문장 365",
+      "author": "장재형",
+      "cover": "https://image.millie.co.kr/service/cover/180196754/247a28c1964e4eddb6af38a0c86657c9.jpg",
+      "open_date": "2026-12-31",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -93,40 +83,10 @@
       "is_comic": false
     },
     {
-      "id": "af6ba105195f4cce",
-      "title": "역사 이야기꾼들: 인물편",
-      "author": "JTBC 〈강연배틀쇼 사(史)기꾼들〉 제작진",
-      "cover": "https://image.millie.co.kr/service/cover/180197275/6ff80b0b5b41459ba0e41ee97c0ed80b.jpg",
-      "open_date": "2026-12-29",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "9836d90f2bee4583",
-      "title": "인간의 탄생",
-      "author": "마시모 폴리도로 지음 / 최보민 옮김",
-      "cover": "https://image.millie.co.kr/service/cover/180196895/9075dfca35464a57b64294a725554e11.jpg",
-      "open_date": "2026-12-31",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "ee4365e22eaf4b46",
-      "title": "망그러진 만화 4",
-      "author": "유랑",
-      "cover": "https://image.millie.co.kr/service/cover/180198119/4a1b3d3220a441abaf5e3f3d7b436705.jpg",
-      "open_date": "2027-01-10",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "e3590a9a425c4141",
-      "title": "대한민국 부의 감각",
-      "author": "터보832",
-      "cover": "https://image.millie.co.kr/service/cover/180196172/4b860d455d164a54bee782daa928d2ce.jpg",
+      "id": "c6065b7051a34b0d",
+      "title": "부의 대전환",
+      "author": "신환종",
+      "cover": "https://image.millie.co.kr/service/cover/180196602/fb044bfe68da4de7b313ad5d98fbc267.jpg",
       "open_date": "2027-01-01",
       "is_audiobook": false,
       "is_series": false,
@@ -143,11 +103,21 @@
       "is_comic": false
     },
     {
-      "id": "c66fdb9ca4d042f6",
-      "title": "한글",
-      "author": "영케이, 김이나, 배시은, 안대회, 임혜은, 김재은, 최수근, 김은지, 최경봉, 김이향",
-      "cover": "https://image.millie.co.kr/service/cover/180196867/bb8be261ee7241cb87905c1964836dac.jpg",
-      "open_date": "2027-01-04",
+      "id": "ee4365e22eaf4b46",
+      "title": "망그러진 만화 4",
+      "author": "유랑",
+      "cover": "https://image.millie.co.kr/service/cover/180198119/4a1b3d3220a441abaf5e3f3d7b436705.jpg",
+      "open_date": "2027-01-10",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "9836d90f2bee4583",
+      "title": "인간의 탄생",
+      "author": "마시모 폴리도로 지음 / 최보민 옮김",
+      "cover": "https://image.millie.co.kr/service/cover/180196895/9075dfca35464a57b64294a725554e11.jpg",
+      "open_date": "2026-12-31",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -163,16 +133,6 @@
       "is_comic": false
     },
     {
-      "id": "4d063521a986435d",
-      "title": "튼이뿐이 유아식",
-      "author": "정주희(희야) 지음 / 이수진(고고맘) 감수",
-      "cover": "https://image.millie.co.kr/service/cover/180196746/66c5e91762df46bd98c3ac67f0115a4b.jpg",
-      "open_date": "2027-01-03",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
       "id": "091a6fe9773e4e53",
       "title": "뒷면",
       "author": "이승우",
@@ -183,11 +143,11 @@
       "is_comic": false
     },
     {
-      "id": "03966f6363e34d8c",
-      "title": "프롬프트 문해력",
-      "author": "장재웅, 장효상",
-      "cover": "https://image.millie.co.kr/service/cover/180197965/47cb7d04dbdd45ec839607a0e3e1f957.jpg",
-      "open_date": "2027-01-07",
+      "id": "e3590a9a425c4141",
+      "title": "대한민국 부의 감각",
+      "author": "터보832",
+      "cover": "https://image.millie.co.kr/service/cover/180196172/4b860d455d164a54bee782daa928d2ce.jpg",
+      "open_date": "2027-01-01",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -198,6 +158,36 @@
       "author": "본즈쌤",
       "cover": "https://image.millie.co.kr/service/cover/180197840/f5abdd40296642ae887003b4a1a5a7ba.jpg",
       "open_date": "2027-01-08",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "c66fdb9ca4d042f6",
+      "title": "한글",
+      "author": "영케이, 김이나, 배시은, 안대회, 임혜은, 김재은, 최수근, 김은지, 최경봉, 김이향",
+      "cover": "https://image.millie.co.kr/service/cover/180196867/bb8be261ee7241cb87905c1964836dac.jpg",
+      "open_date": "2027-01-04",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "4d063521a986435d",
+      "title": "튼이뿐이 유아식",
+      "author": "정주희(희야) 지음 / 이수진(고고맘) 감수",
+      "cover": "https://image.millie.co.kr/service/cover/180196746/66c5e91762df46bd98c3ac67f0115a4b.jpg",
+      "open_date": "2027-01-03",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "03966f6363e34d8c",
+      "title": "프롬프트 문해력",
+      "author": "장재웅, 장효상",
+      "cover": "https://image.millie.co.kr/service/cover/180197965/47cb7d04dbdd45ec839607a0e3e1f957.jpg",
+      "open_date": "2027-01-07",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -253,16 +243,6 @@
       "is_comic": false
     },
     {
-      "id": "58d14155529b4e27",
-      "title": "매경이코노미 2391호",
-      "author": "매경이코노미 편집부",
-      "cover": "https://image.millie.co.kr/service/cover/180198729/4a3cb3f7cf4342c1bc2f8aef18fffdbf.jpg",
-      "open_date": "2026-12-29",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
       "id": "2122a0d1918845e1",
       "title": "나는 3학년 2반 7번 애벌레",
       "author": "김원아 지음 / 이주희 그림",
@@ -303,10 +283,70 @@
       "is_comic": false
     },
     {
+      "id": "6240c07aacb146fb",
+      "title": "첫 나라를 연 단군 할아버지",
+      "author": "일연 지음 / 한정영 엮음 / 조태겸 그림",
+      "cover": "https://image.millie.co.kr/service/cover/180196306/a58bad7b01f744f2925e2865f63e0966.jpg",
+      "open_date": "2027-01-04",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "b5d979276cbe4a5c",
+      "title": "한 걸음 한 걸음",
+      "author": "김향이 지음 / 문구선 그림 / 변순용 감수",
+      "cover": "https://image.millie.co.kr/service/cover/180196308/32f8e38fe5ff40d0a1b0823be908c5c9.jpg",
+      "open_date": "2027-01-04",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "81adb112432a4d1f",
+      "title": "7호 당근 시장에서 레몬을 피하는 방법 [하루 10분, 경제로 세상 듣기 시즌2]",
+      "author": "재정경제부",
+      "cover": "https://image.millie.co.kr/service/cover/180192665/81f9c8aa993c4bf38805818fd00b240d.jpg",
+      "open_date": "2027-01-01",
+      "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "e34336843a334d69",
+      "title": "자, 하늘을 날아 볼까?",
+      "author": "이지현 지음 / 송미선 그림 / 정광순 감수",
+      "cover": "https://image.millie.co.kr/service/cover/180196309/ae8450c8d743413389bbbd0b582909c3.jpg",
+      "open_date": "2027-01-04",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "7dcb27c652c442e3",
+      "title": "첫 나라를 연 단군 할아버지",
+      "author": "일연 지음 / 한정영 엮음 / 조태겸 그림",
+      "cover": "https://image.millie.co.kr/service/cover/180196311/59820c979ce543c4b873769ea3a81524.jpg",
+      "open_date": "2027-01-04",
+      "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
       "id": "465e00061c3f4828",
       "title": "할머니의 무명천",
       "author": "안미란 지음 / 원혜영 그림 / 남경희 감수",
       "cover": "https://image.millie.co.kr/service/cover/180198482/b8127d81999644679e5215fcc5c82446.jpg",
+      "open_date": "2027-01-04",
+      "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "3d05f1130afa4d8b",
+      "title": "한 걸음 한 걸음",
+      "author": "김향이 지음 / 문구선 그림 / 변순용 감수",
+      "cover": "https://image.millie.co.kr/service/cover/180196313/9e29d8e445f54f0e94f7d4e7321c986c.jpg",
       "open_date": "2027-01-04",
       "is_audiobook": true,
       "is_series": false,
@@ -328,66 +368,6 @@
       "author": "이지현 지음 / 송미선 그림 / 정광순 감수",
       "cover": "https://image.millie.co.kr/service/cover/180196314/f27dc1e9c2f04c859ea2fa6720f7b1b5.jpg",
       "open_date": "2027-01-04",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "3d05f1130afa4d8b",
-      "title": "한 걸음 한 걸음",
-      "author": "김향이 지음 / 문구선 그림 / 변순용 감수",
-      "cover": "https://image.millie.co.kr/service/cover/180196313/9e29d8e445f54f0e94f7d4e7321c986c.jpg",
-      "open_date": "2027-01-04",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "7dcb27c652c442e3",
-      "title": "첫 나라를 연 단군 할아버지",
-      "author": "일연 지음 / 한정영 엮음 / 조태겸 그림",
-      "cover": "https://image.millie.co.kr/service/cover/180196311/59820c979ce543c4b873769ea3a81524.jpg",
-      "open_date": "2027-01-04",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "e34336843a334d69",
-      "title": "자, 하늘을 날아 볼까?",
-      "author": "이지현 지음 / 송미선 그림 / 정광순 감수",
-      "cover": "https://image.millie.co.kr/service/cover/180196309/ae8450c8d743413389bbbd0b582909c3.jpg",
-      "open_date": "2027-01-04",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "b5d979276cbe4a5c",
-      "title": "한 걸음 한 걸음",
-      "author": "김향이 지음 / 문구선 그림 / 변순용 감수",
-      "cover": "https://image.millie.co.kr/service/cover/180196308/32f8e38fe5ff40d0a1b0823be908c5c9.jpg",
-      "open_date": "2027-01-04",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "6240c07aacb146fb",
-      "title": "첫 나라를 연 단군 할아버지",
-      "author": "일연 지음 / 한정영 엮음 / 조태겸 그림",
-      "cover": "https://image.millie.co.kr/service/cover/180196306/a58bad7b01f744f2925e2865f63e0966.jpg",
-      "open_date": "2027-01-04",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "81adb112432a4d1f",
-      "title": "7호 당근 시장에서 레몬을 피하는 방법 [하루 10분, 경제로 세상 듣기 시즌2]",
-      "author": "재정경제부",
-      "cover": "https://image.millie.co.kr/service/cover/180192665/81f9c8aa993c4bf38805818fd00b240d.jpg",
-      "open_date": "2027-01-01",
       "is_audiobook": true,
       "is_series": false,
       "is_comic": false
