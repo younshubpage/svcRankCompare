@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T12:35:29.905692+09:00",
-  "count": 36,
+  "updated": "2026-12-31T08:19:09.320253+09:00",
+  "count": 34,
   "books": [
     {
       "id": "a82eb810584e4c95",
@@ -33,21 +33,21 @@
       "is_comic": false
     },
     {
-      "id": "860a69bfbb6b492d",
-      "title": "같은 여자끼리",
-      "author": "청예",
-      "cover": "https://image.millie.co.kr/service/cover/180196208/7a37d0e6a895409e86b14689d9eed2e1.jpg",
-      "open_date": "2027-01-11",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
       "id": "95e1c112b3344ad9",
       "title": "시간의 감촉",
       "author": "은희경",
       "cover": "https://image.millie.co.kr/service/cover/180195792/bdefd645511342c6a3eee1d9c327bc7f.jpg",
       "open_date": "2027-01-01",
+      "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "860a69bfbb6b492d",
+      "title": "같은 여자끼리",
+      "author": "청예",
+      "cover": "https://image.millie.co.kr/service/cover/180196208/7a37d0e6a895409e86b14689d9eed2e1.jpg",
+      "open_date": "2027-01-11",
       "is_audiobook": true,
       "is_series": false,
       "is_comic": false
@@ -63,11 +63,11 @@
       "is_comic": false
     },
     {
-      "id": "d8a1c0ced5254af1",
-      "title": "1일 1페이지 니체의 문장 365",
-      "author": "장재형",
-      "cover": "https://image.millie.co.kr/service/cover/180196754/247a28c1964e4eddb6af38a0c86657c9.jpg",
-      "open_date": "2026-12-31",
+      "id": "a39aec3035ac4d80",
+      "title": "영어의 기초 뼈대 말하기",
+      "author": "본즈쌤",
+      "cover": "https://image.millie.co.kr/service/cover/180197840/f5abdd40296642ae887003b4a1a5a7ba.jpg",
+      "open_date": "2027-01-08",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -103,31 +103,11 @@
       "is_comic": false
     },
     {
-      "id": "a39aec3035ac4d80",
-      "title": "영어의 기초 뼈대 말하기",
-      "author": "본즈쌤",
-      "cover": "https://image.millie.co.kr/service/cover/180197840/f5abdd40296642ae887003b4a1a5a7ba.jpg",
-      "open_date": "2027-01-08",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
       "id": "adf1e0b1f6b84113",
       "title": "좋은 하루는 저녁에 시작된다",
       "author": "소람",
       "cover": "https://image.millie.co.kr/service/cover/180196892/e6a929c72fef4ac3a90856abce1b7b35.jpg",
       "open_date": "2027-01-09",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "9836d90f2bee4583",
-      "title": "인간의 탄생",
-      "author": "마시모 폴리도로 지음 / 최보민 옮김",
-      "cover": "https://image.millie.co.kr/service/cover/180196895/9075dfca35464a57b64294a725554e11.jpg",
-      "open_date": "2026-12-31",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -193,21 +173,21 @@
       "is_comic": false
     },
     {
-      "id": "87b01a8a0fbc41fc",
-      "title": "원 플레이트 레시피",
-      "author": "이은경",
-      "cover": "https://image.millie.co.kr/service/cover/180196866/ddb0fd7684294055b950e931138fe2b4.jpg",
-      "open_date": "2027-01-17",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
       "id": "3af4f60e6a7b495a",
       "title": "내일의 민재",
       "author": "박용재",
       "cover": "https://image.millie.co.kr/service/cover/180196577/e73654d3bcef4d878bce89f1d8de2251.jpg",
       "open_date": "2027-01-09",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "87b01a8a0fbc41fc",
+      "title": "원 플레이트 레시피",
+      "author": "이은경",
+      "cover": "https://image.millie.co.kr/service/cover/180196866/ddb0fd7684294055b950e931138fe2b4.jpg",
+      "open_date": "2027-01-17",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
