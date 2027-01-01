@@ -1,17 +1,7 @@
 {
-  "updated": "2026-12-31T12:46:05.257464+09:00",
+  "updated": "2027-01-01T12:53:39.783859+09:00",
   "count": 34,
   "books": [
-    {
-      "id": "a82eb810584e4c95",
-      "title": "알케마이즈드",
-      "author": "셀린유 지음 / 이수현 옮김",
-      "cover": "https://image.millie.co.kr/service/cover/180197261/c201e8c5e2714c32920b8af5b417ec17.jpg",
-      "open_date": "2027-01-01",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
     {
       "id": "a38b7f3623fa4075",
       "title": "이코노미스트 2027 세계대전망",
@@ -29,16 +19,6 @@
       "cover": "https://image.millie.co.kr/service/cover/180198296/944983b6791e4ff29ea74b8e46ccf5eb.jpg",
       "open_date": "2027-01-04",
       "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "95e1c112b3344ad9",
-      "title": "시간의 감촉",
-      "author": "은희경",
-      "cover": "https://image.millie.co.kr/service/cover/180195792/bdefd645511342c6a3eee1d9c327bc7f.jpg",
-      "open_date": "2027-01-01",
-      "is_audiobook": true,
       "is_series": false,
       "is_comic": false
     },
@@ -73,12 +53,12 @@
       "is_comic": false
     },
     {
-      "id": "c6065b7051a34b0d",
-      "title": "부의 대전환",
-      "author": "신환종",
-      "cover": "https://image.millie.co.kr/service/cover/180196602/fb044bfe68da4de7b313ad5d98fbc267.jpg",
-      "open_date": "2027-01-01",
-      "is_audiobook": false,
+      "id": "091a6fe9773e4e53",
+      "title": "뒷면",
+      "author": "이승우",
+      "cover": "https://image.millie.co.kr/service/cover/180196207/b8fee05477ac4da1915918352183b920.jpg",
+      "open_date": "2027-01-06",
+      "is_audiobook": true,
       "is_series": false,
       "is_comic": false
     },
@@ -108,26 +88,6 @@
       "author": "소람",
       "cover": "https://image.millie.co.kr/service/cover/180196892/e6a929c72fef4ac3a90856abce1b7b35.jpg",
       "open_date": "2027-01-09",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "091a6fe9773e4e53",
-      "title": "뒷면",
-      "author": "이승우",
-      "cover": "https://image.millie.co.kr/service/cover/180196207/b8fee05477ac4da1915918352183b920.jpg",
-      "open_date": "2027-01-06",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "e3590a9a425c4141",
-      "title": "대한민국 부의 감각",
-      "author": "터보832",
-      "cover": "https://image.millie.co.kr/service/cover/180196172/4b860d455d164a54bee782daa928d2ce.jpg",
-      "open_date": "2027-01-01",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -213,6 +173,16 @@
       "is_comic": false
     },
     {
+      "id": "b12a7430608047e5",
+      "title": "재난관리청 특별기밀자료들",
+      "author": "유아사",
+      "cover": "https://image.millie.co.kr/service/cover/180198367/e7e8794406344d9a934dece8c82ec37b.jpg",
+      "open_date": "2027-01-11",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
       "id": "2122a0d1918845e1",
       "title": "나는 3학년 2반 7번 애벌레",
       "author": "김원아 지음 / 이주희 그림",
@@ -233,12 +203,32 @@
       "is_comic": false
     },
     {
+      "id": "a544c0b8ef034a43",
+      "title": "매경이코노미 2392호",
+      "author": "매경이코노미 편집부",
+      "cover": "https://image.millie.co.kr/service/cover/180200890/15470b4a43d9413386c3265cea9a623b.jpg",
+      "open_date": "2027-01-05",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
       "id": "cd7bb7db4e5245d3",
       "title": "용이 되는 학교",
       "author": "정진 지음 / 정승환 그림",
       "cover": "https://image.millie.co.kr/service/cover/180196315/98a3302051ee4c54ad60e786825bf8b1.jpg",
       "open_date": "2027-01-04",
       "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "232de2006bc947f2",
+      "title": "웃고 넘기지 못한 마음",
+      "author": "김홍규",
+      "cover": "https://image.millie.co.kr/service/cover/180198473/14223e93c3bc46f7b91a523cd542e061.jpg",
+      "open_date": "2027-01-17",
+      "is_audiobook": false,
       "is_series": false,
       "is_comic": false
     },
@@ -259,46 +249,6 @@
       "cover": "https://image.millie.co.kr/service/cover/180196306/a58bad7b01f744f2925e2865f63e0966.jpg",
       "open_date": "2027-01-04",
       "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "465e00061c3f4828",
-      "title": "할머니의 무명천",
-      "author": "안미란 지음 / 원혜영 그림 / 남경희 감수",
-      "cover": "https://image.millie.co.kr/service/cover/180198482/b8127d81999644679e5215fcc5c82446.jpg",
-      "open_date": "2027-01-04",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "6cde036678ca40d9",
-      "title": "할머니의 무명천",
-      "author": "안미란 지음 / 원혜영 그림 / 남경희 감수",
-      "cover": "https://image.millie.co.kr/service/cover/180197249/18f6ffce2afe45aabc34040825c692ab.jpg",
-      "open_date": "2027-01-04",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "f1bf0950513d4f5e",
-      "title": "자, 하늘을 날아 볼까?",
-      "author": "이지현 지음 / 송미선 그림 / 정광순 감수",
-      "cover": "https://image.millie.co.kr/service/cover/180196314/f27dc1e9c2f04c859ea2fa6720f7b1b5.jpg",
-      "open_date": "2027-01-04",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "3d05f1130afa4d8b",
-      "title": "한 걸음 한 걸음",
-      "author": "김향이 지음 / 문구선 그림 / 변순용 감수",
-      "cover": "https://image.millie.co.kr/service/cover/180196313/9e29d8e445f54f0e94f7d4e7321c986c.jpg",
-      "open_date": "2027-01-04",
-      "is_audiobook": true,
       "is_series": false,
       "is_comic": false
     },
@@ -333,12 +283,62 @@
       "is_comic": false
     },
     {
-      "id": "81adb112432a4d1f",
-      "title": "7호 당근 시장에서 레몬을 피하는 방법 [하루 10분, 경제로 세상 듣기 시즌2]",
-      "author": "재정경제부",
-      "cover": "https://image.millie.co.kr/service/cover/180192665/81f9c8aa993c4bf38805818fd00b240d.jpg",
-      "open_date": "2027-01-01",
+      "id": "3d05f1130afa4d8b",
+      "title": "한 걸음 한 걸음",
+      "author": "김향이 지음 / 문구선 그림 / 변순용 감수",
+      "cover": "https://image.millie.co.kr/service/cover/180196313/9e29d8e445f54f0e94f7d4e7321c986c.jpg",
+      "open_date": "2027-01-04",
       "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "f1bf0950513d4f5e",
+      "title": "자, 하늘을 날아 볼까?",
+      "author": "이지현 지음 / 송미선 그림 / 정광순 감수",
+      "cover": "https://image.millie.co.kr/service/cover/180196314/f27dc1e9c2f04c859ea2fa6720f7b1b5.jpg",
+      "open_date": "2027-01-04",
+      "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "75654f35c8eb4c3b",
+      "title": "어린이과학동아 Vol.20 : 2026.10.15",
+      "author": "어린이과학동아 편집부",
+      "cover": "https://image.millie.co.kr/service/cover/180198567/e146759ffd5d4b3b837ad9523ff7c02b.jpg",
+      "open_date": "2027-01-15",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "2ec0a852773c4a1a",
+      "title": "어린이수학동아 Vol.20 : 2026.10.15",
+      "author": "어린이수학동아 편집부",
+      "cover": "https://image.millie.co.kr/service/cover/180198572/c8c6ca1f2f334f4c8366f0c79ad005f2.jpg",
+      "open_date": "2027-01-15",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "465e00061c3f4828",
+      "title": "할머니의 무명천",
+      "author": "안미란 지음 / 원혜영 그림 / 남경희 감수",
+      "cover": "https://image.millie.co.kr/service/cover/180198482/b8127d81999644679e5215fcc5c82446.jpg",
+      "open_date": "2027-01-04",
+      "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "6cde036678ca40d9",
+      "title": "할머니의 무명천",
+      "author": "안미란 지음 / 원혜영 그림 / 남경희 감수",
+      "cover": "https://image.millie.co.kr/service/cover/180197249/18f6ffce2afe45aabc34040825c692ab.jpg",
+      "open_date": "2027-01-04",
+      "is_audiobook": false,
       "is_series": false,
       "is_comic": false
     }
