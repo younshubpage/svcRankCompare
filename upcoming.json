@@ -1,17 +1,7 @@
 {
-  "updated": "2027-01-01T12:53:39.783859+09:00",
-  "count": 34,
+  "updated": "2027-01-02T12:33:44.394857+09:00",
+  "count": 33,
   "books": [
-    {
-      "id": "a38b7f3623fa4075",
-      "title": "이코노미스트 2027 세계대전망",
-      "author": "영국 이코노미스트",
-      "cover": "https://image.millie.co.kr/service/cover/180196766/2784e4b7a46d40e88b856fec61a00d92.jpg",
-      "open_date": "2027-01-02",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
     {
       "id": "b42d6bea059a4d97",
       "title": "상실의 숲",
@@ -53,22 +43,22 @@
       "is_comic": false
     },
     {
-      "id": "091a6fe9773e4e53",
-      "title": "뒷면",
-      "author": "이승우",
-      "cover": "https://image.millie.co.kr/service/cover/180196207/b8fee05477ac4da1915918352183b920.jpg",
-      "open_date": "2027-01-06",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
       "id": "6d5f64ea52844344",
       "title": "가이던스",
       "author": "노청엽",
       "cover": "https://image.millie.co.kr/service/cover/180197950/0f558b824bd94e458345346c2597ea68.jpg",
       "open_date": "2027-01-05",
       "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "091a6fe9773e4e53",
+      "title": "뒷면",
+      "author": "이승우",
+      "cover": "https://image.millie.co.kr/service/cover/180196207/b8fee05477ac4da1915918352183b920.jpg",
+      "open_date": "2027-01-06",
+      "is_audiobook": true,
       "is_series": false,
       "is_comic": false
     },
@@ -93,21 +83,21 @@
       "is_comic": false
     },
     {
-      "id": "c66fdb9ca4d042f6",
-      "title": "한글",
-      "author": "영케이, 김이나, 배시은, 안대회, 임혜은, 김재은, 최수근, 김은지, 최경봉, 김이향",
-      "cover": "https://image.millie.co.kr/service/cover/180196867/bb8be261ee7241cb87905c1964836dac.jpg",
-      "open_date": "2027-01-04",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
       "id": "03966f6363e34d8c",
       "title": "프롬프트 문해력",
       "author": "장재웅, 장효상",
       "cover": "https://image.millie.co.kr/service/cover/180197965/47cb7d04dbdd45ec839607a0e3e1f957.jpg",
       "open_date": "2027-01-07",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "c66fdb9ca4d042f6",
+      "title": "한글",
+      "author": "영케이, 김이나, 배시은, 안대회, 임혜은, 김재은, 최수근, 김은지, 최경봉, 김이향",
+      "cover": "https://image.millie.co.kr/service/cover/180196867/bb8be261ee7241cb87905c1964836dac.jpg",
+      "open_date": "2027-01-04",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -123,6 +113,16 @@
       "is_comic": false
     },
     {
+      "id": "3af4f60e6a7b495a",
+      "title": "내일의 민재",
+      "author": "박용재",
+      "cover": "https://image.millie.co.kr/service/cover/180196577/e73654d3bcef4d878bce89f1d8de2251.jpg",
+      "open_date": "2027-01-09",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
       "id": "c0cfca515b8041de",
       "title": "AI는 여성인 당신을 사랑하지 않아요",
       "author": "반휘은",
@@ -133,11 +133,11 @@
       "is_comic": false
     },
     {
-      "id": "3af4f60e6a7b495a",
-      "title": "내일의 민재",
-      "author": "박용재",
-      "cover": "https://image.millie.co.kr/service/cover/180196577/e73654d3bcef4d878bce89f1d8de2251.jpg",
-      "open_date": "2027-01-09",
+      "id": "b12a7430608047e5",
+      "title": "재난관리청 특별기밀자료들",
+      "author": "유아사",
+      "cover": "https://image.millie.co.kr/service/cover/180198367/e7e8794406344d9a934dece8c82ec37b.jpg",
+      "open_date": "2027-01-11",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -173,11 +173,11 @@
       "is_comic": false
     },
     {
-      "id": "b12a7430608047e5",
-      "title": "재난관리청 특별기밀자료들",
-      "author": "유아사",
-      "cover": "https://image.millie.co.kr/service/cover/180198367/e7e8794406344d9a934dece8c82ec37b.jpg",
-      "open_date": "2027-01-11",
+      "id": "a544c0b8ef034a43",
+      "title": "매경이코노미 2392호",
+      "author": "매경이코노미 편집부",
+      "cover": "https://image.millie.co.kr/service/cover/180200890/15470b4a43d9413386c3265cea9a623b.jpg",
+      "open_date": "2027-01-05",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -193,6 +193,16 @@
       "is_comic": false
     },
     {
+      "id": "232de2006bc947f2",
+      "title": "웃고 넘기지 못한 마음",
+      "author": "김홍규",
+      "cover": "https://image.millie.co.kr/service/cover/180198473/14223e93c3bc46f7b91a523cd542e061.jpg",
+      "open_date": "2027-01-17",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
       "id": "fd45cdedc77d44dd",
       "title": "8호 땅과 집, 그리고 규제 이야기 [하루 10분, 경제로 세상 듣기 시즌2]",
       "author": "재정경제부",
@@ -203,11 +213,11 @@
       "is_comic": false
     },
     {
-      "id": "a544c0b8ef034a43",
-      "title": "매경이코노미 2392호",
-      "author": "매경이코노미 편집부",
-      "cover": "https://image.millie.co.kr/service/cover/180200890/15470b4a43d9413386c3265cea9a623b.jpg",
-      "open_date": "2027-01-05",
+      "id": "2ec0a852773c4a1a",
+      "title": "어린이수학동아 Vol.20 : 2026.10.15",
+      "author": "어린이수학동아 편집부",
+      "cover": "https://image.millie.co.kr/service/cover/180198572/c8c6ca1f2f334f4c8366f0c79ad005f2.jpg",
+      "open_date": "2027-01-15",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -223,11 +233,11 @@
       "is_comic": false
     },
     {
-      "id": "232de2006bc947f2",
-      "title": "웃고 넘기지 못한 마음",
-      "author": "김홍규",
-      "cover": "https://image.millie.co.kr/service/cover/180198473/14223e93c3bc46f7b91a523cd542e061.jpg",
-      "open_date": "2027-01-17",
+      "id": "75654f35c8eb4c3b",
+      "title": "어린이과학동아 Vol.20 : 2026.10.15",
+      "author": "어린이과학동아 편집부",
+      "cover": "https://image.millie.co.kr/service/cover/180198567/e146759ffd5d4b3b837ad9523ff7c02b.jpg",
+      "open_date": "2027-01-15",
       "is_audiobook": false,
       "is_series": false,
       "is_comic": false
@@ -249,6 +259,46 @@
       "cover": "https://image.millie.co.kr/service/cover/180196306/a58bad7b01f744f2925e2865f63e0966.jpg",
       "open_date": "2027-01-04",
       "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "465e00061c3f4828",
+      "title": "할머니의 무명천",
+      "author": "안미란 지음 / 원혜영 그림 / 남경희 감수",
+      "cover": "https://image.millie.co.kr/service/cover/180198482/b8127d81999644679e5215fcc5c82446.jpg",
+      "open_date": "2027-01-04",
+      "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "6cde036678ca40d9",
+      "title": "할머니의 무명천",
+      "author": "안미란 지음 / 원혜영 그림 / 남경희 감수",
+      "cover": "https://image.millie.co.kr/service/cover/180197249/18f6ffce2afe45aabc34040825c692ab.jpg",
+      "open_date": "2027-01-04",
+      "is_audiobook": false,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "f1bf0950513d4f5e",
+      "title": "자, 하늘을 날아 볼까?",
+      "author": "이지현 지음 / 송미선 그림 / 정광순 감수",
+      "cover": "https://image.millie.co.kr/service/cover/180196314/f27dc1e9c2f04c859ea2fa6720f7b1b5.jpg",
+      "open_date": "2027-01-04",
+      "is_audiobook": true,
+      "is_series": false,
+      "is_comic": false
+    },
+    {
+      "id": "3d05f1130afa4d8b",
+      "title": "한 걸음 한 걸음",
+      "author": "김향이 지음 / 문구선 그림 / 변순용 감수",
+      "cover": "https://image.millie.co.kr/service/cover/180196313/9e29d8e445f54f0e94f7d4e7321c986c.jpg",
+      "open_date": "2027-01-04",
+      "is_audiobook": true,
       "is_series": false,
       "is_comic": false
     },
@@ -277,66 +327,6 @@
       "title": "한 걸음 한 걸음",
       "author": "김향이 지음 / 문구선 그림 / 변순용 감수",
       "cover": "https://image.millie.co.kr/service/cover/180196308/32f8e38fe5ff40d0a1b0823be908c5c9.jpg",
-      "open_date": "2027-01-04",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "3d05f1130afa4d8b",
-      "title": "한 걸음 한 걸음",
-      "author": "김향이 지음 / 문구선 그림 / 변순용 감수",
-      "cover": "https://image.millie.co.kr/service/cover/180196313/9e29d8e445f54f0e94f7d4e7321c986c.jpg",
-      "open_date": "2027-01-04",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "f1bf0950513d4f5e",
-      "title": "자, 하늘을 날아 볼까?",
-      "author": "이지현 지음 / 송미선 그림 / 정광순 감수",
-      "cover": "https://image.millie.co.kr/service/cover/180196314/f27dc1e9c2f04c859ea2fa6720f7b1b5.jpg",
-      "open_date": "2027-01-04",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "75654f35c8eb4c3b",
-      "title": "어린이과학동아 Vol.20 : 2026.10.15",
-      "author": "어린이과학동아 편집부",
-      "cover": "https://image.millie.co.kr/service/cover/180198567/e146759ffd5d4b3b837ad9523ff7c02b.jpg",
-      "open_date": "2027-01-15",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "2ec0a852773c4a1a",
-      "title": "어린이수학동아 Vol.20 : 2026.10.15",
-      "author": "어린이수학동아 편집부",
-      "cover": "https://image.millie.co.kr/service/cover/180198572/c8c6ca1f2f334f4c8366f0c79ad005f2.jpg",
-      "open_date": "2027-01-15",
-      "is_audiobook": false,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "465e00061c3f4828",
-      "title": "할머니의 무명천",
-      "author": "안미란 지음 / 원혜영 그림 / 남경희 감수",
-      "cover": "https://image.millie.co.kr/service/cover/180198482/b8127d81999644679e5215fcc5c82446.jpg",
-      "open_date": "2027-01-04",
-      "is_audiobook": true,
-      "is_series": false,
-      "is_comic": false
-    },
-    {
-      "id": "6cde036678ca40d9",
-      "title": "할머니의 무명천",
-      "author": "안미란 지음 / 원혜영 그림 / 남경희 감수",
-      "cover": "https://image.millie.co.kr/service/cover/180197249/18f6ffce2afe45aabc34040825c692ab.jpg",
       "open_date": "2027-01-04",
       "is_audiobook": false,
       "is_series": false,
